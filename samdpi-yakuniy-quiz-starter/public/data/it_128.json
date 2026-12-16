@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "question": "Ma’lumot (data) va axborot (information) tushunchalarining asosiy farqi nimada?",
+    "options": [
+      "Ma’lumot — xom faktlar, axborot — qayta ishlangan va ma’noga ega xabar",
+      "Ma’lumot faqat raqamlardan, axborot esa faqat matndan iborat",
+      "Ikkalasi ham bir xil tushuncha bo‘lib, farqi yo‘q",
+      "Axborot kompyuter xotirasida saqlanmaydi, ma’lumot esa saqlanadi"
+    ],
+    "answer": 0
+  }
+]
