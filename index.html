@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yakuniy Quiz & Mini App</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <h1>Quiz Platforma</h1>
+        <p id="user-badge">Mehmon rejimi (Telegram ulanganda avtomatik aniqlanadi)</p>
+      </div>
+      <span class="badge">2 ta fan faol</span>
+    </header>
+
+    <main id="view-subjects">
+      <h2>Fanlar ro‘yxati</h2>
+      <div id="subjects-list" class="grid"></div>
+    </main>
+
+    <section id="view-sections" class="hidden">
+      <button id="btn-back-subjects" class="btn-secondary">← Fanlarga qaytish</button>
+      <h2 id="selected-subject-title"></h2>
+      <p class="hint">Har bir baza alohida bo‘limda turadi — savollar bir-biriga qo‘shilmaydi.</p>
+      <div id="sections-list" class="stack"></div>
+    </section>
+
+    <section id="view-quiz" class="hidden">
+      <div class="quiz-header">
+        <button id="btn-back-sections" class="btn-secondary">← Bo‘limlarga qaytish</button>
+        <span id="quiz-progress">Savol 1 / 1</span>
+      </div>
+      <div id="quiz-card" class="card"></div>
+      <div class="quiz-actions">
+        <button id="btn-next-question" class="btn-primary">Keyingi savol →</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
