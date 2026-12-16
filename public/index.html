@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SamDPI Yakuniy Nazorat Quiz</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    :root {
+      --bg: var(--tg-theme-bg-color, #0f172a);
+      --card: var(--tg-theme-secondary-bg-color, #1e293b);
+      --text: var(--tg-theme-text-color, #f8fafc);
+      --hint: var(--tg-theme-hint-color, #94a3b8);
+      --btn: var(--tg-theme-button-color, #3b82f6);
+      --btn-text: var(--tg-theme-button-text-color, #ffffff);
+      --success: #10b981;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding: 16px; min-height: 100vh; }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .header h1 { font-size: 18px; font-weight: 700; }
+    .badge { background: rgba(59,130,246,0.2); color: #60a5fa; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+    .card { background: var(--card); border-radius: 14px; padding: 16px; margin-bottom: 12px; border: 1px solid rgba(255,255,255,0.06); }
+    .card-title { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+    .card-desc { font-size: 13px; color: var(--hint); margin-bottom: 12px; }
+    .card-footer { display: flex; justify-content: space-between; align-items: center; }
+    .price { font-weight: 700; font-size: 15px; color: #38bdf8; }
+    .btn { background: var(--btn); color: var(--btn-text); border: none; padding: 9px 16px; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .btn-paid { background: var(--success); }
+    .btn-pending { background: #f59e0b; }
+    .alert { background: rgba(239,68,68,0.15); border: 1px solid var(--danger); color: #fca5a5; padding: 14px; border-radius: 12px; font-size: 14px; line-height: 1.5; }
+    .hidden { display: none; }
+    .quiz-option { display: block; width: 100%; text-align: left; background: rgba(255,255,255,0.05); color: var(--text); border: 1px solid rgba(255,255,255,0.1); padding: 12px; border-radius: 10px; margin-bottom: 8px; font-size: 14px; cursor: pointer; }
+    .quiz-option.correct { background: rgba(16,185,129,0.25); border-color: var(--success); }
+    .quiz-option.wrong { background: rgba(239,68,68,0.25); border-color: var(--danger); }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1>📚 Yakuniy Nazorat Quiz</h1>
+      <span id="user-phone" style="font-size:12px; color:var(--hint);">Yuklanmoqda...</span>
+    </div>
+    <span class="badge" id="user-name">Talaba</span>
+  </div>
+
+  <!-- Telefon raqam tasdiqlanmagan bo'lsa -->
+  <div id="auth-warning" class="alert hidden">
+    ⚠️ <b>Ro'yxatdan o'tish tugallanmagan!</b><br/>
+    Xavfsizlik maqsadida ilovadan foydalanish uchun botga qaytib, <b>"📱 Telefon raqamni yuborish"</b> tugmasini bosing.
+  </div>
+
+  <!-- Fanlar ro'yxati -->
+  <div id="subjects-view"></div>
+
+  <!-- Test ishlash oynasi -->
+  <div id="quiz-view" class="hidden">
+    <button class="btn" onclick="backToSubjects()" style="margin-bottom:14px; background:rgba(255,255,255,0.1);">← Fanlarga qaytish</button>
+    <div id="quiz-container" class="card"></div>
+  </div>
+
+  <script>
+    const tg = window.Telegram.WebApp;
+    tg.expand();
+
+    const initData = tg.initData;
+    let currentQuestions = [];
+    let currentIndex = 0;
+    let score = 0;
+
+    async function initApp() {
+      try {
+        const res = await fetch('/api/me', {
+          headers: { 'X-Telegram-Init-Data': initData }
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          document.getElementById('subjects-view').innerHTML = `<div class="alert">${data.error}</div>`;
+          return;
+        }
+
+        document.getElementById('user-name').textContent = data.user.first_name || 'Talaba';
+        if (!data.user.phone_number) {
+          document.getElementById('user-phone').textContent = 'Raqam tasdiqlanmagan';
+          document.getElementById('auth-warning').classList.remove('hidden');
+          return;
+        }
+
+        document.getElementById('user-phone').textContent = data.user.phone_number;
+        renderSubjects(data.subjects);
+      } catch (e) {
+        document.getElementById('subjects-view').innerHTML = `<div class="alert">Server bilan ulanishda xatolik: ${e.message}</div>`;
+      }
+    }
+
+    function renderSubjects(subjects) {
+      const container = document.getElementById('subjects-view');
+      container.innerHTML = subjects.map(sub => {
+        let btnHtml = '';
+        if (sub.status === 'paid') {
+          btnHtml = `<button class="btn btn-paid" onclick="startQuiz('${sub.id}')">▶ Testni boshlash</button>`;
+        } else if (sub.status === 'pending') {
+          btnHtml = `<button class="btn btn-pending" disabled>⏳ Tekshirilmoqda</button>`;
+        } else {
+          btnHtml = `<button class="btn" onclick="buySubject('${sub.id}', '${sub.title}', ${sub.price_uzs})">🔒 Sotib olish</button>`;
+        }
+
+        return `
+          <div class="card">
+            <div class="card-title">${sub.title}</div>
+            <div class="card-desc">${sub.description} • <b>${sub.question_count} ta savol</b></div>
+            <div class="card-footer">
+              <span class="price">${sub.price_uzs.toLocaleString()} so'm</span>
+              ${btnHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function buySubject(id, title, price) {
+      tg.showAlert(`"${title}" fanini ochish uchun ${price.toLocaleString()} so'm to'lov qiling va chekni botga yuboring.`);
+    }
+
+    async function startQuiz(subjectId) {
+      const res = await fetch(`/api/questions?subject_id=${subjectId}`, {
+        headers: { 'X-Telegram-Init-Data': initData }
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        tg.showAlert(data.error);
+        return;
+      }
+      currentQuestions = data.questions;
+      currentIndex = 0;
+      score = 0;
+      document.getElementById('subjects-view').classList.add('hidden');
+      document.getElementById('quiz-view').classList.remove('hidden');
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      const container = document.getElementById('quiz-container');
+      if (currentIndex >= currentQuestions.length) {
+        container.innerHTML = `
+          <h3>🎉 Test yakunlandi!</h3>
+          <p style="margin:12px 0;">Natijangiz: <b>${score} / ${currentQuestions.length}</b></p>
+          <button class="btn" onclick="backToSubjects()">Bosh sahifaga qaytish</button>
+        `;
+        return;
+      }
+      const q = currentQuestions[currentIndex];
+      container.innerHTML = `
+        <div style="font-size:12px; color:var(--hint); margin-bottom:8px;">Savol ${currentIndex + 1} / ${currentQuestions.length}</div>
+        <div style="font-size:16px; font-weight:600; margin-bottom:16px;">${q.question}</div>
+        ${q.options.map((opt, idx) => `
+          <button class="quiz-option" onclick="checkAnswer(this, ${idx}, ${q.answer})">${opt}</button>
+        `).join('')}
+      `;
+    }
+
+    function checkAnswer(btn, selected, correct) {
+      const buttons = document.querySelectorAll('.quiz-option');
+      buttons.forEach(b => b.disabled = true);
+      if (selected === correct) {
+        btn.classList.add('correct');
+        score++;
+      } else {
+        btn.classList.add('wrong');
+        buttons[correct].classList.add('correct');
+      }
+      setTimeout(() => {
+        currentIndex++;
+        renderQuestion();
+      }, 900);
+    }
+
+    function backToSubjects() {
+      document.getElementById('quiz-view').classList.add('hidden');
+      document.getElementById('subjects-view').classList.remove('hidden');
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
