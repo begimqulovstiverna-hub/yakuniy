@@ -9,4 +9,4 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "quiz_db"
-database_id = "YOUR_D1_DATABASE_ID_HERE"
+database_id = "2866371a-e366-431c-a16c-14c47aaba532"
