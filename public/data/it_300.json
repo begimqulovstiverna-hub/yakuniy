@@ -1438,5 +1438,725 @@
     ],
     "answer": 1,
     "explanation": "∫₀¹ dx/x^p yaqinlashadi ⇔ p < 1 (I turdan farqli). p = 1/2: ∫₀¹ x^{−1/2} dx = [2√x]₀¹ = 2 — yaqinlashuvchi. p = 1, 2, 3/2 ≥ 1 — uzoqlashuvchi."
+  },
+  {
+    "id": 121,
+    "question": "A = {1, 2, 3, 4} va B = {3, 4, 5, 6} to'plamlar berilgan. A ∪ B, A ∩ B va A \\ B ni toping.",
+    "options": [
+      "A ∪ B = {1, 2, 3, 4, 5, 6}, A ∩ B = {3, 4}, A \\ B = {1, 2}",
+      "A ∪ B = {3, 4}, A ∩ B = {1, 2, 3, 4, 5, 6}, A \\ B = {1, 2}",
+      "A ∪ B = {1, 2, 3, 4, 5, 6}, A ∩ B = {3, 4}, A \\ B = {5, 6}",
+      "A ∪ B = {1, 2, 5, 6}, A ∩ B = {3, 4}, A \\ B = {1, 2}"
+    ],
+    "answer": 0,
+    "explanation": "Birlashma — ikkalasidagi hamma elementlar (takrorsiz): {1,…,6}. Kesishma — umumiy elementlar: {3, 4}. A \\ B — A ning B da yo'q elementlari: {1, 2}. B \\ A = {5, 6} bo'lardi (ayirma kommutativ emas). {1, 2, 5, 6} — simmetrik ayirma."
+  },
+  {
+    "id": 122,
+    "question": "A = (−2; 5] va B = [1; 7) bo'lsa, (A ∪ B) \\ (A ∩ B) ni toping.",
+    "options": [
+      "(−2; 1] ∪ [5; 7)",
+      "[1; 5]",
+      "(−2; 7)",
+      "(−2; 1) ∪ (5; 7)"
+    ],
+    "answer": 3,
+    "explanation": "A ∪ B = (−2; 7), A ∩ B = [1; 5]. Birlashmadan kesishmani olib tashlaymiz: (−2; 1) ∪ (5; 7). 1 va 5 kesishmaga kiradi, shuning uchun natijada ular yo'q (ochiq qavs). Bu A va B ning simmetrik ayirmasi."
+  },
+  {
+    "id": 123,
+    "question": "A = {x ∈ R : x² − 4 ≤ 0} va B = {x ∈ R : x(x − 4) ≤ 0} to'plamlarning birlashmasi, kesishmasi va A \\ B ayirmasini toping.",
+    "options": [
+      "A ∪ B = [−2; 4], A ∩ B = [0; 2], A \\ B = [−2; 0]",
+      "A ∪ B = [0; 2], A ∩ B = [−2; 4], A \\ B = [−2; 0)",
+      "A ∪ B = [−2; 4], A ∩ B = [0; 2], A \\ B = [−2; 0)",
+      "A ∪ B = [−2; 4], A ∩ B = (0; 2), A \\ B = [−2; 0)"
+    ],
+    "answer": 2,
+    "explanation": "x² ≤ 4 ⇒ −2 ≤ x ≤ 2, A = [−2; 2]. x(x − 4) ≤ 0 ⇒ 0 ≤ x ≤ 4, B = [0; 4]. Birlashma [−2; 4], kesishma [0; 2]. A \\ B: A ning B ga kirmaydigan qismi — 0 ∈ B, shuning uchun 0 olinmaydi: [−2; 0)."
+  },
+  {
+    "id": 124,
+    "question": "A \\ (B ∪ C) = (A \\ B) ∩ (A \\ C) munosabatning to'g'riligi qaysi mulohaza bilan to'g'ri ko'rsatiladi?",
+    "options": [
+      "x ∈ A \\ (B ∪ C) ⇔ x ∈ A va (x ∉ B yoki x ∉ C) ⇔ x ∈ (A \\ B) ∪ (A \\ C)",
+      "x ∈ A \\ (B ∪ C) ⇔ x ∈ A va x ∉ B ∪ C ⇔ x ∈ A, x ∉ B va x ∉ C ⇔ x ∈ (A \\ B) ∩ (A \\ C)",
+      "x ∉ B ∪ C ⇔ x ∈ B va x ∈ C, shuning uchun tenglik o'rinli",
+      "Tenglik noto'g'ri: A \\ (B ∪ C) = (A \\ B) ∪ (A \\ C)"
+    ],
+    "answer": 1,
+    "explanation": "x ∉ B ∪ C degani «x B da ham, C da ham yo'q» (VA). Shuning uchun u x ∉ B va x ∉ C ga teng, va bu kesishmaga olib keladi. «Yoki» variant A \\ (B ∩ C) uchun bo'ladi (De Morgan qonunlari). Tekshirish: A = {1,2,3}, B = {1}, C = {2}: chap tomon {3}, o'ng tomon {2,3} ∩ {1,3} = {3} ✓."
+  },
+  {
+    "id": 125,
+    "question": "A = [0; 4] va B = (2; 6] to'plamlar berilgan bo'lsa, A ∪ B birlashmasini toping.",
+    "options": [
+      "[0; 6]",
+      "(0; 6]",
+      "[0; 6)",
+      "(2; 4]"
+    ],
+    "answer": 0,
+    "explanation": "A ning chap uchi 0 kiradi (yopiq), B ning o'ng uchi 6 kiradi (yopiq). Oraliqlar [0; 4] va (2; 6] kesishadi (2 < 4), shuning uchun birlashma bitta oraliq: [0; 6]. (2; 4] — bu A ∩ B."
+  },
+  {
+    "id": 126,
+    "question": "A = {1, 3, 5, 7, 9} va B = {2, 3, 5, 7} bo'lsa, A ∩ B kesishmasini toping.",
+    "options": [
+      "{2, 3, 5, 7}",
+      "{1, 2, 3, 5, 7, 9}",
+      "{3, 7}",
+      "{3, 5, 7}"
+    ],
+    "answer": 3,
+    "explanation": "Kesishma — ikkala to'plamda ham bor elementlar. 3, 5, 7 ham A da, ham B da bor. 1, 9 faqat A da; 2 faqat B da. {1, 2, 3, 5, 7, 9} — birlashma."
+  },
+  {
+    "id": 127,
+    "question": "A = (−3; 2) va B = (−1; 4) to'plamlar berilgan bo'lsa, A \\ B ayirmasini toping.",
+    "options": [
+      "(−3; −1)",
+      "(−1; 2)",
+      "(−3; −1]",
+      "(2; 4)"
+    ],
+    "answer": 2,
+    "explanation": "A ning B ga kirmaydigan nuqtalari: B = (−1; 4) ochiq, shuning uchun −1 ∉ B va −1 ∈ A. Natija: −3 < x ≤ −1, ya'ni (−3; −1]. (−1; 2) — A ∩ B, (2; 4) — B \\ A."
+  },
+  {
+    "id": 128,
+    "question": "y = x² − 3 funksiyani hosila yordamida tekshiring. Qaysi javob to'g'ri?",
+    "options": [
+      "Maksimum nuqtasi (0; −3), Ox o'qini x = ±√3 da kesadi",
+      "Minimum nuqtasi (0; −3), Ox o'qini x = ±√3 da kesadi, juft funksiya",
+      "Minimum nuqtasi (0; 3), Ox o'qini x = ±3 da kesadi",
+      "Ekstremumi yo'q, toq funksiya"
+    ],
+    "answer": 1,
+    "explanation": "y′ = 2x = 0 ⇒ x = 0; x < 0 da y′ < 0, x > 0 da y′ > 0 ⇒ minimum, y(0) = −3. y″ = 2 > 0 — botiq (shoxlari yuqoriga). x² − 3 = 0 ⇒ x = ±√3 ≈ ±1,73. y(−x) = y(x) — juft."
+  },
+  {
+    "id": 129,
+    "question": "y = 1 − x² funksiyani tekshiring. Qaysi javob to'g'ri?",
+    "options": [
+      "Maksimum nuqtasi (0; 1), Ox o'qini x = ±1 da kesadi, qavariq (shoxlari pastga)",
+      "Minimum nuqtasi (0; 1), Ox o'qini x = ±1 da kesadi",
+      "Maksimum nuqtasi (0; −1), Ox o'qini x = ±1 da kesadi",
+      "Maksimum nuqtasi (0; 1), Ox o'qini x = 0 da kesadi"
+    ],
+    "answer": 0,
+    "explanation": "y′ = −2x = 0 ⇒ x = 0. x < 0 da y′ > 0, x > 0 da y′ < 0 ⇒ maksimum, y(0) = 1. y″ = −2 < 0 — qavariq. 1 − x² = 0 ⇒ x = ±1. Juft funksiya (Oy ga nisbatan simmetrik)."
+  },
+  {
+    "id": 130,
+    "question": "y = x − x³ funksiyani hosila yordamida tekshiring. Qaysi javob to'g'ri?",
+    "options": [
+      "x = 1/√3 da minimum, x = −1/√3 da maksimum, (0; 0) burilish nuqtasi",
+      "x = ±1 da ekstremumlar, (0; 0) burilish nuqtasi",
+      "Ekstremumlari yo'q, funksiya o'suvchi",
+      "x = 1/√3 da maksimum (2√3/9), x = −1/√3 da minimum (−2√3/9), (0; 0) burilish nuqtasi"
+    ],
+    "answer": 3,
+    "explanation": "y′ = 1 − 3x² = 0 ⇒ x = ±1/√3. y″ = −6x: x = 1/√3 da y″ < 0 ⇒ maksimum; x = −1/√3 da y″ > 0 ⇒ minimum. y(1/√3) = 1/√3 − 1/(3√3) = 2/(3√3) = 2√3/9 ≈ 0,385. y″ = 0 ⇒ x = 0 da burilish. Funksiya toq. Ildizlari: x = 0, ±1."
+  },
+  {
+    "id": 131,
+    "question": "y = x³ + 2x² + 3x − 1 funksiyani tekshiring. Qaysi javob to'g'ri?",
+    "options": [
+      "x = −1 da maksimum, x = −1/3 da minimum",
+      "Ekstremumlari yo'q, kamayuvchi, burilish nuqtasi x = 2/3",
+      "Ekstremumlari yo'q, butun sonlar o'qida o'suvchi, burilish nuqtasi x = −2/3",
+      "x = 0 da minimum, burilish nuqtasi yo'q"
+    ],
+    "answer": 2,
+    "explanation": "y′ = 3x² + 4x + 3, diskriminant D = 16 − 36 = −20 < 0 ⇒ y′ > 0 har doim ⇒ o'suvchi, ekstremum yo'q. y″ = 6x + 4 = 0 ⇒ x = −2/3: ishora o'zgaradi — burilish nuqtasi, y(−2/3) = −65/27. y(0) = −1 (Oy bilan kesishish)."
+  },
+  {
+    "id": 132,
+    "question": "lim_{n→∞} (3n² + 5n − 1)/(2n² − n + 4) limitni hisoblang.",
+    "options": [
+      "2/3",
+      "3/2",
+      "3",
+      "5/4"
+    ],
+    "answer": 1,
+    "explanation": "Eng yuqori daraja n² ga bo'lamiz: (3 + 5/n − 1/n²)/(2 − 1/n + 4/n²). n → ∞ da qo'shimcha hadlar 0 ga intiladi: 3/2. Qoida: darajalar teng bo'lsa, limit — bosh koeffitsiyentlar nisbati."
+  },
+  {
+    "id": 133,
+    "question": "lim_{n→∞} (n³ + 2n)/(4n³ − 3n² + 1) limitni hisoblang.",
+    "options": [
+      "1/4",
+      "1/2",
+      "1",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "n³ ga bo'lamiz: (1 + 2/n²)/(4 − 3/n + 1/n³) → 1/4. Bosh koeffitsiyentlar nisbati 1/4. Tekshirish: n = 1000 da ≈ 0,2502."
+  },
+  {
+    "id": 134,
+    "question": "lim_{n→∞} (√(n² + 3n) − n) limitni hisoblang.",
+    "options": [
+      "3",
+      "0",
+      "∞",
+      "3/2"
+    ],
+    "answer": 3,
+    "explanation": "∞ − ∞ aniqmaslik. Qo'shma ifodaga ko'paytiramiz: (n² + 3n − n²)/(√(n² + 3n) + n) = 3n/(√(n² + 3n) + n). n ga bo'lamiz: 3/(√(1 + 3/n) + 1) → 3/2. Tekshirish n = 10⁶ da ≈ 1,49999."
+  },
+  {
+    "id": 135,
+    "question": "lim_{n→∞} (1 + 2/n)^{3n} limitni hisoblang.",
+    "options": [
+      "e²",
+      "e³",
+      "e⁶",
+      "e^{2/3}"
+    ],
+    "answer": 2,
+    "explanation": "(1 + 2/n)^{3n} = [(1 + 2/n)^{n/2}]^{6}. Ikkinchi ajoyib limit: (1 + 2/n)^{n/2} → e, demak natija e⁶. Umuman (1 + a/n)^{bn} → e^{ab}: a = 2, b = 3 ⇒ e⁶."
+  },
+  {
+    "id": 136,
+    "question": "lim_{n→∞} (5ⁿ + 3ⁿ)/(5^{n+1} − 2ⁿ) limitni hisoblang.",
+    "options": [
+      "1",
+      "1/5",
+      "5",
+      "3/5"
+    ],
+    "answer": 1,
+    "explanation": "5^{n+1} = 5·5ⁿ. Surat va maxrajni 5ⁿ ga bo'lamiz: (1 + (3/5)ⁿ)/(5 − (2/5)ⁿ). (3/5)ⁿ → 0, (2/5)ⁿ → 0 ⇒ 1/5."
+  },
+  {
+    "id": 137,
+    "question": "lim_{n→∞} (1 + 2 + 3 + … + n)/n² limitni hisoblang.",
+    "options": [
+      "1/2",
+      "1",
+      "0",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Arifmetik progressiya yig'indisi: 1 + 2 + … + n = n(n + 1)/2. Nisbat: (n + 1)/(2n) → 1/2. Tekshirish n = 100: 5050/10000 = 0,505."
+  },
+  {
+    "id": 138,
+    "question": "lim_{n→∞} ((n + 3)/(n + 1))ⁿ limitni hisoblang.",
+    "options": [
+      "e",
+      "e⁴",
+      "1",
+      "e²"
+    ],
+    "answer": 3,
+    "explanation": "(n + 3)/(n + 1) = 1 + 2/(n + 1). Daraja n: (1 + 2/(n + 1))ⁿ → e² (chunki n/(n + 1) → 1 va 2 ni ko'rsatkichga olamiz). Asos 1 ga intiladi, lekin ko'rsatkich cheksiz katta — 1^∞ aniqmaslik, javob 1 emas."
+  },
+  {
+    "id": 139,
+    "question": "lim_{n→∞} (sin n)/n limitni hisoblang.",
+    "options": [
+      "1",
+      "∞",
+      "0",
+      "Limit mavjud emas"
+    ],
+    "answer": 2,
+    "explanation": "|sin n| ≤ 1 (chegaralangan), maxraj n → ∞. |sin n/n| ≤ 1/n → 0. Chegaralangan ketma-ketlikni cheksiz kichikka ko'paytirsak (yoki cheksiz kattaga bo'lsak), natija 0. Ajoyib limit (sin x/x → 1) bu yerda ishlamaydi, chunki n → ∞."
+  },
+  {
+    "id": 140,
+    "question": "lim_{n→∞} ((n + 1)! − n!)/((n + 1)! + n!) limitni hisoblang.",
+    "options": [
+      "0",
+      "1",
+      "1/2",
+      "∞"
+    ],
+    "answer": 1,
+    "explanation": "(n + 1)! = (n + 1)·n!. Suratda n! ni qavsdan chiqaramiz: n!·(n + 1 − 1) = n!·n; maxrajda: n!·(n + 1 + 1) = n!·(n + 2). Nisbat n/(n + 2) → 1."
+  },
+  {
+    "id": 141,
+    "question": "lim_{x→2} (x² − 4)/(x² − 5x + 6) limitni hisoblang.",
+    "options": [
+      "−4",
+      "4",
+      "0",
+      "∞"
+    ],
+    "answer": 0,
+    "explanation": "x² − 4 = (x − 2)(x + 2), x² − 5x + 6 = (x − 2)(x − 3). (x − 2) ni qisqartirsak: (x + 2)/(x − 3) → 4/(−1) = −4. Tekshirish x = 2,001 da ≈ −3,999."
+  },
+  {
+    "id": 142,
+    "question": "lim_{x→0} sin 5x / sin 3x limitni hisoblang.",
+    "options": [
+      "3/5",
+      "1",
+      "15",
+      "5/3"
+    ],
+    "answer": 3,
+    "explanation": "sin 5x ~ 5x, sin 3x ~ 3x (x → 0). Nisbat 5x/3x = 5/3. Yoki: (sin 5x/5x)·(3x/sin 3x)·(5/3) → 1·1·5/3."
+  },
+  {
+    "id": 143,
+    "question": "lim_{x→0} (1 − cos 4x)/x² limitni hisoblang.",
+    "options": [
+      "4",
+      "16",
+      "8",
+      "1/2"
+    ],
+    "answer": 2,
+    "explanation": "1 − cos t ~ t²/2. t = 4x: 1 − cos 4x ~ (4x)²/2 = 8x². Nisbat 8x²/x² = 8. Yoki 1 − cos 4x = 2sin²(2x): 2·(sin 2x/x)² → 2·4 = 8."
+  },
+  {
+    "id": 144,
+    "question": "lim_{x→0} tg 3x / sin 7x limitni hisoblang.",
+    "options": [
+      "7/3",
+      "3/7",
+      "1",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "tg 3x ~ 3x, sin 7x ~ 7x. Nisbat 3x/(7x) = 3/7. Tekshirish x = 0,001 da tg 0,003 ≈ 0,003000027, sin 0,007 ≈ 0,00699994; nisbat ≈ 0,42857."
+  },
+  {
+    "id": 145,
+    "question": "lim_{x→1} (√x − 1)/(x − 1) limitni hisoblang.",
+    "options": [
+      "1/2",
+      "1",
+      "2",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "x − 1 = (√x − 1)(√x + 1). Qisqartiramiz: 1/(√x + 1) → 1/2. Yoki Lopital: (1/(2√x))/1 = 1/2 (x = 1 da)."
+  },
+  {
+    "id": 146,
+    "question": "lim_{x→0} (e^{3x} − 1)/x limitni hisoblang.",
+    "options": [
+      "1",
+      "1/3",
+      "e³",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "e^t − 1 ~ t (t → 0). t = 3x: e^{3x} − 1 ~ 3x. Nisbat 3x/x = 3. Yoki Lopital: (3e^{3x})/1 → 3."
+  },
+  {
+    "id": 147,
+    "question": "lim_{x→0} ln(1 + 4x)/(2x) limitni hisoblang.",
+    "options": [
+      "4",
+      "1/2",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "ln(1 + t) ~ t (t → 0), t = 4x: ln(1 + 4x) ~ 4x. Nisbat 4x/(2x) = 2. Lopital: (4/(1 + 4x))/2 → 4/2 = 2."
+  },
+  {
+    "id": 148,
+    "question": "lim_{x→∞} (1 − 3/x)^{2x} limitni hisoblang.",
+    "options": [
+      "e⁶",
+      "e⁻⁶",
+      "e⁻³",
+      "e⁻²"
+    ],
+    "answer": 1,
+    "explanation": "(1 + a/x)^{bx} → e^{ab}: a = −3, b = 2, ab = −6 ⇒ e⁻⁶. Musbat ishorani qo'yish (e⁶) odatiy xato: qavs ichida minus bor."
+  },
+  {
+    "id": 149,
+    "question": "lim_{x→4} (√x − 2)/(x² − 16) limitni hisoblang.",
+    "options": [
+      "1/32",
+      "1/16",
+      "1/8",
+      "1/64"
+    ],
+    "answer": 0,
+    "explanation": "x² − 16 = (x − 4)(x + 4) va x − 4 = (√x − 2)(√x + 2). Qisqartiramiz: 1/((√x + 2)(x + 4)) → 1/((2 + 2)(4 + 4)) = 1/(4·8) = 1/32."
+  },
+  {
+    "id": 150,
+    "question": "lim_{x→0} arcsin 2x / (5x) limitni hisoblang.",
+    "options": [
+      "5/2",
+      "1",
+      "2",
+      "2/5"
+    ],
+    "answer": 3,
+    "explanation": "arcsin t ~ t (t → 0), t = 2x: arcsin 2x ~ 2x. Nisbat 2x/(5x) = 2/5. Lopital: (2/√(1 − 4x²))/5 → 2/5."
+  },
+  {
+    "id": 151,
+    "question": "lim_{x→0} (3ˣ − 2ˣ)/x limitni hisoblang.",
+    "options": [
+      "ln 6",
+      "3/2",
+      "ln(3/2)",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "(3ˣ − 1)/x → ln 3 va (2ˣ − 1)/x → ln 2. Ayirmasi: ln 3 − ln 2 = ln(3/2) ≈ 0,405. Lopital: (3ˣ ln 3 − 2ˣ ln 2)/1 → ln 3 − ln 2."
+  },
+  {
+    "id": 152,
+    "question": "∫₁^∞ dx/(1 + x²) xosmas integralni hisoblang.",
+    "options": [
+      "π/2",
+      "π/4",
+      "π/3",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "∫₁^b dx/(1 + x²) = arctg b − arctg 1. b → ∞: π/2 − π/4 = π/4. Integral yaqinlashuvchi. (0 dan ∞ gacha bo'lganda π/2 bo'lardi.)"
+  },
+  {
+    "id": 153,
+    "question": "f(x) = x³·cos 2x funksiyani juft-toqlikka tekshiring.",
+    "options": [
+      "Toq funksiya",
+      "Juft funksiya",
+      "Na juft, na toq",
+      "Ham juft, ham toq"
+    ],
+    "answer": 0,
+    "explanation": "f(−x) = (−x)³·cos(−2x) = −x³·cos 2x = −f(x), chunki x³ toq, cos 2x esa juft. Toq × juft = toq. Grafigi koordinata boshiga nisbatan simmetrik."
+  },
+  {
+    "id": 154,
+    "question": "f(x) = ln((1 − x)/(1 + x)) funksiyani juft-toqlikka tekshiring.",
+    "options": [
+      "Juft funksiya",
+      "Na juft, na toq",
+      "Ham juft, ham toq",
+      "Toq funksiya"
+    ],
+    "answer": 3,
+    "explanation": "Aniqlanish sohasi (−1; 1) simmetrik. f(−x) = ln((1 + x)/(1 − x)) = ln((1 − x)/(1 + x))⁻¹ = −ln((1 − x)/(1 + x)) = −f(x) ⇒ toq."
+  },
+  {
+    "id": 155,
+    "question": "lim_{x→0} (√(1 + x) − √(1 − x))/x limitni hisoblang.",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "∞"
+    ],
+    "answer": 2,
+    "explanation": "Qo'shma ifodaga ko'paytiramiz: ((1 + x) − (1 − x))/(x(√(1 + x) + √(1 − x))) = 2x/(x(…)) = 2/(√(1 + x) + √(1 − x)) → 2/2 = 1."
+  },
+  {
+    "id": 156,
+    "question": "f(x) = |x − 2|/(x − 2) funksiyaning x → 2 dagi bir tomonli limitlarini toping.",
+    "options": [
+      "O'ng limit −1, chap limit 1",
+      "O'ng limit 1, chap limit −1",
+      "Ikkalasi ham 1",
+      "Ikkalasi ham 0"
+    ],
+    "answer": 1,
+    "explanation": "x → 2⁺: x − 2 > 0, |x − 2| = x − 2, f = 1. x → 2⁻: x − 2 < 0, |x − 2| = −(x − 2), f = −1. Bir tomonli limitlar turlicha, shuning uchun limit mavjud emas."
+  },
+  {
+    "id": 157,
+    "question": "f(x) = 1/(1 + e^{1/x}) funksiyaning x → 0 dagi bir tomonli limitlarini toping.",
+    "options": [
+      "O'ng limit 0, chap limit 1",
+      "O'ng limit 1, chap limit 0",
+      "Ikkalasi ham 1/2",
+      "Ikkalasi ham 0"
+    ],
+    "answer": 0,
+    "explanation": "x → 0⁺: 1/x → +∞, e^{1/x} → +∞, f → 1/∞ = 0. x → 0⁻: 1/x → −∞, e^{1/x} → 0, f → 1/(1 + 0) = 1. Bir tomonli limitlar teng emas, I tur uzilish (sakrash 1)."
+  },
+  {
+    "id": 158,
+    "question": "lim_{x→+∞} (x² − 3x + 4)/(x³ + 4) limitni hisoblang.",
+    "options": [
+      "1",
+      "∞",
+      "−3",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "Maxrajning darajasi (3) suratnikidan (2) katta ⇒ limit 0. x³ ga bo'lamiz: (1/x − 3/x² + 4/x³)/(1 + 4/x³) → 0/1 = 0."
+  },
+  {
+    "id": 159,
+    "question": "lim_{x→0} ((1 + mx)ⁿ − (1 + nx)ᵐ)/x² limitni hisoblang (m, n — natural sonlar).",
+    "options": [
+      "mn(m − n)/2",
+      "mn(m + n)/2",
+      "mn(n − m)/2",
+      "(n − m)/2"
+    ],
+    "answer": 2,
+    "explanation": "Binom yoyilmasi: (1 + mx)ⁿ = 1 + mnx + [n(n − 1)/2]m²x² + …, (1 + nx)ᵐ = 1 + mnx + [m(m − 1)/2]n²x² + … Ayirma: x² oldidagi koeffitsiyent (mn/2)[m(n − 1) − n(m − 1)] = mn(n − m)/2. Tekshirish m = 1, n = 2: ((1 + x)² − (1 + 2x))/x² = 1 va 1·2·1/2 = 1 ✓."
+  },
+  {
+    "id": 160,
+    "question": "lim_{x→0} ((x + 1)⁵ − (1 + 5x))/(x² + x⁵) limitni hisoblang.",
+    "options": [
+      "5",
+      "10",
+      "1",
+      "∞"
+    ],
+    "answer": 1,
+    "explanation": "(x + 1)⁵ = 1 + 5x + 10x² + 10x³ + 5x⁴ + x⁵. Ayiramiz (1 + 5x): 10x² + 10x³ + 5x⁴ + x⁵. Maxraj x²(1 + x³). Bo'lamiz: (10 + 10x + 5x² + x³)/(1 + x³) → 10."
+  },
+  {
+    "id": 161,
+    "question": "lim_{x→0} (√(x + 1)·∛(x + 1) − 1)/x limitni hisoblang.",
+    "options": [
+      "5/6",
+      "1/2",
+      "1/3",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "√(x + 1)·∛(x + 1) = (x + 1)^{1/2 + 1/3} = (x + 1)^{5/6}. (1 + x)^α − 1 ~ αx: α = 5/6. Nisbat → 5/6. Lopital: (5/6)(x + 1)^{−1/6} → 5/6."
+  },
+  {
+    "id": 162,
+    "question": "lim_{x→1} (x² − 1)/(2x² − x − 1) limitni hisoblang.",
+    "options": [
+      "1/3",
+      "2",
+      "0",
+      "2/3"
+    ],
+    "answer": 3,
+    "explanation": "x² − 1 = (x − 1)(x + 1); 2x² − x − 1 = (2x + 1)(x − 1). Qisqartiramiz: (x + 1)/(2x + 1) → 2/3."
+  },
+  {
+    "id": 163,
+    "question": "lim_{x→2} (x² − x − 2)²⁰/(x³ − 12x + 16)¹⁰ limitni hisoblang.",
+    "options": [
+      "(1/2)¹⁰",
+      "(3/2)²⁰",
+      "(3/2)¹⁰",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "x² − x − 2 = (x − 2)(x + 1); x³ − 12x + 16 = (x − 2)²(x + 4). Surat: (x − 2)²⁰(x + 1)²⁰, maxraj: (x − 2)²⁰(x + 4)¹⁰. Qisqartiramiz: (x + 1)²⁰/(x + 4)¹⁰ → 3²⁰/6¹⁰ = (9/6)¹⁰ = (3/2)¹⁰ = 59049/1024 ≈ 57,7."
+  },
+  {
+    "id": 164,
+    "question": "lim_{x→3} (x² − 5x + 6)/(x² − 8x + 15) limitni hisoblang.",
+    "options": [
+      "1/2",
+      "−1/2",
+      "2",
+      "−2"
+    ],
+    "answer": 1,
+    "explanation": "x² − 5x + 6 = (x − 2)(x − 3); x² − 8x + 15 = (x − 3)(x − 5). Qisqartiramiz: (x − 2)/(x − 5) → 1/(−2) = −1/2."
+  },
+  {
+    "id": 165,
+    "question": "lim_{x→∞} (x − 1)(x − 2)(x − 3)(x − 4)(x − 5)/(5x − 1)⁵ limitni hisoblang.",
+    "options": [
+      "1/3125",
+      "1/5",
+      "1",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Suratning darajasi 5, bosh koeffitsiyenti 1. Maxraj (5x − 1)⁵ ning darajasi 5, bosh koeffitsiyenti 5⁵ = 3125. Darajalar teng ⇒ limit 1/3125."
+  },
+  {
+    "id": 166,
+    "question": "lim_{x→∞} (x² − 1)/(2x² − x − 1) limitni hisoblang.",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "1/2"
+    ],
+    "answer": 3,
+    "explanation": "Darajalar teng, bosh koeffitsiyentlar 1 va 2. x² ga bo'lamiz: (1 − 1/x²)/(2 − 1/x − 1/x²) → 1/2. (x → 1 dagi limit esa 2/3 edi — nuqtaga qarab farq qiladi.)"
+  },
+  {
+    "id": 167,
+    "question": "y = (1 − x)³·(1 + x)⁴ funksiyaning hosilasini toping.",
+    "options": [
+      "y′ = (1 − x)²(1 + x)³(7x − 1)",
+      "y′ = −3(1 − x)²(1 + x)⁴",
+      "y′ = (1 − x)²(1 + x)³(1 − 7x)",
+      "y′ = (1 − x)²(1 + x)³(1 + 7x)"
+    ],
+    "answer": 2,
+    "explanation": "Ko'paytma + zanjir qoidasi: y′ = −3(1 − x)²(1 + x)⁴ + 4(1 − x)³(1 + x)³. (1 − x)²(1 + x)³ ni qavsdan chiqaramiz: [−3(1 + x) + 4(1 − x)] = 1 − 7x. Birinchi had ichki funksiya (1 − x) ning −1 hosilasidan minus oladi."
+  },
+  {
+    "id": 168,
+    "question": "∫₁^∞ dx/x² xosmas integralni yaqinlashishga tekshiring.",
+    "options": [
+      "Uzoqlashuvchi",
+      "Yaqinlashuvchi, qiymati 1",
+      "Yaqinlashuvchi, qiymati 1/2",
+      "Yaqinlashuvchi, qiymati 0"
+    ],
+    "answer": 1,
+    "explanation": "∫₁^b x⁻² dx = [−1/x]₁^b = 1 − 1/b → 1 (b → ∞). p = 2 > 1 bo'lgani uchun ∫₁^∞ dx/x^p yaqinlashadi. (p = 1 da, ya'ni dx/x, integral uzoqlashadi.)"
+  },
+  {
+    "id": 169,
+    "question": "y = (1/a)·arctg(x/a), (a ≠ 0) funksiyaning hosilasini toping.",
+    "options": [
+      "1/(a² + x²)",
+      "1/(a·(a² + x²))",
+      "a/(a² + x²)",
+      "1/(1 + x²)"
+    ],
+    "answer": 0,
+    "explanation": "(arctg u)′ = u′/(1 + u²), u = x/a, u′ = 1/a. y′ = (1/a)·(1/a)/(1 + x²/a²) = (1/a²)·a²/(a² + x²) = 1/(a² + x²). Bu ∫ dx/(x² + a²) formulasining teskarisi."
+  },
+  {
+    "id": 170,
+    "question": "y = x/√(1 − x²) funksiyaning hosilasini toping.",
+    "options": [
+      "1/√(1 − x²)",
+      "1/(1 − x²)",
+      "x/(1 − x²)^{3/2}",
+      "1/(1 − x²)^{3/2}"
+    ],
+    "answer": 3,
+    "explanation": "(u/v)′ = (u′v − uv′)/v²: u = x, v = √(1 − x²), v′ = −x/√(1 − x²). Surat: √(1 − x²) + x²/√(1 − x²) = (1 − x² + x²)/√(1 − x²) = 1/√(1 − x²). Maxraj (1 − x²). Natija 1/(1 − x²)^{3/2}."
+  },
+  {
+    "id": 171,
+    "question": "y = arcsin(x/a), (a > 0) funksiyaning hosilasini toping.",
+    "options": [
+      "1/√(1 − x²/a²)",
+      "a/√(a² − x²)",
+      "1/√(a² − x²)",
+      "1/(a² + x²)"
+    ],
+    "answer": 2,
+    "explanation": "(arcsin u)′ = u′/√(1 − u²), u = x/a: y′ = (1/a)/√(1 − x²/a²) = (1/a)·a/√(a² − x²) = 1/√(a² − x²). 1/√(1 − x²/a²) — ichki funksiya hosilasi 1/a ni unutish."
+  },
+  {
+    "id": 172,
+    "question": "x_n = (3n − 1)/(n + 2) ketma-ketlikning limiti 3 ga tengligini ta'rif bo'yicha isbotlashda ixtiyoriy ε > 0 uchun qaysi tengsizlikdan N topiladi?",
+    "options": [
+      "|x_n − 3| = 7/(n + 2) < ε ⇔ n > 3/ε",
+      "|x_n − 3| = 7/(n + 2) < ε ⇔ n > 7/ε − 2",
+      "|x_n − 3| = 7/(n + 2) < ε ⇔ n > ε/7 − 2",
+      "|x_n − 3| = 5/(n + 2) < ε ⇔ n > 5/ε − 2"
+    ],
+    "answer": 1,
+    "explanation": "x_n − 3 = (3n − 1 − 3n − 6)/(n + 2) = −7/(n + 2), modul 7/(n + 2). 7/(n + 2) < ε ⇔ n + 2 > 7/ε ⇔ n > 7/ε − 2. Demak N = [7/ε − 2] (yoki 7/ε) olinsa, n > N uchun |x_n − 3| < ε. Misol ε = 0,01: n > 698."
+  },
+  {
+    "id": 173,
+    "question": "lim_{n→∞} (√(n² + 4n) − √(n² − 2n)) limitni hisoblang.",
+    "options": [
+      "3",
+      "6",
+      "1",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "Qo'shma ifodaga ko'paytiramiz: ((n² + 4n) − (n² − 2n))/(√(n² + 4n) + √(n² − 2n)) = 6n/(…). n ga bo'lamiz: 6/(√(1 + 4/n) + √(1 − 2/n)) → 6/2 = 3."
+  },
+  {
+    "id": 174,
+    "question": "lim_{n→∞} (1² + 2² + 3² + … + n²)/n³ limitni hisoblang.",
+    "options": [
+      "1/2",
+      "1",
+      "0",
+      "1/3"
+    ],
+    "answer": 3,
+    "explanation": "Formula: 1² + … + n² = n(n + 1)(2n + 1)/6. Nisbat: (n + 1)(2n + 1)/(6n²) = (1 + 1/n)(2 + 1/n)/6 → 2/6 = 1/3. Tekshirish n = 100: 338350/10⁶ ≈ 0,338."
+  },
+  {
+    "id": 175,
+    "question": "lim_{n→∞} ((2n − 3)/(2n + 1))^{4n − 1} limitni hisoblang.",
+    "options": [
+      "e⁻⁴",
+      "e⁸",
+      "e⁻⁸",
+      "e⁻²"
+    ],
+    "answer": 2,
+    "explanation": "(2n − 3)/(2n + 1) = 1 − 4/(2n + 1). Daraja: (1 − 4/(2n + 1))^{4n − 1} → exp(−4·lim (4n − 1)/(2n + 1)) = exp(−4·2) = e⁻⁸."
+  },
+  {
+    "id": 176,
+    "question": "lim_{n→∞} ⁿ√(3ⁿ + 5ⁿ) limitni hisoblang.",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "5ⁿ ≤ 3ⁿ + 5ⁿ ≤ 2·5ⁿ ⇒ 5 ≤ ⁿ√(3ⁿ + 5ⁿ) ≤ 5·ⁿ√2 → 5 (ⁿ√2 → 1). Ikki tomondan siqish (sandwich) teoremasi. Umuman ⁿ√(aⁿ + bⁿ) → max(a, b)."
+  },
+  {
+    "id": 177,
+    "question": "x_n = (−1)ⁿ·n/(n + 1) ketma-ketlikning yuqori va quyi limitlarini toping.",
+    "options": [
+      "Yuqori limit 1, quyi limit −1",
+      "Yuqori limit 1, quyi limit 0",
+      "Yuqori limit 0, quyi limit −1",
+      "Yuqori limit 1, quyi limit 1"
+    ],
+    "answer": 0,
+    "explanation": "n/(n + 1) → 1. Juft n da x_n = +n/(n + 1) → 1; toq n da x_n = −n/(n + 1) → −1. Qismiy limitlar {−1; 1}, yuqori limit 1, quyi limit −1."
+  },
+  {
+    "id": 178,
+    "question": "x_n = 1 + 2·(−1)ⁿ + 1/n ketma-ketlikning yuqori va quyi limitlarini toping.",
+    "options": [
+      "Yuqori limit 3, quyi limit 1",
+      "Yuqori limit 1, quyi limit −1",
+      "Yuqori limit −1, quyi limit 3",
+      "Yuqori limit 3, quyi limit −1"
+    ],
+    "answer": 3,
+    "explanation": "Juft n: 1 + 2 + 1/n → 3. Toq n: 1 − 2 + 1/n = −1 + 1/n → −1. Qismiy limitlar {−1; 3}. Yuqori limit 3, quyi limit −1 (yuqori limit hamisha quyidan kichik emas)."
+  },
+  {
+    "id": 179,
+    "question": "x_n = cos(πn/2) + 1/n ketma-ketlikning yuqori va quyi limitlarini toping.",
+    "options": [
+      "Yuqori limit 1, quyi limit 0",
+      "Yuqori limit 0, quyi limit −1",
+      "Yuqori limit 1, quyi limit −1",
+      "Yuqori limit 1, quyi limit 1"
+    ],
+    "answer": 2,
+    "explanation": "cos(πn/2): n = 4k da 1, 4k + 1 da 0, 4k + 2 da −1, 4k + 3 da 0. 1/n → 0. Qismiy limitlar {−1; 0; 1}. Yuqori limit 1, quyi limit −1 (0 ham qismiy limit, lekin eng katta/kichigi emas)."
+  },
+  {
+    "id": 180,
+    "question": "∫_{−∞}^{+∞} dx/(x² + 6x + 10) xosmas integralni hisoblang.",
+    "options": [
+      "π/2",
+      "π",
+      "2π",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "x² + 6x + 10 = (x + 3)² + 1. t = x + 3: ∫_{−∞}^{∞} dt/(t² + 1) = [arctg t] = π/2 − (−π/2) = π. Integral yaqinlashuvchi."
   }
 ]
