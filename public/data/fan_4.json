@@ -1,594 +1,6 @@
 [
   {
     "id": 1,
-    "question": "A va B to'plamlarning simmetrik ayirmasi (A △ B) nimani anglatadi?",
-    "options": [
-      "(A \\ B) ∪ (B \\ A) — faqat bitta to'plamga tegishli elementlar",
-      "A ∩ B — ikkala to'plamga ham tegishli umumiy elementlar",
-      "A ∪ B — barcha elementlar birlashmasi",
-      "A \\ B — faqat B da bo'lmagan elementlar"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 2,
-    "question": "Sonlar to'plamlarining o'zaro ichma-ich joylashish tartibi qaysi qatorda to'g'ri berilgan?",
-    "options": [
-      "N ⊂ Z ⊂ Q ⊂ R",
-      "Z ⊂ N ⊂ Q ⊂ R",
-      "N ⊂ Q ⊂ Z ⊂ R",
-      "Q ⊂ Z ⊂ N ⊂ R"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 3,
-    "question": "Irratsional sonlar qanday ko'rinishdagi o'nli kasr hisoblanadi?",
-    "options": [
-      "Cheksiz davriy bo'lmagan o'nli kasr",
-      "Chekli o'nli kasr",
-      "Cheksiz davriy o'nli kasr",
-      "Faqat butun qismi bor kasr"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 4,
-    "question": "Agar lim(n→∞) x_n = a va lim(n→∞) y_n = b (chekli limitlar) bo'lsa, lim(n→∞) (x_n + y_n) nimaga teng?",
-    "options": [
-      "a + b",
-      "a · b",
-      "a - b",
-      "a / b"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 5,
-    "question": "Agar barcha n ∈ N uchun x_{n+1} ≥ x_n bajarilsa, {x_n} ketma-ketlik qanday ataladi?",
-    "options": [
-      "Monoton o'suvchi ketma-ketlik",
-      "Monoton kamayuvchi ketma-ketlik",
-      "Chegaralanmagan ketma-ketlik",
-      "Davriy ketma-ketlik"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 6,
-    "question": "Qaysi shart ketma-ketlikning qat'iy kamayuvchi ekanligini bildiradi?",
-    "options": [
-      "x_{n+1} < x_n (barcha n ∈ N uchun)",
-      "x_{n+1} ≤ x_n (barcha n ∈ N uchun)",
-      "x_{n+1} > x_n (barcha n ∈ N uchun)",
-      "x_{n+1} = x_n (barcha n ∈ N uchun)"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 7,
-    "question": "Ichma-ich joylashgan kesmalar [a_n, b_n] prinsipiga ko'ra, barcha kesmalarga tegishli nuqta qachon mavjud?",
-    "options": [
-      "Har doim mavjud bo'ladi",
-      "Faqat b_n - a_n → 0 bo'lganda",
-      "Faqat a_n > 0 bo'lganda",
-      "Faqat n chekli bo'lganda"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 8,
-    "question": "Ketma-ketlikning yuqori limiti (lim sup x_n) nimaga teng?",
-    "options": [
-      "Barcha qismiy limitlarning eng kattasiga",
-      "Ketma-ketlikning birinchi hadiga",
-      "Barcha qismiy limitlarning eng kichigiga",
-      "Oxirgi hadiga"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 9,
-    "question": "f(-x) = f(x) tenglik bajarilsa, f(x) qanday funksiya bo'ladi?",
-    "options": [
-      "Juft funksiya",
-      "Toq funksiya",
-      "Davriy funksiya",
-      "O'zgarmas funksiya"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 10,
-    "question": "f(-x) = -f(x) tenglik bajarilsa, f(x) qanday funksiya bo'ladi?",
-    "options": [
-      "Toq funksiya",
-      "Juft funksiya",
-      "Monoton funksiya",
-      "Teskari funksiya"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 11,
-    "question": "Funksiyaning x_0 nuqtadagi limiti mavjud bo'lishi uchun chap va o'ng limitlar qanday bo'lishi kerak?",
-    "options": [
-      "Ikkalasi ham mavjud va o'zaro teng bo'lishi kerak",
-      "Faqat o'ng limiti mavjud bo'lishi yetarli",
-      "Faqat chap limiti mavjud bo'lishi yetarli",
-      "Ikkalasi ham 0 ga teng bo'lishi shart"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 12,
-    "question": "Agar lim(x→a) α(x) = 0 bo'lsa, α(x) x → a da qanday funksiya deyiladi?",
-    "options": [
-      "Cheksiz kichik funksiya",
-      "Cheksiz katta funksiya",
-      "Uzluksiz funksiya",
-      "Davriy funksiya"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 13,
-    "question": "f(x) funksiya x_0 nuqtada uzluksiz bo'lishi uchun lim(x→x_0) f(x) nimaga teng bo'lishi kerak?",
-    "options": [
-      "f(x_0) ga",
-      "0 ga",
-      "∞ ga",
-      "1 ga"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 14,
-    "question": "Ikki uzluksiz funksiyaning yig'indisi va ko'paytmasi qanday funksiya hisoblanadi?",
-    "options": [
-      "Uzluksiz funksiya",
-      "Uzilishli funksiya",
-      "Faqat toq funksiya",
-      "Faqat juft funksiya"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 15,
-    "question": "Kantor teoremasiga ko'ra, yopiq va chegaralangan [a, b] kesmada uzluksiz funksiya qanday xossaga ega?",
-    "options": [
-      "Tekis uzluksiz bo'ladi",
-      "Qat'iy o'suvchi bo'ladi",
-      "Hosilaga ega bo'lmaydi",
-      "Davriy bo'ladi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 16,
-    "question": "O'zgarmas C sonning hosilasi (C)' nimaga teng?",
-    "options": [
-      "0 ga",
-      "1 ga",
-      "C ga",
-      "x ga"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 17,
-    "question": "Lopital qoidasi asosan qanday aniqlmasliklarni ochishda qo'llaniladi?",
-    "options": [
-      "0/0 va ∞/∞ ko'rinishidagi aniqlmasliklarda",
-      "Faqat 1^∞ ko'rinishida",
-      "Faqat 0 · ∞ ko'rinishida",
-      "Faqat ∞ - ∞ ko'rinishida"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 18,
-    "question": "Monoton o'suvchi va yuqoridan chegaralangan ketma-ketlik qanday bo'ladi?",
-    "options": [
-      "Chekli limitga yaqinlashadi",
-      "Cheksizlikka intiladi",
-      "Limitga ega emas",
-      "Faqat manfiy bo'ladi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 19,
-    "question": "Bol'sano-Veyershtrass teoremasiga ko'ra, har qanday chegaralangan ketma-ketlikda nima mavjud?",
-    "options": [
-      "Yaqinlashuvchi qismiy ketma-ketlik",
-      "Faqat o'suvchi qismiy ketma-ketlik",
-      "Nolga intiluvchi ketma-ketlik",
-      "Davriy ketma-ketlik"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 20,
-    "question": "x → 0 da sin(x) ga ekvivalent cheksiz kichik funksiya qaysi?",
-    "options": [
-      "x",
-      "x^2",
-      "cos(x)",
-      "1/x"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 21,
-    "question": "lim(x→0) (sin x) / x birinchi ajoyib limit nimaga teng?",
-    "options": [
-      "1",
-      "0",
-      "∞",
-      "e"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 22,
-    "question": "lim(n→∞) (1 + 1/n)^n ikkinchi ajoyib limit nimaga teng?",
-    "options": [
-      "e",
-      "1",
-      "0",
-      "π"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 23,
-    "question": "lim(n→∞) (3n^2 + 5n - 1) / (2n^2 - n + 4) limitni hisoblang.",
-    "options": [
-      "3/2",
-      "5/2",
-      "0",
-      "∞"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 24,
-    "question": "lim(x→2) (x^2 - 4) / (x^2 - 5x + 6) limitni hisoblang.",
-    "options": [
-      "-4",
-      "4",
-      "0",
-      "2"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 25,
-    "question": "f(x) = x^3 - 2x funksiyaning x_0 = 1 nuqtadagi hosilasi f'(1) nimaga teng?",
-    "options": [
-      "1",
-      "3",
-      "-1",
-      "2"
-    ],
-    "answer": 0
-  }
-]
-```[cite: 5, 6, 8, 9, 10, 15]
-
----
-
-### 2. `public/data/it_128.json` — *Axborot texnologiyalari (128 talik baza)*[cite: 17]
-
-```json
-[
-  {
-    "id": 1,
-    "question": "Ma'lumot (Data) va axborot (Information) o'rtasidagi asosiy farq nimada?",
-    "options": [
-      "Ma'lumot — xom fakt/belgilar, axborot — kontekst berib, mazmunli holga keltirilgan ma'lumot",
-      "Ikkalasi ham faqat matn ko'rinishidagi fayllardir",
-      "Ma'lumot faqat operativ xotirada saqlanadi",
-      "Farqi yo'q, bir xil tushuncha"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 2,
-    "question": "GIGO (Garbage In, Garbage Out) tamoyili nimani anglatadi?",
-    "options": [
-      "Kirishga noto'g'ri ma'lumot berilsa, chiqishda ham noto'g'ri natija olinadi",
-      "Fayllarni o'chirishda savatdan (Trash) tozalash qoidasi",
-      "Internet tezligining pasayish hodisasi",
-      "Dasturni o'chirib qayta o'rnatish usuli"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 3,
-    "question": "1 bayt necha bitga teng?",
-    "options": [
-      "8 bit",
-      "10 bit",
-      "16 bit",
-      "1024 bit"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 4,
-    "question": "Markaziy protsessor (CPU) ning arifmetik-mantiqiy qurilmasi (ALU) qanday vazifani bajaradi?",
-    "options": [
-      "Arifmetik va mantiqiy amallarni bajaradi",
-      "Fayllarni uzoq muddatga diskda saqlaydi",
-      "Tasvirni monitor yorqinligiga moslaydi",
-      "Tarmoq kabelidan signal qabul qiladi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 5,
-    "question": "RAM va ROM o'rtasidagi asosiy farq qaysi?",
-    "options": [
-      "RAM vaqtinchalik xotira (quvvat o'chsa tozalanadi), ROM esa doimiy o'qish xotirasi",
-      "ROM foydalanuvchi hujjatlarini saqlash uchun ishlatiladi",
-      "RAM faqat qattiq diskda (HDD) joylashadi",
-      "RAM tezligi keshdan yuqori"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 6,
-    "question": "32-bitli va 64-bitli tizimlarning xotira bilan ishlashdagi asosiy farqi nimada?",
-    "options": [
-      "64-bitli tizim 4 GB dan ortiq operativ xotirani (RAM) samarali manzillay oladi",
-      "32-bitli tizim faqat Linuxda ishlaydi",
-      "64-bitli tizimda Word va Excel ishlamaydi",
-      "Farqi faqat ekran o'lchamida"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 7,
-    "question": "HDD ga qo'llaniladigan qaysi amalni SSD ga ko'p qilish tavsiya etilmaydi?",
-    "options": [
-      "Muntazam defragmentatsiya qilish",
-      "Fayllarni nusxalash",
-      "Operatsion tizimni o'rnatish",
-      "Fayllarni o'chirish"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 8,
-    "question": "3-2-1 backup qoidasining mazmuni nima?",
-    "options": [
-      "3 nusxa ma'lumot, 2 xil tashuvchida, 1 nusxasi tashqarida/bulutda",
-      "3 ta parol, 2 ta antivirus, 1 ta brauzer",
-      "3 kunda 2 marta, 1 soat davomida saqlash",
-      "3 ta papka, 2 ta arxiv, 1 ta disk"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 9,
-    "question": "Qaysi fayl tizimiga 4 GB dan katta (masalan, 5 GB li) bitta faylni yozib bo'lmaydi?",
-    "options": [
-      "FAT32",
-      "NTFS",
-      "exFAT",
-      "APFS"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 10,
-    "question": "DNS (Domain Name System) nima vazifani bajaradi?",
-    "options": [
-      "Domen nomini (masalan, hemis.samdpi.uz) IP manzilga aylantiradi",
-      "Fayllarni ZIP arxivga siqadi",
-      "Parollarni shifrlab saqlaydi",
-      "Printerga hujjat yuboradi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 11,
-    "question": "HTTP va HTTPS o'rtasidagi asosiy farq nimada?",
-    "options": [
-      "HTTPS ma'lumotlarni SSL/TLS orqali shifrlab uzatadi",
-      "HTTPS faqat rasmlarni ko'rsatadi",
-      "HTTP faqat mobil qurilmalarda ishlaydi",
-      "Farqi faqat port raqamida, xavfsizlik bir xil"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 12,
-    "question": "Ikki bosqichli autentifikatsiya (2FA) hisobni qanday himoya qiladi?",
-    "options": [
-      "Paroldan tashqari ikkinchi tasdiqlash omilini (kod/ilova) ham talab qiladi",
-      "Parolni avtomatik o'chirib tashlaydi",
-      "Internet tezligini oshiradi",
-      "Fayllarni Google Diskka yuklaydi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 13,
-    "question": "Excel/Sheets da =IF(D2>=60;\"O'tdi\";\"O'tmadi\") formulasi nimani bajaradi?",
-    "options": [
-      "D2 katakdagi qiymat 60 yoki undan katta bo'lsa \"O'tdi\", aks holda \"O'tmadi\" chiqaradi",
-      "D2 dan D60 gacha sonlarni qo'shadi",
-      "60 ta qatorni o'chiradi",
-      "Foizni hisoblaydi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 14,
-    "question": "Excel da mutlaq havola ($A$1) belgisi ($) nima uchun ishlatiladi?",
-    "options": [
-      "Formula boshqa kataklarga nusxalanganda ustun va qator o'zgarmasligi uchun",
-      "Sonni valyuta formatida ko'rsatish uchun",
-      "Xatolikni yashirish uchun",
-      "Katakni qulflash uchun"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 15,
-    "question": "=VLOOKUP(E2;A2:C100;3;0) formulasidagi oxirgi 0 parametri nimani bildiradi?",
-    "options": [
-      "Aniq moslik (exact match) bo'yicha qidirishni",
-      "Ustun raqamini",
-      "Xatolik bo'lsa 0 chiqarishni",
-      "Jadvalni teskari saralashni"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 16,
-    "question": "PowerPoint / Taqdimotda \"Образец слайдов\" (Slide Master) nima uchun kerak?",
-    "options": [
-      "Barcha slaydlarga yagona dizayn, shrift va logotipni markazlashgan holda qo'llash uchun",
-      "Videoni MP4 formatga o'tkazish uchun",
-      "Slaydlar sonini sanash uchun",
-      "Matnni tarjima qilish uchun"
-    ],
-    "answer": 0
-  }
-]
-```[cite: 17]
-
----
-
-### 3. `public/data/tjm.json` — *Ta’lim, jamiyat, madaniyat*[cite: 19]
-
-```json
-[
-  {
-    "id": 1,
-    "question": "Madaniyatning jamiyat iqtisodiy taraqqiyotiga asoslanishi deganda nima tushuniladi?",
-    "options": [
-      "Jamiyatning moddiy-iqtisodiy rivoji madaniy imkoniyatlar va sharoitlarga bevosita ta'sir ko'rsatishi",
-      "Iqtisodiyot madaniyatga umuman bog'liq emasligi",
-      "Madaniyat faqat san'at asarlaridan iboratligi",
-      "Iqtisodiy o'sish faqat tashqi yordamga bog'liqligi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 2,
-    "question": "Madaniyat rivojlanishining vorislik qonuni nimani ifodalaydi?",
-    "options": [
-      "Har bir yangi davr avvalgi avlodlar yaratgan madaniy merosni o'zlashtirib, boyitib davom ettirishini",
-      "Eski madaniy qadriyatlarning butunlay yo'q qilinishini",
-      "Faqat bitta xalq madaniyatining ustunligini",
-      "Madaniyatda tarixiy bog'liqlik yo'qligini"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 3,
-    "question": "\"Ajdodlarimiz merosi — ta'lim-tarbiya asosi\" iborasining mazmuni nimada?",
-    "options": [
-      "Tarixiy-ma'naviy meros va allomalar o'gitlari yosh avlodni barkamol tarbiyalashning muhim tayanchi ekanligida",
-      "Faqat zamonaviy axborot vositalari tarbiya berishida",
-      "Tarixiy merosni o'rganish shart emasligida",
-      "Tarbiya faqat maktabgacha yoshda cheklanishida"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 4,
-    "question": "\"Ma'naviy jasorat\" tushunchasi qanday mazmunga ega?",
-    "options": [
-      "Haqiqat, adolat, el-yurt manfaati va e'tiqod yo'lida qiyinchilik hamda sinovlardan qo'rqmay turish fazilati",
-      "Jismoniy kuch namoyish etish",
-      "Barcha qarorlarga ko'r-ko'rona qo'shilish",
-      "Faqat moddiy boylik orttirish"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 5,
-    "question": "\"Ma'naviy qadriyat\" tushunchasining mohiyati nimadan iborat?",
-    "options": [
-      "Inson va jamiyat hayotida yuksak ahamiyatga ega bo'lgan axloqiy, madaniy, tarixiy va ruhiy mezonlar majmui",
-      "Faqat ko'chmas mulk va valyuta zaxiralari",
-      "Vaqting-vaqti bilan o'zgarib turadigan moda",
-      "Faqat rasmiy hujjatlar ro'yxati"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 6,
-    "question": "\"Mahalla — ma'naviy tarbiya o'chog'i\" iborasi nimani anglatadi?",
-    "options": [
-      "Mahallaning ahillik, o'zaro yordam, an'ana va ijtimoiy tarbiya muhitini shakllantirishdagi o'rni",
-      "Mahallaning faqat kommunal to'lov yig'ish vazifasi",
-      "Mahallada faqat sport musobaqalari o'tkazilishi",
-      "Oilaning tarbiyaviy rolini bekor qilish"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 7,
-    "question": "\"Ommaviy madaniyat\" ning salbiy jihatlari nimada ko'rinadi?",
-    "options": [
-      "Milliy qadriyatlarga zid, yuzaki, zo'ravonlik yoki axloqsizlikni targ'ib qiluvchi namunalarning kirib kelishida",
-      "Kitobxonlik va ilm-fanni rivojlantirishda",
-      "Milliy hunarmandchilikni qo'llab-quvvatlashda",
-      "Oila mustahkamligini kuchaytirishda"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 8,
-    "question": "Komil inson g'oyasining milliy-ma'naviy yuksalishdagi o'rni qanday?",
-    "options": [
-      "Aql, axloq, ma'rifat va vatanparvarlik uyg'unlashgan yetuk shaxsni tarbiyalash orqali jamiyatni yuksaltiradi",
-      "Faqat bitta kasb egasini tayyorlash bilan cheklanadi",
-      "Milliy an'analardan voz kechishni talab qiladi",
-      "Faqat nazariy bahs sifatida qoladi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 9,
-    "question": "\"Ta'lim\", \"tarbiya\" va \"ma'naviyat\" tushunchalarining uzviyligi nimada namoyon bo'ladi?",
-    "options": [
-      "Bilim (ta'lim) va axloqiy-ma'naviy fazilat (tarbiya) birgalikda komil shaxsni shakllantirishida",
-      "Ular bir-biridan butunlay mustaqil va aloqasiz ishlashida",
-      "Tarbiya faqat kattalarga, ta'lim faqat bolalarga tegishli bo'lishida",
-      "Ma'naviyat faqat darsliklarda yozilishida"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 10,
-    "question": "\"Yangi O'zbekiston — ma'rifatli jamiyat\" tamoyili nimaga tayangan?",
-    "options": [
-      "Bilim, ilm-fan, yuksak ma'naviyat va zamonaviy tafakkurni taraqqiyotning asosiy omili deb bilishga",
-      "Ilm-fanni ikkinchi darajaga surishga",
-      "Yopiq axborot muhitini yaratishga",
-      "Faqat xomashyo eksportiga"
-    ],
-    "answer": 0
-  }
-]
-```[cite: 19]
-
----
-
-### 4. `public/data/fan_4.json` — *Tanqidiy-ijodiy fikrlash va dizayn*[cite: 18]
-
-```json
-[
-  {
-    "id": 1,
     "question": "Kasbiy maqsad tushunchasi nimani anglatadi?",
     "options": [
       "Mutaxassisning o'z kasbiy faoliyatida erishmoqchi bo'lgan aniq natijalari va rivojlanish yo'nalishi",
@@ -600,6 +12,17 @@
   },
   {
     "id": 2,
+    "question": "Pedagogik faoliyatda motivatsiyaning asosiy ahamiyati nimadan iborat?",
+    "options": [
+      "O'qituvchi va o'quvchilarning faolligini oshirib, ta'lim sifatini yuksaltiradi",
+      "Faqat hisobot topshirishni osonlashtiradi",
+      "Dars soatlarini qisqartiradi",
+      "Baholash mezonlarini bekor qiladi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 3,
     "question": "Ichki va tashqi motivatsiya o'rtasidagi farq nimada?",
     "options": [
       "Ichki motivatsiya qiziqish va o'zini rivojlantirishdan, tashqi motivatsiya rag'bat, baho yoki mukofotdan kelib chiqadi",
@@ -610,7 +33,7 @@
     "answer": 0
   },
   {
-    "id": 3,
+    "id": 4,
     "question": "SMART usuli bo'yicha maqsad qanday xususiyatlarga ega bo'lishi kerak?",
     "options": [
       "Aniq (Specific), o'lchanadigan (Measurable), erishish mumkin (Achievable), dolzarb (Relevant) va vaqt bilan chegaralangan (Time-bound)",
@@ -621,7 +44,18 @@
     "answer": 0
   },
   {
-    "id": 4,
+    "id": 5,
+    "question": "Akademik halollik tushunchasi nimani anglatadi?",
+    "options": [
+      "O'quv va ilmiy ishda halollik, mustaqillik, manbalarga to'g'ri murojaat va plagiatga yo'l qo'ymaslik",
+      "Faqat imtihonda ko'chirmaslikning o'zi",
+      "Barcha vazifalarni boshqaga yozdirish",
+      "Manba ko'rsatmasdan tayyor matn ishlatish"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 6,
     "question": "Plagiat nima?",
     "options": [
       "Boshqaning g'oyasi, matni yoki asarini manbasini ko'rsatmay o'ziniki qilib ko'rsatish",
@@ -632,7 +66,29 @@
     "answer": 0
   },
   {
-    "id": 5,
+    "id": 7,
+    "question": "Manfaatlar to'qnashuvi deganda nima tushuniladi?",
+    "options": [
+      "Shaxsiy manfaatlar xizmat yoki kasbiy majburiyatlarning xolis bajarilishiga ta'sir ko'rsatishi mumkin bo'lgan holat",
+      "Ikkita darsning bir vaqtga tushib qolishi",
+      "Kompyuter dasturlarining mos kelmasligi",
+      "Guruhda fikrlarning farq qilishi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 8,
+    "question": "Verbal va noverbal muloqot vositalarining farqi nimada?",
+    "options": [
+      "Verbal muloqot so'z va nutq orqali, noverbal muloqot esa mimika, imo-ishora, nigoh va ohang orqali kechadi",
+      "Noverbal muloqot faqat yozma matndan iborat",
+      "Verbal muloqot faqat imo-ishoralardan iborat",
+      "Ikkalasi faqat telefon orqali muloqotdir"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 9,
     "question": "Aqliy xarita (Mind Map) va klaster nima uchun qo'llaniladi?",
     "options": [
       "G'oyalar va tushunchalarni markaziy mavzu atrofida tizimli va vizual bog'lab tasvirlash uchun",
@@ -643,7 +99,51 @@
     "answer": 0
   },
   {
-    "id": 6,
+    "id": 10,
+    "question": "Qisqa muddatli va uzoq muddatli xotiraning asosiy farqi nimada?",
+    "options": [
+      "Qisqa muddatli xotira hajmi va saqlash vaqti cheklangan, uzoq muddatli xotira esa ma'lumotni uzoq saqlaydi",
+      "Uzoq muddatli xotira faqat bir necha soniya saqlaydi",
+      "Qisqa muddatli xotira faqat rasmlarni saqlaydi",
+      "Farqi yo'q, ikkalasi ham bir xil"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 11,
+    "question": "Birlamchi va ikkilamchi axborot manbalari o'rtasidagi farq nimada?",
+    "options": [
+      "Birlamchi manba — bevosita tadqiqot/hodisa natijasi, ikkilamchi manba — birlamchi manbalarni tahlil va umumlashtirish",
+      "Ikkilamchi manba doim birlamchisidan ishonchliroq",
+      "Birlamchi manba faqat internetdagi bloglardir",
+      "Farqi faqat sahifalar sonida"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 12,
+    "question": "Pedagogik refleksiya nima?",
+    "options": [
+      "O'qituvchining o'z faoliyati, qarorlari va natijalarini tanqidiy tahlil qilib, xulosa chiqarishi",
+      "Faqat o'quvchilarga uy vazifasi berish",
+      "Dars jadvalini chop etish",
+      "Baholarni o'zgartirish"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 13,
+    "question": "Pedagogik portfolio qanday vazifani bajaradi?",
+    "options": [
+      "Pedagogning kasbiy yutuqlari, ishlari va rivojlanish dinamikasini hujjatlashtirib ko'rsatadi",
+      "Faqat oylik maosh hisob-kitobini yuritadi",
+      "Dars xonalarini taqsimlaydi",
+      "Faqat o'quvchilar davomatini oladi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 14,
     "question": "Divergent va konvergent fikrlashning farqi nimada?",
     "options": [
       "Divergent fikrlash ko'p xil g'oyalar yaratadi, konvergent fikrlash esa eng maqbul yechimni tanlaydi",
@@ -654,7 +154,7 @@
     "answer": 0
   },
   {
-    "id": 7,
+    "id": 15,
     "question": "STEAM ta'lim texnologiyasining tarkibiy qismlari qaysilar?",
     "options": [
       "Science, Technology, Engineering, Arts, Mathematics",
@@ -665,7 +165,18 @@
     "answer": 0
   },
   {
-    "id": 8,
+    "id": 16,
+    "question": "SCAMPER metodining asosiy vazifasi nimadan iborat?",
+    "options": [
+      "Mavjud g'oya yoki obyektni o'zgartirish, birlashtirish, moslashtirish kabi usullar bilan yangi yechim topish",
+      "Matndagi imloviy xatolarni tekshirish",
+      "Statistik hisobot tuzish",
+      "Test ballarini qo'shish"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 17,
     "question": "Blum taksonomiyasining yuqori darajalariga qaysilar kiradi?",
     "options": [
       "Baholash (Evaluating) va Yaratish (Creating)",
@@ -676,7 +187,7 @@
     "answer": 0
   },
   {
-    "id": 9,
+    "id": 18,
     "question": "Dizayn tafakkuri (Design Thinking) da birinchi qadam odatda nima?",
     "options": [
       "Empatiya — foydalanuvchi ehtiyoji va muammosini chuqur anglash",
@@ -687,7 +198,29 @@
     "answer": 0
   },
   {
-    "id": 10,
+    "id": 19,
+    "question": "Prototiplashning ta'limiy ahamiyati nimada?",
+    "options": [
+      "G'oyani tezkor va kam xarajatli maket/namuna shaklida sinab ko'rib, kamchiliklarni erta aniqlash imkonini beradi",
+      "Faqat yakuniy qimmat qurilma yasashni talab qiladi",
+      "G'oyani tekshirmasdan qabul qilishga undaydi",
+      "Faqat nazariy matn yozishdan iborat"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 20,
+    "question": "Brainstorming (aqliy hujum) ning asosiy qoidalaridan biri qaysi?",
+    "options": [
+      "G'oyalar yaratish bosqichida tanqidni vaqtincha to'xtatib, ko'proq g'oya chiqarish",
+      "Birinchi g'oyadayoq bahslashib rad etish",
+      "Faqat bitta kishi gapirishi",
+      "Yangi g'oyalarni yozmaslik"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 21,
     "question": "Sun'iy intellektdagi \"gallyutsinatsiya\" hodisasi nimani anglatadi?",
     "options": [
       "AI ishonchli ohangda noto'g'ri yoki o'ylab topilgan ma'lumot berishi holatini",
@@ -696,15 +229,49 @@
       "Fayl formatining o'zgarishini"
     ],
     "answer": 0
+  },
+  {
+    "id": 22,
+    "question": "Samarali prompt yozishda nimaga e'tibor berish kerak?",
+    "options": [
+      "Vazifa, kontekst, format va cheklovlarni aniq va tushunarli ifodalashga",
+      "Mumkin qadar mavhum va qisqa so'z tashlashga",
+      "Hech qanday maqsad ko'rsatmaslikka",
+      "Faqat bitta so'z yozishga"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 23,
+    "question": "Aralash ta'lim (Blended Learning) nimani anglatadi?",
+    "options": [
+      "An'anaviy yuzma-yuz o'qitish va raqamli/onlayn resurslarning uyg'unligini",
+      "Faqat televizor orqali dars o'tishni",
+      "Faqat kitob o'qishni",
+      "Imtihonlarni bekor qilishni"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 24,
+    "question": "Inklyuziv ta'limning asosiy maqsadi nima?",
+    "options": [
+      "Barcha o'quvchilarning, jumladan alohida ta'lim ehtiyojiga ega bolalarning sifatli ta'limda teng ishtirokini ta'minlash",
+      "Faqat maxsus maktablarda o'qitish",
+      "Ayrim guruhlarni umumiy jarayondan ajratish",
+      "Faqat imtihon ballarini oshirish"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 25,
+    "question": "Capstone Project an'anaviy topshiriqlardan nimasi bilan farq qiladi?",
+    "options": [
+      "O'rganilgan bilim va ko'nikmalarni yaxlit amaliy yoki tadqiqot loyihasida birlashtirib namoyish etishi bilan",
+      "Faqat bitta qisqa test yechishdan iboratligi bilan",
+      "Hech qanday reja va tadqiqot talab qilmasligi bilan",
+      "Faqat lug'at yodlash bilan"
+    ],
+    "answer": 0
   }
 ]
-```[cite: 18]
-
----
-
-### Deploy qilish tartibi:
-1. GitHub repozitoriyangizdagi `public/data/` papkasiga kiring (agar `fan_4.json` hali bo'lmasa, **Add file → Create new file** qilib `public/data/fan_4.json` nomi bilan yarating; shuningdek `worker/index.js` da `fan_4` savollarini ham qaytarishi uchun `subjectId` tekshiruvida `fan_4` ni qo'llab-quvvatlang — hozirgi `worker/index.js` `/data/${subjectId}.json` ni o'qiydi, shuning uchun `fan_4.json` qo'yilsa avtomatik ishlaydi).
-2. Har bir JSON faylga mos kodni joylab **Commit changes** bosing.
-3. Cloudflare avtomatik deploy qilgach (1–2 daqiqa), Mini App'ni ochib test savollarini sinab ko'ring.
-
-Agar `it_300.json` yoki `tanqidiy-ijodiy` bo'yicha yana ko'proq savollar partiyasini qo'shishni xohlasangiz, ayting — davom ettirib beraman.
