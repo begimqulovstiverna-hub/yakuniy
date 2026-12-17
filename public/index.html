@@ -1,36 +1,441 @@
-<script>
-async function buySubject(id, title, price) {
-  try {
-    const res = await fetch('/api/create-order', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'X-Telegram-Init-Data': initData
-      },
-      body: JSON.stringify({ subject_id: id, provider: 'click' })
-    });
-    const data = await res.json();
-    if (!res.ok) {
-      tg.showAlert(data.error);
-      return;
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yakuniy Nazorat Testlari</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
-    if (data.payment_url) {
-      tg.openLink(data.payment_url);
-      tg.showAlert(
-        `Buyurtma tokeni: ${data.order_id}\n` +
-        `Fan: ${data.subject_title}\n` +
-        `To'lov yakunlangach, faqat ushbu fan avtomatik ochiladi.`
-      );
-    } else {
-      tg.showAlert(
-        `Buyurtma tokeni yaratildi: ${data.order_id}\n` +
-        `Fan: ${data.subject_title} (${price.toLocaleString()} so'm)\n\n` +
-        `Eslatma: Click/Payme merchant kalitlari (CLICK_MERCHANT_ID, CLICK_SERVICE_ID) Cloudflare Variables'ga qo'shilgach, to'lov sahifasiga avtomatik o'tadi.`
-      );
+    body {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 16px;
+      min-height: 100vh;
     }
-  } catch (e) {
-    tg.showAlert('Xatolik: ' + e.message);
-  }
-}
-</script>
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .header {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .header h1 {
+      font-size: 18px;
+      margin-bottom: 4px;
+    }
+
+    .sub-info {
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    .badge {
+      background: #0ea5e9;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 999px;
+    }
+
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .card-desc {
+      font-size: 13px;
+      color: #cbd5e1;
+      margin-bottom: 10px;
+    }
+
+    .card-meta {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    .price {
+      font-size: 15px;
+      font-weight: 700;
+      color: #38bdf8;
+      white-space: nowrap;
+    }
+
+    .actions {
+      margin-top: 12px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: none;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .btn-primary {
+      background: #2563eb;
+      color: #fff;
+    }
+
+    .btn-success {
+      background: #16a34a;
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: #334155;
+      color: #f8fafc;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid #334155;
+      margin-bottom: 8px;
+      padding: 12px;
+    }
+
+    .option-btn.correct {
+      background: #14532d;
+      border-color: #22c55e;
+    }
+
+    .option-btn.wrong {
+      background: #7f1d1d;
+      border-color: #ef4444;
+    }
+
+    .status-pill {
+      display: inline-block;
+      font-size: 12px;
+      padding: 4px 8px;
+      border-radius: 8px;
+      margin-top: 6px;
+    }
+
+    .status-paid {
+      background: rgba(34, 197, 94, 0.15);
+      color: #4ade80;
+    }
+
+    .status-locked {
+      background: rgba(248, 113, 113, 0.15);
+      color: #f87171;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <h1>Yakuniy Nazorat Testlari</h1>
+        <div class="sub-info" id="userInfo">Foydalanuvchi tekshirilmoqda...</div>
+      </div>
+      <span class="badge" id="phoneBadge">Raqam kutilmoqda</span>
+    </div>
+
+    <div id="subjectsView"></div>
+
+    <div id="quizView" class="card hidden">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <button class="btn-secondary" onclick="backToSubjects()">← Fanlarga qaytish</button>
+        <div id="quizProgress" class="sub-info"></div>
+      </div>
+      <div id="questionText" class="card-title" style="margin-bottom: 14px;"></div>
+      <div id="optionsList"></div>
+      <div class="actions">
+        <button id="nextBtn" class="btn-primary hidden" onclick="nextQuestion()">Keyingi savol →</button>
+      </div>
+    </div>
+
+    <div id="resultView" class="card hidden">
+      <h2 class="card-title">Test yakunlandi!</h2>
+      <p id="resultText" class="card-desc"></p>
+      <div class="actions">
+        <button class="btn-primary" onclick="backToSubjects()">Fanlar ro'yxatiga qaytish</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tg = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
+    if (tg) {
+      tg.ready();
+      tg.expand();
+    }
+
+    const initData = tg ? tg.initData : '';
+
+    let currentQuestions = [];
+    let currentIndex = 0;
+    let score = 0;
+    let answered = false;
+
+    async function loadMe() {
+      const subjectsView = document.getElementById('subjectsView');
+      const userInfo = document.getElementById('userInfo');
+      const phoneBadge = document.getElementById('phoneBadge');
+
+      if (!initData) {
+        userInfo.textContent = "Ilovani Telegram bot ichidan oching.";
+        subjectsView.innerHTML = `<div class="card"><p class="card-desc">Telegram Mini App ma'lumotlari topilmadi. Botga kirib tugma orqali oching.</p></div>`;
+        return;
+      }
+
+      try {
+        const res = await fetch('/api/me', {
+          headers: {
+            'X-Telegram-Init-Data': initData
+          }
+        });
+        const data = await res.json();
+
+        if (!res.ok) {
+          userInfo.textContent = data.error || "Xatolik yuz berdi";
+          return;
+        }
+
+        const name = data.user?.first_name || data.user?.username || "Talaba";
+        userInfo.textContent = `Foydalanuvchi: ${name}`;
+
+        if (data.user?.phone_number) {
+          phoneBadge.textContent = data.user.phone_number;
+        } else {
+          phoneBadge.textContent = "Raqam tasdiqlanmagan";
+        }
+
+        renderSubjects(data.subjects || []);
+      } catch (e) {
+        userInfo.textContent = "Server bilan bog'lanishda xato: " + e.message;
+      }
+    }
+
+    function renderSubjects(subjects) {
+      const view = document.getElementById('subjectsView');
+      view.classList.remove('hidden');
+      document.getElementById('quizView').classList.add('hidden');
+      document.getElementById('resultView').classList.add('hidden');
+
+      if (!subjects.length) {
+        view.innerHTML = `<div class="card"><p class="card-desc">Hozircha fanlar ro'yxati bo'sh.</p></div>`;
+        return;
+      }
+
+      view.innerHTML = subjects.map(sub => {
+        const isPaid = sub.status === 'paid';
+        const safeTitle = String(sub.title).replace(/'/g, "\\'");
+
+        return `
+          <div class="card">
+            <div class="card-top">
+              <div>
+                <div class="card-title">${sub.title}</div>
+                <div class="card-desc">${sub.description || ''}</div>
+                <div class="card-meta">Savollar soni: ${sub.question_count || 0} ta</div>
+                <span class="status-pill ${isPaid ? 'status-paid' : 'status-locked'}">
+                  ${isPaid ? '✓ Sotib olingan (Faol)' : '🔒 Yopiq'}
+                </span>
+              </div>
+              <div class="price">${Number(sub.price_uzs || 0).toLocaleString()} so'm</div>
+            </div>
+            <div class="actions">
+              ${
+                isPaid
+                  ? `<button class="btn-success" onclick="startQuiz('${sub.id}')">Testni boshlash</button>`
+                  : `<button class="btn-primary" onclick="buySubject('${sub.id}', '${safeTitle}', ${Number(sub.price_uzs || 0)})">Sotib olish</button>`
+              }
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function buySubject(id, title, price) {
+      try {
+        const res = await fetch('/api/create-order', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'X-Telegram-Init-Data': initData
+          },
+          body: JSON.stringify({ subject_id: id, provider: 'click' })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          if (tg) tg.showAlert(data.error);
+          else alert(data.error);
+          return;
+        }
+
+        const msg =
+          `Buyurtma tokeni: ${data.order_id}\n` +
+          `Fan: ${data.subject_title} (${Number(price).toLocaleString()} so'm)\n` +
+          `To'lov tasdiqlangach, faqat ushbu fan avtomatik ochiladi.`;
+
+        if (data.payment_url && tg) {
+          tg.openLink(data.payment_url);
+          tg.showAlert(msg);
+        } else if (tg) {
+          tg.showAlert(msg + `\n\nEslatma: Click/Payme sozlamalari Cloudflare Variables'ga qo'shilgach, to'lov sahifasiga avtomatik o'tadi.`);
+        } else {
+          alert(msg);
+        }
+      } catch (e) {
+        if (tg) tg.showAlert('Xatolik: ' + e.message);
+        else alert('Xatolik: ' + e.message);
+      }
+    }
+
+    async function startQuiz(subjectId) {
+      try {
+        const res = await fetch(`/api/questions?subject_id=${encodeURIComponent(subjectId)}`, {
+          headers: {
+            'X-Telegram-Init-Data': initData
+          }
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          if (tg) tg.showAlert(data.error);
+          else alert(data.error);
+          return;
+        }
+
+        currentQuestions = data.questions || [];
+        if (!currentQuestions.length) {
+          if (tg) tg.showAlert("Ushbu fan uchun savollar hali kiritilmagan.");
+          else alert("Ushbu fan uchun savollar hali kiritilmagan.");
+          return;
+        }
+
+        currentIndex = 0;
+        score = 0;
+        document.getElementById('subjectsView').classList.add('hidden');
+        document.getElementById('resultView').classList.add('hidden');
+        document.getElementById('quizView').classList.remove('hidden');
+        showQuestion();
+      } catch (e) {
+        if (tg) tg.showAlert('Xatolik: ' + e.message);
+        else alert('Xatolik: ' + e.message);
+      }
+    }
+
+    function showQuestion() {
+      answered = false;
+      document.getElementById('nextBtn').classList.add('hidden');
+
+      const q = currentQuestions[currentIndex];
+      document.getElementById('quizProgress').textContent = `Savol ${currentIndex + 1} / ${currentQuestions.length}`;
+      document.getElementById('questionText').textContent = q.question;
+
+      const optionsList = document.getElementById('optionsList');
+      optionsList.innerHTML = '';
+
+      (q.options || []).forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'option-btn';
+        btn.textContent = opt;
+        btn.onclick = () => selectAnswer(idx, btn);
+        optionsList.appendChild(btn);
+      });
+    }
+
+    function selectAnswer(selectedIdx, btnEl) {
+      if (answered) return;
+      answered = true;
+
+      const q = currentQuestions[currentIndex];
+      const buttons = document.querySelectorAll('.option-btn');
+
+      buttons.forEach((b, i) => {
+        if (i === q.answer) {
+          b.classList.add('correct');
+        }
+      });
+
+      if (selectedIdx === q.answer) {
+        score++;
+      } else {
+        btnEl.classList.add('wrong');
+      }
+
+      const nextBtn = document.getElementById('nextBtn');
+      nextBtn.textContent = currentIndex + 1 === currentQuestions.length ? "Natijani ko'rish" : "Keyingi savol →";
+      nextBtn.classList.remove('hidden');
+    }
+
+    function nextQuestion() {
+      currentIndex++;
+      if (currentIndex < currentQuestions.length) {
+        showQuestion();
+      } else {
+        showResult();
+      }
+    }
+
+    function showResult() {
+      document.getElementById('quizView').classList.add('hidden');
+      document.getElementById('resultView').classList.remove('hidden');
+      const percent = Math.round((score / currentQuestions.length) * 100);
+      document.getElementById('resultText').textContent =
+        `To'g'ri javoblar: ${score} / ${currentQuestions.length} ta (${percent}%)`;
+    }
+
+    function backToSubjects() {
+      loadMe();
+    }
+
+    loadMe();
+  </script>
+</body>
+</html>
