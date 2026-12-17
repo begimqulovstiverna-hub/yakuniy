@@ -1,36 +1,36 @@
 <script>
 async function buySubject(id, title, price) {
-      try {
-        const res = await fetch('/api/create-order', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'X-Telegram-Init-Data': initData
-          },
-          body: JSON.stringify({ subject_id: id, provider: 'click' })
-        });
-        const data = await res.json();
-        if (!res.ok) {
-          tg.showAlert(data.error);
-          return;
-        }
-
-        if (data.payment_url) {
-          tg.openLink(data.payment_url);
-          tg.showAlert(
-            `Buyurtma tokeni: ${data.order_id}\n` +
-            `Fan: ${data.subject_title}\n` +
-            `To'lov yakunlangach, faqat ushbu fan avtomatik ochiladi.`
-          );
-        } else {
-          tg.showAlert(
-            `Buyurtma tokeni yaratildi: ${data.order_id}\n` +
-            `Fan: ${data.subject_title} (${price.toLocaleString()} so'm)\n\n` +
-            `Eslatma: Click/Payme merchant kalitlari (CLICK_MERCHANT_ID, CLICK_SERVICE_ID) Cloudflare Variables'ga qo'shilgach, to'lov sahifasiga avtomatik o'tadi.`
-          );
-        }
-      } catch (e) {
-        tg.showAlert('Xatolik: ' + e.message);
-      }
+  try {
+    const res = await fetch('/api/create-order', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Telegram-Init-Data': initData
+      },
+      body: JSON.stringify({ subject_id: id, provider: 'click' })
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      tg.showAlert(data.error);
+      return;
     }
+
+    if (data.payment_url) {
+      tg.openLink(data.payment_url);
+      tg.showAlert(
+        `Buyurtma tokeni: ${data.order_id}\n` +
+        `Fan: ${data.subject_title}\n` +
+        `To'lov yakunlangach, faqat ushbu fan avtomatik ochiladi.`
+      );
+    } else {
+      tg.showAlert(
+        `Buyurtma tokeni yaratildi: ${data.order_id}\n` +
+        `Fan: ${data.subject_title} (${price.toLocaleString()} so'm)\n\n` +
+        `Eslatma: Click/Payme merchant kalitlari (CLICK_MERCHANT_ID, CLICK_SERVICE_ID) Cloudflare Variables'ga qo'shilgach, to'lov sahifasiga avtomatik o'tadi.`
+      );
+    }
+  } catch (e) {
+    tg.showAlert('Xatolik: ' + e.message);
+  }
+}
 </script>
