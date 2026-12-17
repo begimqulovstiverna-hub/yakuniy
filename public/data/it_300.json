@@ -358,5 +358,1085 @@
     ],
     "answer": 3,
     "explanation": "u = x² almashtirish: du = 2x dx. Integral ∫eᵘ du = eᵘ + C = e^{x²} + C. Tekshirish: (e^{x²})' = e^{x²}·2x ✓. (Agar integral ∫x·e^{x²}dx bo'lsa, javob e^{x²}/2 + C bo'lardi.)"
+  },
+  {
+    "id": 31,
+    "question": "Ratsional kasrlarni sodda kasrlarga yoyib integrallash. ∫ dx/(x² − 1) integralni hisoblang.",
+    "options": [
+      "½·ln|(x + 1)/(x − 1)| + C",
+      "ln|x² − 1| + C",
+      "½·ln|(x − 1)/(x + 1)| + C",
+      "arctg x + C"
+    ],
+    "answer": 2,
+    "explanation": "x² − 1 = (x − 1)(x + 1). Yoyamiz: 1/(x² − 1) = ½·[1/(x − 1) − 1/(x + 1)]. Tekshirish: ½·[(x + 1) − (x − 1)]/(x² − 1) = ½·2/(x² − 1) ✓. Integrallaymiz: ½·(ln|x − 1| − ln|x + 1|) + C = ½·ln|(x − 1)/(x + 1)| + C. Ishora tartibi muhim: x − 1 suratda."
+  },
+  {
+    "id": 32,
+    "question": "Irratsional funksiyalarni integrallash. Eyler almashtirishi (√(x² + 1) = t − x) yordamida ∫ dx/√(x² + 1) integralni hisoblang.",
+    "options": [
+      "arcsin x + C",
+      "ln|x + √(x² + 1)| + C",
+      "√(x² + 1) + C",
+      "½·ln|x + √(x² + 1)| + C"
+    ],
+    "answer": 1,
+    "explanation": "√(x² + 1) = t − x ⇒ x² + 1 = t² − 2tx + x² ⇒ x = (t² − 1)/(2t). Bunda dx = (t² + 1)/(2t²) dt va √(x² + 1) = t − x = (t² + 1)/(2t). Nisbat dx/√(x²+1) = dt/t. ∫ dt/t = ln|t| + C = ln|x + √(x² + 1)| + C. Bu «uzun logarifm» deb ataladigan jadval integrali."
+  },
+  {
+    "id": 33,
+    "question": "R(sin x, cos x) ko'rinishdagi trigonometrik funksiyalarni integrallash. Universal trigonometrik almashtirish qaysi javobda to'g'ri keltirilgan?",
+    "options": [
+      "t = tg(x/2); sin x = 2t/(1 + t²), cos x = (1 − t²)/(1 + t²), dx = 2dt/(1 + t²)",
+      "t = tg(x/2); sin x = (1 − t²)/(1 + t²), cos x = 2t/(1 + t²)",
+      "t = tg x; sin x = 2t/(1 + t²), cos x = (1 − t²)/(1 + t²)",
+      "t = sin x; cos x = 1/(1 + t²), dx = dt/(1 + t²)"
+    ],
+    "answer": 0,
+    "explanation": "Universal almashtirishda t = tg(x/2) olinadi. Tekshirish: x = 0 da t = 0, sin 0 = 0 = 2·0/(1 + 0) ✓, cos 0 = 1 = (1 − 0)/(1 + 0) ✓. Ikkinchi variantda sin va cos o'rni almashgan (x = 0 da sin x = 1 chiqib qoladi ✗). Natijada integral t bo'yicha ratsional kasrga keladi."
+  },
+  {
+    "id": 34,
+    "question": "Aniqmas integralning chiziqlilik xossasi (∫[a·f + b·g]dx = a∫f dx + b∫g dx). ∫(6x² − 4x + 5) dx ni hisoblang.",
+    "options": [
+      "2x³ − 4x² + 5x + C",
+      "6x³ − 4x² + 5x + C",
+      "2x³ − 2x² + C",
+      "2x³ − 2x² + 5x + C"
+    ],
+    "answer": 3,
+    "explanation": "Har bir hadni alohida integrallaymiz: ∫6x² dx = 6·x³/3 = 2x³; ∫4x dx = 4·x²/2 = 2x²; ∫5 dx = 5x. Natija: 2x³ − 2x² + 5x + C. Tekshirish (hosila olamiz): 6x² − 4x + 5 ✓."
+  },
+  {
+    "id": 35,
+    "question": "Yuqori tartibli hosilalar va Teylor formulasi. f(x) = e^{2x} funksiyaning x₀ = 0 nuqtadagi Teylor (Makloren) yoyilmasida x² oldidagi koeffitsiyentni toping.",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "x² oldidagi koeffitsiyent f″(0)/2!. f′ = 2e^{2x}, f″ = 4e^{2x}, f″(0) = 4. Koeffitsiyent: 4/2 = 2. Yoyilma: e^{2x} = 1 + 2x + 2x² + (4/3)x³ + … Tekshirish: e^t = 1 + t + t²/2 + … da t = 2x qo'ysak, (2x)²/2 = 2x²."
+  },
+  {
+    "id": 36,
+    "question": "Asosiy elementar funksiyalarning Teylor formulasi. sin x funksiyaning Makloren qatori dastlabki hadlari qaysi javobda to'g'ri?",
+    "options": [
+      "1 − x²/2! + x⁴/4! − …",
+      "x − x³/3! + x⁵/5! − …",
+      "1 + x + x²/2! + x³/3! + …",
+      "x + x³/3! + x⁵/5! + …"
+    ],
+    "answer": 1,
+    "explanation": "sin x faqat toq darajalar qatnashadi (u toq funksiya) va ishoralar almashinadi: x − x³/6 + x⁵/120 − … Ikkinchi variant — cos x, uchinchisi — eˣ, to'rtinchisi — sh x qatori. Tekshirish: x = 0,1 da sin 0,1 ≈ 0,0998334, x − x³/6 = 0,1 − 0,0001667 = 0,0998333 ✓."
+  },
+  {
+    "id": 37,
+    "question": "Funksiya limitining Geyne ta'rifi qaysi javobda to'g'ri keltirilgan?",
+    "options": [
+      "lim_{x→a} f(x) = A ⇔ a ga intiluvchi har qanday x_n (x_n ≠ a) ketma-ketlik uchun f(x_n) → A",
+      "lim_{x→a} f(x) = A ⇔ a ga intiluvchi biror x_n ketma-ketlik uchun f(x_n) → A",
+      "lim_{x→a} f(x) = A ⇔ A ga intiluvchi har qanday x_n uchun f(x_n) → a",
+      "lim_{x→a} f(x) = A ⇔ faqat monoton x_n → a uchun f(x_n) → A"
+    ],
+    "answer": 0,
+    "explanation": "Geyne ta'rifi ketma-ketliklar tilida: «har qanday» ketma-ketlik uchun. Bitta ketma-ketlik yetarli emas: f(x) = sin(1/x) uchun x_n = 1/(πn) → 0 da f(x_n) = 0 → 0, lekin x_n = 1/(π/2 + 2πn) da f(x_n) = 1 → 1 — demak limit mavjud emas."
+  },
+  {
+    "id": 38,
+    "question": "Funksiyaning nuqtadagi o'ng va chap limiti. f(x) = |x|/x funksiyaning x → 0 dagi o'ng va chap limitlarini toping.",
+    "options": [
+      "O'ng limit −1, chap limit 1",
+      "Ikkalasi ham 1",
+      "Ikkalasi ham 0",
+      "O'ng limit 1, chap limit −1"
+    ],
+    "answer": 3,
+    "explanation": "x → 0⁺ (x > 0): |x| = x, f(x) = x/x = 1. x → 0⁻ (x < 0): |x| = −x, f(x) = −x/x = −1. Bir tomonli limitlar teng emas, shuning uchun x = 0 da limit mavjud emas (I tur uzilish, sakrash = 2)."
+  },
+  {
+    "id": 39,
+    "question": "Funksiya uzluksizligining Koshi ma'nosidagi ta'rifi qaysi javobda to'g'ri?",
+    "options": [
+      "∃ε > 0 ∀δ > 0: |x − x₀| < δ bo'lganda |f(x) − f(x₀)| < ε",
+      "∀ε > 0 ∃δ > 0: |x − x₀| > δ bo'lganda |f(x) − f(x₀)| < ε",
+      "∀ε > 0 ∃δ > 0: |x − x₀| < δ bo'lganda |f(x) − f(x₀)| < ε",
+      "∀ε > 0 ∃δ > 0: |x − x₀| < δ bo'lganda |f(x) − f(x₀)| > ε"
+    ],
+    "answer": 2,
+    "explanation": "Ma'nosi: x ni x₀ ga yetarlicha yaqin olsak, f(x) qiymati f(x₀) ga istalgancha yaqin bo'ladi. Limit ta'rifidan farqi: bu yerda |x − x₀| < δ (x = x₀ ham mumkin) va limit o'rnida f(x₀) turadi."
+  },
+  {
+    "id": 40,
+    "question": "Funksiya uzluksizligining Geyne ma'nosidagi ta'rifi qaysi javobda to'g'ri?",
+    "options": [
+      "x₀ ga intiluvchi biror x_n ketma-ketlik uchun f(x_n) → f(x₀)",
+      "x₀ ga intiluvchi har qanday x_n ketma-ketlik uchun f(x_n) → f(x₀)",
+      "x₀ ga intiluvchi har qanday x_n uchun f(x_n) → 0",
+      "f(x₀) ga intiluvchi har qanday x_n uchun f(x_n) → x₀"
+    ],
+    "answer": 1,
+    "explanation": "Geyne ta'rifi: x_n → x₀ ⇒ f(x_n) → f(x₀) (har qanday x_n uchun). Masalan, f(x) = x² uchun x_n = 2 + 1/n → 2 bo'lsa, f(x_n) = 4 + 4/n + 1/n² → 4 = f(2) ✓."
+  },
+  {
+    "id": 41,
+    "question": "Limiti chekli bo'lgan funksiyalarning xossalari. lim_{x→a} f(x) = 3 va lim_{x→a} g(x) = −2 bo'lsa, lim_{x→a} f(x)/g(x) nimaga teng?",
+    "options": [
+      "−3/2",
+      "3/2",
+      "−6",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Bo'linma limiti: limitlar nisbati, agar maxraj limiti 0 bo'lmasa. Bu yerda g ning limiti −2 ≠ 0, shuning uchun lim f/g = 3/(−2) = −3/2. (Ko'paytma bo'lganda −6 chiqardi.)"
+  },
+  {
+    "id": 42,
+    "question": "Limiti chekli bo'lgan funksiyalarning tengsizliklarga bog'liq xossalari. Agar a nuqta atrofida f(x) ≤ g(x), lim f(x) = A va lim g(x) = B bo'lsa, qaysi munosabat o'rinli?",
+    "options": [
+      "A < B",
+      "A ≥ B",
+      "A = B",
+      "A ≤ B"
+    ],
+    "answer": 3,
+    "explanation": "Limitga o'tganda qat'iy tengsizlik qat'iy bo'lib qolmaydi. Misol: f(x) = 0, g(x) = x² (x ≠ 0 da 0 < x²). Lekin x → 0 da A = 0 va B = 0, ya'ni A = B. Shuning uchun faqat A ≤ B deyish mumkin."
+  },
+  {
+    "id": 43,
+    "question": "Funksiya limitining mavjudligi haqidagi Koshi kriteriyasi qaysi javobda to'g'ri?",
+    "options": [
+      "∃ε > 0 ∀δ > 0: 0 < |x′ − a| < δ va 0 < |x″ − a| < δ bo'lganda |f(x′) − f(x″)| < ε",
+      "∀ε > 0 ∃δ > 0: |x′ − x″| < ε bo'lganda |f(x′) − f(x″)| < δ",
+      "∀ε > 0 ∃δ > 0: 0 < |x′ − a| < δ va 0 < |x″ − a| < δ bo'lganda |f(x′) − f(x″)| < ε",
+      "∀ε > 0 ∃δ > 0: 0 < |x′ − a| < δ va 0 < |x″ − a| < δ bo'lganda |f(x′) − f(x″)| > ε"
+    ],
+    "answer": 2,
+    "explanation": "Kriteriy: a ga yetarlicha yaqin ikkita nuqtada funksiya qiymatlari bir-biriga istalgancha yaqin bo'lsa, limit mavjud (va aksincha). Bu kriteriyning afzalligi — limitning qiymatini bilmasdan turib uning mavjudligini isbotlash mumkin."
+  },
+  {
+    "id": 44,
+    "question": "Monoton funksiyaning limiti. f(x) funksiya (a, b) intervalda o'suvchi va yuqoridan chegaralangan bo'lsa, lim_{x→b⁻} f(x) nimaga teng?",
+    "options": [
+      "inf f(x) (qiymatlarning aniq quyi chegarasi)",
+      "sup f(x) (qiymatlarning aniq yuqori chegarasi)",
+      "f(a)",
+      "Limit mavjud bo'lmaydi"
+    ],
+    "answer": 1,
+    "explanation": "O'suvchi va yuqoridan chegaralangan funksiya b ga yaqinlashganda yuqoriga qarab «yig'iladi» va eng katta chegarasi — supremumga intiladi. Misol: f(x) = x/(x + 1), x → +∞ da: o'suvchi, har doim 1 dan kichik, limiti 1 = sup f."
+  },
+  {
+    "id": 45,
+    "question": "Funksiya uzilishining turlari. f(x) = 1/x funksiyaning x = 0 nuqtadagi uzilishi qaysi turga kiradi?",
+    "options": [
+      "II tur uzilish (limit cheksiz)",
+      "Bartaraf etiladigan uzilish",
+      "I tur uzilish (sakrash)",
+      "Bu nuqtada uzilish yo'q"
+    ],
+    "answer": 0,
+    "explanation": "x → 0⁺ da f → +∞, x → 0⁻ da f → −∞: bir tomonli limitlar cheksiz, chekli emas — bu II tur uzilish. I tur uzilishda ikkala bir tomonli limit chekli bo'ladi (masalan, sign x, x = 0 da sakrash 2). Bartaraf etiladigan: lim mavjud, lekin f(x₀) bilan mos emas (masalan, sin x/x, x = 0 da)."
+  },
+  {
+    "id": 46,
+    "question": "Bolsano–Koshining birinchi teoremasi qaysi javobda to'g'ri keltirilgan?",
+    "options": [
+      "f [a, b] da uzluksiz va f(a)·f(b) > 0 bo'lsa, (a, b) da f(c) = 0 bo'ladigan c nuqta mavjud",
+      "f [a, b] da faqat aniqlangan (uzluksizligi shart emas) va f(a)·f(b) < 0 bo'lsa, f(c) = 0 bo'ladigan c mavjud",
+      "f [a, b] da uzluksiz bo'lsa, (a, b) da f′(c) = 0 bo'ladigan c nuqta mavjud",
+      "f [a, b] da uzluksiz va f(a)·f(b) < 0 bo'lsa, (a, b) da f(c) = 0 bo'ladigan c nuqta mavjud"
+    ],
+    "answer": 3,
+    "explanation": "Chegaralarda funksiya turli ishorali, grafik uzluksiz chiziq bo'lgani uchun Ox o'qini kesib o'tadi. Misol: f(x) = x³ − 3x + 1, f(0) = 1 > 0, f(1) = −1 < 0, demak (0, 1) da ildiz bor. Uzluksizlik shart: f(x) = 1/x, [−1, 1] da f(−1)·f(1) < 0, lekin ildiz yo'q."
+  },
+  {
+    "id": 47,
+    "question": "Bolsano–Koshining ikkinchi teoremasi (oraliq qiymat haqida). f [a, b] da uzluksiz, f(a) = 2 va f(b) = 8 bo'lsa, 5 soni haqida nima deyish mumkin?",
+    "options": [
+      "Faqat f monoton bo'lsagina f(c) = 5 bo'lgan c mavjud",
+      "f(c) = 5 bo'ladigan c nuqta mavjud emas",
+      "(a, b) da f(c) = 5 bo'ladigan c nuqta albatta mavjud",
+      "Bunday c albatta c = (a + b)/2 bo'ladi"
+    ],
+    "answer": 2,
+    "explanation": "Uzluksiz funksiya f(a) va f(b) orasidagi barcha qiymatlarni qabul qiladi. 5 soni 2 va 8 orasida bo'lgani uchun f(c) = 5 bo'ladigan nuqta bor (monotonlik shart emas, c ning aniq joyi esa teoremadan bilinmaydi)."
+  },
+  {
+    "id": 48,
+    "question": "Monoton funksiyaning uzluksizligi haqidagi teorema qaysi javobda to'g'ri?",
+    "options": [
+      "Har qanday monoton funksiya uzluksiz bo'ladi",
+      "[a, b] da monoton funksiya qiymatlari f(a) va f(b) orasidagi barcha sonlarni qabul qilsa, u uzluksiz bo'ladi",
+      "Monoton funksiya hech qachon uzluksiz bo'lmaydi",
+      "Monoton funksiya faqat II tur uzilishga ega bo'lishi mumkin"
+    ],
+    "answer": 1,
+    "explanation": "Monoton funksiya uzilishga ega bo'lishi mumkin, lekin faqat sakrash (I tur) ko'rinishida. Misol: f(x) = x (x < 1), f(x) = x + 1 (x ≥ 1) o'suvchi, lekin x = 1 da sakrab o'tadi — (1 dan 2 gacha qiymatlar yo'q). Qiymatlar «teshiksiz» to'lsa, funksiya uzluksiz."
+  },
+  {
+    "id": 49,
+    "question": "Murakkab funksiyaning uzluksizligi haqidagi teorema qaysi javobda to'g'ri?",
+    "options": [
+      "g x₀ da, f esa u₀ = g(x₀) nuqtada uzluksiz bo'lsa, f(g(x)) funksiya x₀ da uzluksiz",
+      "Faqat f uzluksiz bo'lsa, f(g(x)) uzluksiz bo'ladi",
+      "f va g monoton bo'lsagina f(g(x)) uzluksiz bo'ladi",
+      "f(g(x)) murakkab funksiya hamisha uzilishga ega"
+    ],
+    "answer": 0,
+    "explanation": "Ikkala funksiya ham o'z nuqtasida uzluksiz bo'lishi kerak. Misol: √u va g(x) = x² + 1 uzluksiz, demak √(x² + 1) barcha x da uzluksiz. Uzluksiz funksiyalar kompozitsiyasi — uzluksiz."
+  },
+  {
+    "id": 50,
+    "question": "Teskari funksiyaning uzluksizligi va mavjudligi haqidagi teorema qaysi javobda to'g'ri?",
+    "options": [
+      "[a, b] da uzluksiz har qanday f uchun teskari funksiya mavjud",
+      "[a, b] da qat'iy o'suvchi f ning teskari funksiyasi albatta uzilishga ega",
+      "Teskari funksiya faqat f juft bo'lganda mavjud",
+      "[a, b] da uzluksiz va qat'iy o'suvchi f uchun [f(a), f(b)] da teskari funksiya mavjud, qat'iy o'suvchi va uzluksiz"
+    ],
+    "answer": 3,
+    "explanation": "Teskari funksiya mavjud bo'lishi uchun funksiya bir qiymatli (qat'iy monoton) bo'lishi kerak. Misol: y = x³ ([−2, 2] da) qat'iy o'suvchi va uzluksiz ⇒ teskari y = ∛x ([−8, 8] da) uzluksiz. y = x² esa [−2, 2] da qat'iy monoton emas, teskarisi yo'q."
+  },
+  {
+    "id": 51,
+    "question": "Veyershtrassning birinchi teoremasi. f(x) = 1/x funksiya (0, 1] da uzluksiz, lekin chegaralanmagan. Bu teoremaga zid emasmi?",
+    "options": [
+      "Zid: teorema noto'g'ri",
+      "Zid emas: 1/x funksiya (0, 1] da uzluksiz emas",
+      "Zid emas: (0, 1] yopiq kesma emas (0 nuqta kirmaydi), teorema sharti bajarilmaydi",
+      "Zid emas: 1/x funksiya monoton bo'lgani uchun"
+    ],
+    "answer": 2,
+    "explanation": "Veyershtrass 1: yopiq [a, b] kesmada uzluksiz funksiya chegaralangan. (0, 1] — yarim ochiq oraliq. x → 0⁺ da 1/x → +∞, shuning uchun yuqoridan chegaralanmagan. [0,1] ga ham mumkin emas (0 da 1/x aniqlanmagan). Shartlarning birortasi buzilsa, xulosa o'rinli bo'lmasligi mumkin."
+  },
+  {
+    "id": 52,
+    "question": "Veyershtrassning ikkinchi teoremasi. f(x) = x² funksiyaning [−1, 2] kesmadagi eng katta va eng kichik qiymatlarini toping.",
+    "options": [
+      "Eng katta 1, eng kichik 0",
+      "Eng katta 4, eng kichik 0",
+      "Eng katta 4, eng kichik 1",
+      "Eng katta 4, eng kichik −1"
+    ],
+    "answer": 1,
+    "explanation": "Uzluksiz funksiya yopiq kesmada eng katta va eng kichik qiymatiga erishadi. f′(x) = 2x = 0 ⇒ x = 0 (kesma ichida). Qiymatlar: f(−1) = 1, f(0) = 0, f(2) = 4. Eng katta 4 (x = 2 da), eng kichik 0 (x = 0 da)."
+  },
+  {
+    "id": 53,
+    "question": "Tekis uzluksizlik tushunchasi. Quyidagi funksiyalardan qaysi biri (0, 1] oraliqda tekis uzluksiz EMAS?",
+    "options": [
+      "f(x) = 1/x",
+      "f(x) = x²",
+      "f(x) = sin x",
+      "f(x) = 2x + 1"
+    ],
+    "answer": 0,
+    "explanation": "x² (Kantor teoremasi [0, 1] da, shuning uchun (0, 1] da ham), sin x (hosilasi chegaralangan: |cos x| ≤ 1) va 2x + 1 (Lipshits, k = 2) tekis uzluksiz. 1/x esa 0 ga yaqinlashganda juda tik o'sadi: x = 1/n va 1/(2n) nuqtalar farqi 1/(2n) → 0, ammo qiymatlar farqi n → ∞, ya'ni tekis uzluksiz emas."
+  },
+  {
+    "id": 54,
+    "question": "Asosiy elementar funksiyalarning hosilalari jadvali. (tg x)′ nimaga teng?",
+    "options": [
+      "−1/sin² x",
+      "1/sin² x",
+      "1/cos x",
+      "1/cos² x"
+    ],
+    "answer": 3,
+    "explanation": "tg x = sin x/cos x. Bo'linma hosilasi: (cos x·cos x + sin x·sin x)/cos² x = 1/cos² x. −1/sin² x — bu ctg x ning hosilasi."
+  },
+  {
+    "id": 55,
+    "question": "Hosilani ta'rif yordamida hisoblash. f(x) = x² funksiyaning x₀ = 3 nuqtadagi hosilasini ta'rif bo'yicha toping.",
+    "options": [
+      "9",
+      "3",
+      "6",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Ta'rif: f′(3) = lim_{h→0} [f(3 + h) − f(3)]/h = lim [(3 + h)² − 9]/h = lim (6h + h²)/h = lim (6 + h) = 6. Tekshirish: (x²)′ = 2x, x = 3 da 2·3 = 6 ✓."
+  },
+  {
+    "id": 56,
+    "question": "Hosilaning geometrik ma'nosi nima?",
+    "options": [
+      "Urinmaning Oy o'qidan ajratgan kesmasi",
+      "Funksiya grafigiga (x₀, f(x₀)) nuqtada o'tkazilgan urinmaning burchak koeffitsiyenti (k = tg α)",
+      "Grafikdagi nuqtadan koordinata boshigacha bo'lgan masofa",
+      "Funksiyaning x₀ nuqtadagi qiymati f(x₀)"
+    ],
+    "answer": 1,
+    "explanation": "f′(x₀) = tg α, bunda α — urinma bilan Ox o'qi orasidagi burchak. Misol: f(x) = x², x₀ = 1: f′(1) = 2, urinma tenglamasi y − 1 = 2(x − 1), ya'ni y = 2x − 1."
+  },
+  {
+    "id": 57,
+    "question": "Murakkab funksiyaning hosilasi. y = (3x + 1)⁵ funksiyaning hosilasini toping.",
+    "options": [
+      "15·(3x + 1)⁴",
+      "5·(3x + 1)⁴",
+      "3·(3x + 1)⁴",
+      "15·(3x + 1)⁵"
+    ],
+    "answer": 0,
+    "explanation": "Zanjir qoidasi: tashqi funksiya u⁵ ning hosilasi 5u⁴, ichki u = 3x + 1 ning hosilasi 3. Ko'paytma: 5(3x + 1)⁴·3 = 15(3x + 1)⁴. Faqat 5(3x + 1)⁴ yozish — ichki funksiya hosilasini unutish xatosi."
+  },
+  {
+    "id": 58,
+    "question": "Teskari funksiyaning hosilaga ega bo'lishi haqidagi teorema. y = f(x) ga teskari funksiya x = g(y) uchun, f′(x) ≠ 0 bo'lsa, g′(y) nimaga teng?",
+    "options": [
+      "g′(y) = f′(x)",
+      "g′(y) = −1/f′(x)",
+      "g′(y) = 1/f′(y)",
+      "g′(y) = 1/f′(x)"
+    ],
+    "answer": 3,
+    "explanation": "Teskari funksiya hosilasi to'g'ri funksiya hosilasiga teskari miqdor. Misol: y = eˣ, teskari x = ln y. f′(x) = eˣ = y, shuning uchun g′(y) = 1/y, ya'ni (ln y)′ = 1/y ✓."
+  },
+  {
+    "id": 59,
+    "question": "Differensialning geometrik ma'nosi nima?",
+    "options": [
+      "dy — funksiya orttirmasi Δy ga har doim aniq teng",
+      "dy — egri chiziq yoyining uzunligi",
+      "dy = f′(x₀)·Δx — urinma ordinatasining orttirmasi",
+      "dy — grafik ostidagi yuza"
+    ],
+    "answer": 2,
+    "explanation": "Urinma bo'ylab yurganda ordinata dy = f′(x₀)Δx ga o'zgaradi, egri chiziq bo'ylab esa Δy ga. Misol: y = x², x₀ = 2, Δx = 0,1: dy = 4·0,1 = 0,4; Δy = 2,1² − 4 = 0,41. Δx kichik bo'lganda dy ≈ Δy."
+  },
+  {
+    "id": 60,
+    "question": "Ferma teoremasi. f(x) funksiya x₀ nuqtada differensiallanuvchi va shu nuqtada ekstremumga ega bo'lsa, nima kelib chiqadi?",
+    "options": [
+      "f′(x₀) ≠ 0",
+      "f′(x₀) = 0",
+      "f′(x₀) = 0 bo'lgani uchun u albatta ekstremum nuqtasi bo'ladi",
+      "f″(x₀) = 0"
+    ],
+    "answer": 1,
+    "explanation": "Isbot g'oyasi: x₀ maksimum bo'lsin. Chap tomondan [f(x₀ + h) − f(x₀)]/h ≥ 0 (h < 0), o'ng tomondan ≤ 0 (h > 0), ikkala limit f′(x₀) ga teng ⇒ f′(x₀) ≥ 0 va ≤ 0, demak f′(x₀) = 0. Teskarisi noto'g'ri: f(x) = x³, f′(0) = 0, lekin 0 ekstremum emas."
+  },
+  {
+    "id": 61,
+    "question": "Roll teoremasi. f [a, b] da uzluksiz, (a, b) da differensiallanuvchi va f(a) = f(b) bo'lsa, nima kelib chiqadi?",
+    "options": [
+      "(a, b) da f′(c) = 0 bo'ladigan c nuqta mavjud",
+      "(a, b) da f(c) = 0 bo'ladigan c nuqta mavjud",
+      "(a, b) da f′(c) = 1 bo'ladigan c nuqta mavjud",
+      "(a, b) da f″(c) = 0 bo'ladigan c nuqta mavjud"
+    ],
+    "answer": 0,
+    "explanation": "Isbot: Veyershtrass bo'yicha f kesmada eng katta va eng kichik qiymatiga erishadi. Ikkalasi chetlarda bo'lsa, f o'zgarmas va f′ ≡ 0. Aks holda biri ichki nuqtada bo'ladi, Ferma teoremasi bo'yicha u yerda f′ = 0. Misol: f(x) = x² − 4x, f(0) = f(4) = 0, f′(2) = 0."
+  },
+  {
+    "id": 62,
+    "question": "Lagranj teoremasi. f(x) = x² funksiya uchun [1, 3] kesmada f(3) − f(1) = f′(c)·(3 − 1) tenglikni qanoatlantiruvchi c ni toping.",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "(f(3) − f(1))/(3 − 1) = (9 − 1)/2 = 4. f′(c) = 2c = 4 ⇒ c = 2 ∈ (1, 3) ✓. Geometrik ma'no: c nuqtadagi urinma (1; 1) va (3; 9) nuqtalarni tutashtiruvchi vatarga parallel (ikkalasining burchak koeffitsiyenti 4)."
+  },
+  {
+    "id": 63,
+    "question": "Koshi teoremasi (umumlashgan chekli orttirmalar formulasi). f va g [a, b] da uzluksiz, (a, b) da differensiallanuvchi, g′(x) ≠ 0 bo'lsa, qaysi tenglik o'rinli?",
+    "options": [
+      "(f(b) − f(a))/(g(b) − g(a)) = g′(c)/f′(c)",
+      "(f(b) − f(a))/(g(b) − g(a)) = f′(c)·g′(c)",
+      "(f(b) − f(a))/(g(b) − g(a)) = f′(c)/g′(c)",
+      "(f(b) − f(a))/(g(b) − g(a)) = f′(c) − g′(c)"
+    ],
+    "answer": 2,
+    "explanation": "Koshi teoremasi Lagranj teoremasining umumlashmasi: g(x) = x bo'lsa, g′ = 1 va Lagranj formulasi chiqadi. Misol: f = x², g = x³, [0, 1]: (1 − 0)/(1 − 0) = 1 = 2c/(3c²) ⇒ c = 2/3 ∈ (0, 1) ✓."
+  },
+  {
+    "id": 64,
+    "question": "Sonli ketma-ketlikning yuqori va quyi limitlari haqidagi teorema qaysi javobda to'g'ri?",
+    "options": [
+      "Yuqori limiti chekli bo'lgan har qanday ketma-ketlik yaqinlashuvchi",
+      "Chegaralangan ketma-ketlik yaqinlashuvchi ⇔ uning yuqori va quyi limitlari teng",
+      "Yuqori limit har doim quyi limitdan qat'iy katta bo'ladi",
+      "Ketma-ketlik faqat yuqori va quyi limiti 0 bo'lgandagina yaqinlashadi"
+    ],
+    "answer": 1,
+    "explanation": "Har doim quyi limit ≤ yuqori limit. Ular teng bo'lsa, ketma-ketlikning barcha qismiy limitlari bitta songa tushadi va u yaqinlashadi. Misol: x_n = 1/n: ikkalasi 0. x_n = (−1)^n: yuqori 1, quyi −1 — yaqinlashmaydi."
+  },
+  {
+    "id": 65,
+    "question": "Teskari trigonometrik funksiyalar va ularning xossalari. arccos(−1/2) nimaga teng?",
+    "options": [
+      "2π/3",
+      "π/3",
+      "−π/3",
+      "4π/3"
+    ],
+    "answer": 0,
+    "explanation": "arccos qiymatlari [0; π] oraliqda yotadi (shuning uchun −π/3 va 4π/3 bo'la olmaydi). cos(2π/3) = −1/2 va 2π/3 ∈ [0; π] ✓. Formula: arccos(−t) = π − arccos t = π − π/3 = 2π/3."
+  },
+  {
+    "id": 66,
+    "question": "Aniqmasliklarni ochish qoidalari (Lopital). lim_{x→0} (1 − cos x)/x² limitni toping.",
+    "options": [
+      "0",
+      "1",
+      "∞",
+      "1/2"
+    ],
+    "answer": 3,
+    "explanation": "0/0 aniqmaslik. Lopital: (1 − cos x)′/(x²)′ = sin x/(2x) — yana 0/0, birinchi ajoyib limitdan sin x/x → 1, shuning uchun limit 1/2. Tekshirish: x = 0,1 da (1 − 0,995004)/0,01 ≈ 0,4996."
+  },
+  {
+    "id": 67,
+    "question": "Funksiyaning monotonlik sharti. f(x) = x² − 4x + 3 funksiya qaysi oraliqda kamayadi?",
+    "options": [
+      "(2; +∞)",
+      "(−∞; 4)",
+      "(−∞; 2)",
+      "(−∞; +∞)"
+    ],
+    "answer": 2,
+    "explanation": "f′(x) = 2x − 4. Kamayish sharti f′ < 0: 2x − 4 < 0 ⇒ x < 2. x > 2 da f′ > 0 — o'sadi. Parabola uchi x = 2 da (f(2) = −1), shuning uchun u yerdan chapda kamayadi."
+  },
+  {
+    "id": 68,
+    "question": "Funksiya ekstremum qiymatiga ega bo'lishining zaruriy sharti. f(x) = x³ − 12x funksiyaning ekstremum bo'lishi mumkin bo'lgan (kritik) nuqtalarini toping.",
+    "options": [
+      "x = 0",
+      "x = −2 va x = 2",
+      "x = 0 va x = 12",
+      "x = −4 va x = 4"
+    ],
+    "answer": 1,
+    "explanation": "Zaruriy shart: f′(x) = 0. f′ = 3x² − 12 = 3(x² − 4) = 0 ⇒ x = ±2. Bu faqat ekstremum «nomzodi»: ekstremum bo'lishi uchun yetarli shart ham tekshirilishi kerak (f′ ishorasi o'zgarishi)."
+  },
+  {
+    "id": 69,
+    "question": "Funksiya ekstremum qiymatiga ega bo'lishining yetarli shartlari. f(x) = x³ − 3x² funksiyaning ekstremumlari qaysi javobda to'g'ri?",
+    "options": [
+      "x = 0 da maksimum (f = 0), x = 2 da minimum (f = −4)",
+      "x = 0 da minimum, x = 2 da maksimum",
+      "x = 0 da maksimum (f = 0), x = 2 da maksimum (f = −4)",
+      "Ekstremum nuqtalari yo'q"
+    ],
+    "answer": 0,
+    "explanation": "f′ = 3x² − 6x = 3x(x − 2). x = 0 dan o'tishda f′ ishorasi + dan − ga (maksimum), x = 2 dan o'tishda − dan + ga (minimum). f(0) = 0, f(2) = 8 − 12 = −4. Tekshirish f″ = 6x − 6: f″(0) = −6 < 0 (max), f″(2) = 6 > 0 (min)."
+  },
+  {
+    "id": 70,
+    "question": "Aniqmas integralning xossalari. (∫ f(x) dx)′ nimaga teng?",
+    "options": [
+      "f(x) + C",
+      "f′(x)",
+      "F(x)",
+      "f(x)"
+    ],
+    "answer": 3,
+    "explanation": "Integrallash va differensiallash o'zaro teskari amallar: (∫ f dx)′ = f(x) (C o'zgarmas hosilada yo'qoladi). Aksincha, ∫ f′(x) dx = f(x) + C. Misol: (∫ cos x dx)′ = (sin x + C)′ = cos x."
+  },
+  {
+    "id": 71,
+    "question": "Elementar funksiyalarning aniqmas integrali. ∫ 2ˣ dx integralni toping.",
+    "options": [
+      "2ˣ + C",
+      "2ˣ·ln 2 + C",
+      "2ˣ/ln 2 + C",
+      "x·2^{x−1} + C"
+    ],
+    "answer": 2,
+    "explanation": "Jadval: ∫ aˣ dx = aˣ/ln a + C. Tekshirish: (2ˣ/ln 2)′ = 2ˣ·ln 2/ln 2 = 2ˣ ✓. Faqat 2ˣ + C bo'lmaydi, chunki (2ˣ)′ = 2ˣ ln 2 ≠ 2ˣ."
+  },
+  {
+    "id": 72,
+    "question": "O'zgaruvchilarni almashtirib hisoblash usuli. ∫ x/(x² + 1) dx integralni hisoblang.",
+    "options": [
+      "ln(x² + 1) + C",
+      "½·ln(x² + 1) + C",
+      "arctg x + C",
+      "½·arctg x + C"
+    ],
+    "answer": 1,
+    "explanation": "u = x² + 1 ⇒ du = 2x dx ⇒ x dx = du/2. ∫ (1/u)(du/2) = ½ ln|u| + C = ½ ln(x² + 1) + C (x² + 1 > 0). Tekshirish: (½ ln(x² + 1))′ = ½·2x/(x² + 1) = x/(x² + 1) ✓."
+  },
+  {
+    "id": 73,
+    "question": "Aniqmas integrallarni bo'laklab integrallash usuli. ∫ x·cos x dx integralni toping.",
+    "options": [
+      "x·sin x + cos x + C",
+      "x·sin x − cos x + C",
+      "x·sin x + C",
+      "−x·sin x + cos x + C"
+    ],
+    "answer": 0,
+    "explanation": "Formula: ∫ u dv = uv − ∫ v du. u = x, dv = cos x dx ⇒ du = dx, v = sin x. ∫ = x sin x − ∫ sin x dx = x sin x + cos x + C. Tekshirish: (x sin x + cos x)′ = sin x + x cos x − sin x = x cos x ✓."
+  },
+  {
+    "id": 74,
+    "question": "Aniqmasliklar va Lopital qoidasi. lim_{x→+∞} (ln x)/x limitni toping.",
+    "options": [
+      "1",
+      "∞",
+      "e",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "∞/∞ aniqmaslik. Lopital: (ln x)′/(x)′ = (1/x)/1 = 1/x → 0. Ma'nosi: x ning o'sishi logarifmning o'sishidan ancha tez. Tekshirish: x = 10⁶ da ln x/x ≈ 13,8/10⁶ ≈ 0,0000138."
+  },
+  {
+    "id": 75,
+    "question": "Asosiy elementar funksiyalarning hosilalari jadvali. (arctg x)′ nimaga teng?",
+    "options": [
+      "1/√(1 − x²)",
+      "−1/(1 + x²)",
+      "1/(1 + x²)",
+      "1/(1 − x²)"
+    ],
+    "answer": 2,
+    "explanation": "Jadval: (arctg x)′ = 1/(1 + x²). 1/√(1 − x²) — arcsin x hosilasi; −1/(1 + x²) — arcctg x hosilasi. Tekshirish: x = 0 da arctg x ning urinmasi y = x (burchak koeffitsiyenti 1 = 1/(1 + 0))."
+  },
+  {
+    "id": 76,
+    "question": "Kasrlarni sodda kasrlarga yoyish haqidagi teorema. (3x + 5)/((x − 1)(x + 2)) = A/(x − 1) + B/(x + 2) yoyilmada A ni toping.",
+    "options": [
+      "3",
+      "8/3",
+      "1/3",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "A = (3x + 5)/(x + 2) ning x = 1 dagi qiymati = 8/3. B = (3x + 5)/(x − 1) ning x = −2 dagi qiymati = (−1)/(−3) = 1/3. Tekshirish: A + B = 3 (suratdagi x koeffitsiyenti) ✓."
+  },
+  {
+    "id": 77,
+    "question": "Teskari funksiya tushunchasi. y = 2x + 3 funksiyaga teskari funksiyani toping.",
+    "options": [
+      "y = (x − 3)/2",
+      "y = (x + 3)/2",
+      "y = 2x − 3",
+      "y = 1/(2x + 3)"
+    ],
+    "answer": 0,
+    "explanation": "y = 2x + 3 dan x ni topamiz: x = (y − 3)/2. O'zgaruvchilar nomini almashtirsak, teskari funksiya y = (x − 3)/2. Tekshirish: f(1) = 5, teskarida (5 − 3)/2 = 1 ✓. Grafiklari y = x to'g'ri chiziqqa nisbatan simmetrik."
+  },
+  {
+    "id": 78,
+    "question": "Bolsano–Koshining birinchi va ikkinchi teoremalari. x³ + x − 1 = 0 tenglama [0, 1] kesmada ildizga egami?",
+    "options": [
+      "Yo'q: f(0) = 1 > 0",
+      "Ha: chunki f(0) = f(1)",
+      "Aniqlab bo'lmaydi: f monoton emas",
+      "Ha: f(0) = −1 < 0, f(1) = 1 > 0 va f uzluksiz"
+    ],
+    "answer": 3,
+    "explanation": "f(x) = x³ + x − 1 uzluksiz, f(0) = −1, f(1) = 1, ishoralar qarama-qarshi ⇒ Bolsano–Koshi bo'yicha (0, 1) da ildiz bor (taxminan 0,68). Monotonlik shart emas (bu yerda f′ = 3x² + 1 > 0 bo'lgani uchun ildiz yagona)."
+  },
+  {
+    "id": 79,
+    "question": "Ikki funksiya ko'paytmasining differensiali. y = x²·sin x funksiyaning dy differensialini toping.",
+    "options": [
+      "dy = 2x·cos x dx",
+      "dy = (2x·sin x − x²·cos x) dx",
+      "dy = (2x·sin x + x²·cos x) dx",
+      "dy = x²·cos x dx"
+    ],
+    "answer": 2,
+    "explanation": "d(uv) = v du + u dv. u = x², v = sin x: du = 2x dx, dv = cos x dx. dy = sin x·2x dx + x²·cos x dx. Faqat bitta hadni olish yoki ishorani almashtirish — ko'paytma qoidasidagi odatiy xato."
+  },
+  {
+    "id": 80,
+    "question": "Funksiyalarning uzilish nuqtalari va turlari. f(x) = x (x < 1), f(x) = 3 (x ≥ 1) funksiyaning x = 1 dagi uzilishi qaysi turga kiradi?",
+    "options": [
+      "II tur uzilish",
+      "I tur uzilish (sakrash 2 ga teng)",
+      "Bartaraf etiladigan uzilish",
+      "Uzilish yo'q (uzluksiz)"
+    ],
+    "answer": 1,
+    "explanation": "Chap limit: lim_{x→1⁻} x = 1. O'ng limit: lim_{x→1⁺} 3 = 3. Ikkalasi chekli, lekin teng emas ⇒ I tur (sakrash) uzilish, sakrash kattaligi 3 − 1 = 2. Bartaraf etiladigan bo'lishi uchun bir tomonli limitlar teng bo'lishi kerak edi."
+  },
+  {
+    "id": 81,
+    "question": "Funksiya monoton bo'lishining zaruriy va yetarli shartlari haqida qaysi tasdiq to'g'ri?",
+    "options": [
+      "f′ > 0 — o'suvchi bo'lishining yetarli sharti, f′ ≥ 0 — zaruriy sharti",
+      "f′ > 0 — zaruriy, f′ ≥ 0 — yetarli shart",
+      "f′ > 0 ham zaruriy, ham yetarli shart",
+      "f′ = 0 — o'suvchi bo'lishining yetarli sharti"
+    ],
+    "answer": 0,
+    "explanation": "f′ > 0 bo'lsa f o'sadi (yetarli). O'suvchi f uchun f′ ≥ 0 bo'ladi (zaruriy), lekin f′ > 0 shart emas: f(x) = x³ o'suvchi, ammo f′(0) = 0. Demak f′ > 0 zaruriy emas."
+  },
+  {
+    "id": 82,
+    "question": "Logarifmik funksiyaning hosilasini keltirib chiqarish. (log₂ x)′ nimaga teng?",
+    "options": [
+      "1/x",
+      "ln 2/x",
+      "x/ln 2",
+      "1/(x·ln 2)"
+    ],
+    "answer": 3,
+    "explanation": "log₂ x = ln x/ln 2 (asosni o'zgartirish formulasi). Hosila: (1/ln 2)·(1/x) = 1/(x ln 2). Umuman: (log_a x)′ = 1/(x ln a); a = e bo'lsa (ln x)′ = 1/x."
+  },
+  {
+    "id": 83,
+    "question": "Nyuton binomi. (x + 2)⁴ yoyilmasida x² oldidagi koeffitsiyentni toping.",
+    "options": [
+      "12",
+      "6",
+      "24",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "Nyuton binomi: (x + 2)⁴ = Σ C(4, k)·x^{4−k}·2^k. x² uchun k = 2: C(4, 2)·2² = 6·4 = 24. To'liq yoyilma: x⁴ + 8x³ + 24x² + 32x + 16 (koeffitsiyentlar yig'indisi 81 = 3⁴ ✓)."
+  },
+  {
+    "id": 84,
+    "question": "Maxsus funksiyalar: modul va signum. sign(−7) + |−7|·sign(2) ning qiymatini toping.",
+    "options": [
+      "8",
+      "6",
+      "−8",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "sign(−7) = −1, |−7| = 7, sign(2) = 1. Hisob: −1 + 7·1 = 6. Eslatma: sign x = 1 (x > 0), 0 (x = 0), −1 (x < 0); |x| = x·sign x."
+  },
+  {
+    "id": 85,
+    "question": "Teskari funksiya tushunchasi. y = x³ + 1 funksiyaga teskari funksiyani toping.",
+    "options": [
+      "y = ∛(x − 1)",
+      "y = ∛x + 1",
+      "y = ∛(x + 1)",
+      "y = (x − 1)³"
+    ],
+    "answer": 0,
+    "explanation": "y = x³ + 1 ⇒ x³ = y − 1 ⇒ x = ∛(y − 1). O'zgaruvchi nomini almashtirsak: y = ∛(x − 1). Tekshirish: f(2) = 9, teskarida ∛(9 − 1) = 2 ✓."
+  },
+  {
+    "id": 86,
+    "question": "Sonlar ketma-ketligi limitining ta'rifi. lim 1/n = 0 ekanini ta'rif bo'yicha ko'rsatishda ε = 0,01 uchun |1/n − 0| < ε barcha n > N da bajariladigan eng kichik butun N ni toping.",
+    "options": [
+      "N = 10",
+      "N = 1000",
+      "N = 0,01",
+      "N = 100"
+    ],
+    "answer": 3,
+    "explanation": "1/n < 0,01 ⇔ n > 100. Demak N = 100 olinsa, n > 100 uchun tengsizlik bajariladi (n = 101 da 1/101 ≈ 0,0099 < 0,01 ✓, n = 100 da 1/100 = 0,01 qat'iy kichik emas). Umuman N = [1/ε]."
+  },
+  {
+    "id": 87,
+    "question": "Yaqinlashuvchi ketma-ketliklarning xossalari. lim x_n = 4 bo'lsa, lim (x_n² − 3x_n) nimaga teng?",
+    "options": [
+      "28",
+      "16",
+      "4",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Limit amallarga mos: lim x_n² = 16, lim 3x_n = 12. Ayirma limiti: 16 − 12 = 4. (28 = 16 + 12 — ishorani xato olish.)"
+  },
+  {
+    "id": 88,
+    "question": "Monoton ketma-ketliklar ta'rifi va misol. x_n = (n + 1)/n ketma-ketlik haqida qaysi tasdiq to'g'ri?",
+    "options": [
+      "O'suvchi va yuqoridan 1 bilan chegaralangan",
+      "Kamayuvchi va quyidan 1 bilan chegaralangan",
+      "Monoton emas",
+      "O'suvchi va chegaralanmagan"
+    ],
+    "answer": 1,
+    "explanation": "x_n = 1 + 1/n: 2; 1,5; 1,33; 1,25; … kamayyapti. Isbot: x_n − x_{n+1} = 1/n − 1/(n + 1) = 1/(n(n + 1)) > 0. Har doim x_n > 1 va limit 1."
+  },
+  {
+    "id": 89,
+    "question": "Monoton o'suvchi ketma-ketlikning yaqinlashishi haqidagi teorema. Yuqoridan chegaralangan o'suvchi {x_n} ketma-ketlikning limiti nimaga teng?",
+    "options": [
+      "sup x_n (hadlarning aniq yuqori chegarasi)",
+      "inf x_n",
+      "x₁ (birinchi had)",
+      "Limit mavjud emas"
+    ],
+    "answer": 0,
+    "explanation": "Yuqoridan chegaralangan o'suvchi ketma-ketlik o'zining aniq yuqori chegarasiga intiladi. Misol: x_n = 2 − 1/n: 1; 1,5; 1,67; … sup = 2, limit = 2. Quyi chegara inf = x₁ = 1 limit emas."
+  },
+  {
+    "id": 90,
+    "question": "J_n = ∫ dx/(x² + a²) ko'rinishdagi integralni hisoblash. ∫ dx/(x² + 9) integralni toping.",
+    "options": [
+      "arctg(x/3) + C",
+      "3·arctg(x/3) + C",
+      "(1/9)·arctg x + C",
+      "(1/3)·arctg(x/3) + C"
+    ],
+    "answer": 3,
+    "explanation": "Formula: ∫ dx/(x² + a²) = (1/a)·arctg(x/a) + C, bu yerda a = 3. Tekshirish: ((1/3) arctg(x/3))′ = (1/3)·(1/3)/(1 + x²/9) = (1/9)·9/(9 + x²) = 1/(x² + 9) ✓."
+  },
+  {
+    "id": 91,
+    "question": "∫ (Bx + C)/(x² + px + q) dx ko'rinishdagi integrallarni integrallash usuli. ∫ (2x + 4)/(x² + 4x + 5) dx ni hisoblang.",
+    "options": [
+      "2·ln(x² + 4x + 5) + C",
+      "arctg(x + 2) + C",
+      "ln(x² + 4x + 5) + C",
+      "½·ln(x² + 4x + 5) + C"
+    ],
+    "answer": 2,
+    "explanation": "Maxrajning hosilasi (x² + 4x + 5)′ = 2x + 4 — aynan surat. ∫ u′/u dx = ln|u| + C. Maxraj hamma vaqt musbat (D = 16 − 20 < 0), shuning uchun modul kerak emas. Umumiy holda suratni «maxraj hosilasi + o'zgarmas» ko'rinishga ajratib, ikkinchi qismi arctg beradi."
+  },
+  {
+    "id": 92,
+    "question": "R(sin x, cos x) ko'rinishdagi integrallar. ∫ dx/(1 + cos x) integralni toping.",
+    "options": [
+      "ctg(x/2) + C",
+      "tg(x/2) + C",
+      "2·tg(x/2) + C",
+      "−tg(x/2) + C"
+    ],
+    "answer": 1,
+    "explanation": "1 + cos x = 2cos²(x/2). ∫ dx/(2cos²(x/2)) = ½·∫ dx/cos²(x/2) = ½·2·tg(x/2) + C = tg(x/2) + C. Tekshirish: (tg(x/2))′ = 1/(2cos²(x/2)) = 1/(1 + cos x) ✓."
+  },
+  {
+    "id": 93,
+    "question": "Sodda ratsional funksiyalarni integrallash. ∫ dx/(x(x + 1)) integralni toping.",
+    "options": [
+      "ln|x/(x + 1)| + C",
+      "ln|x(x + 1)| + C",
+      "ln|(x + 1)/x| + C",
+      "½·ln|x/(x + 1)| + C"
+    ],
+    "answer": 0,
+    "explanation": "Yoyamiz: 1/(x(x + 1)) = 1/x − 1/(x + 1) (tekshirish: ((x + 1) − x)/(x(x + 1)) ✓). Integral: ln|x| − ln|x + 1| + C = ln|x/(x + 1)| + C."
+  },
+  {
+    "id": 94,
+    "question": "Ichma-ich joylashgan segmentlar (kesmalar) prinsipi va uning isboti. [−1/n; 1/n] (n = 1, 2, 3, …) kesmalar sistemasining kesishmasi nima?",
+    "options": [
+      "Bo'sh to'plam",
+      "[−1; 1]",
+      "(0; 1]",
+      "{0} — bitta nuqta"
+    ],
+    "answer": 3,
+    "explanation": "Kesmalar ichma-ich: [−1; 1] ⊃ [−1/2; 1/2] ⊃ [−1/3; 1/3] … Uzunligi 2/n → 0. Prinsipga ko'ra umumiy nuqta yagona; 0 hamma kesmalarda bor. Intervallar (0; 1/n) bo'lganda esa kesishma bo'sh bo'lardi — prinsip yopiq kesmalar uchun."
+  },
+  {
+    "id": 95,
+    "question": "Qismiy ketma-ketliklar va Veyershtrass teoremasi. x_n = sin(nπ/2) ketma-ketlikning barcha qismiy limitlar to'plamini toping.",
+    "options": [
+      "{0; 1}",
+      "{−1; 1}",
+      "{−1; 0; 1}",
+      "{0}"
+    ],
+    "answer": 2,
+    "explanation": "Hadlar: n = 1, 2, 3, 4 da 1, 0, −1, 0 va shunday takrorlanadi. Qismiy ketma-ketliklar: n = 4k + 1 da 1; n = 2k da 0; n = 4k + 3 da −1. Chegaralangan ketma-ketlik, yuqori limit 1, quyi limit −1."
+  },
+  {
+    "id": 96,
+    "question": "Fundamental ketma-ketlik tushunchasi va Koshi kriteriyasi. {x_n} fundamental bo'lishi nimani anglatadi?",
+    "options": [
+      "∃ε > 0 ∀N: barcha m, n > N uchun |x_n − x_m| < ε",
+      "∀ε > 0 ∃N: barcha m, n > N uchun |x_n − x_m| < ε",
+      "∀ε > 0 ∃N: faqat n > N uchun |x_n − x_{n+1}| < ε",
+      "∀ε > 0 ∃N: barcha m, n > N uchun |x_n − x_m| > ε"
+    ],
+    "answer": 1,
+    "explanation": "Fundamental ketma-ketlikda hadlari bir-biriga yetarlicha yaqinlashadi. Koshi kriteriyasi: ketma-ketlik yaqinlashuvchi ⇔ fundamental. Ehtiyot bo'ling: faqat qo'shni hadlar farqi 0 ga intilishi yetarli emas: x_n = √n da √(n + 1) − √n → 0, lekin ketma-ketlik uzoqlashadi."
+  },
+  {
+    "id": 97,
+    "question": "Ketma-ketlikning limitik nuqtasi va qismiy limitlar. x_n = 1 + (−1)ⁿ ketma-ketlikning limitik nuqtalarini toping.",
+    "options": [
+      "0 va 2",
+      "Faqat 0",
+      "Faqat 1",
+      "0, 1 va 2"
+    ],
+    "answer": 0,
+    "explanation": "n toq bo'lsa x_n = 1 − 1 = 0, n juft bo'lsa x_n = 1 + 1 = 2. Ketma-ketlik 0, 2, 0, 2, … Limitik nuqtalar: 0 va 2. 1 hech qachon hadlar qatorida ham uchramaydi."
+  },
+  {
+    "id": 98,
+    "question": "Sonli ketma-ketlikning yuqori va quyi limitlari. x_n = 3 + 2·(−1)ⁿ ketma-ketlikning yuqori va quyi limitlarini toping.",
+    "options": [
+      "Yuqori limit 3, quyi limit 3",
+      "Yuqori limit 5, quyi limit 3",
+      "Yuqori limit 1, quyi limit 5",
+      "Yuqori limit 5, quyi limit 1"
+    ],
+    "answer": 3,
+    "explanation": "n juft: 3 + 2 = 5; n toq: 3 − 2 = 1. Ketma-ketlik 1, 5, 1, 5, … Qismiy limitlar to'plami {1; 5}. Yuqori limit = eng kattasi = 5, quyi limit = eng kichigi = 1. Ular teng emas, ketma-ketlik yaqinlashmaydi."
+  },
+  {
+    "id": 99,
+    "question": "∫ sinᵐx·cosⁿx dx ko'rinishdagi integrallarni hisoblash. ∫ sin²x·cos x dx ni toping.",
+    "options": [
+      "sin³x + C",
+      "cos³x/3 + C",
+      "sin³x/3 + C",
+      "−sin³x/3 + C"
+    ],
+    "answer": 2,
+    "explanation": "n = 1 toq: u = sin x almashtirish, du = cos x dx. ∫ u² du = u³/3 + C = sin³x/3 + C. Tekshirish: (sin³x/3)′ = sin²x·cos x ✓."
+  },
+  {
+    "id": 100,
+    "question": "∫ R(x, √(ax² + bx + c)) dx ko'rinishdagi integrallarni integrallash. ∫ dx/√(x² + 2x + 5) ni toping.",
+    "options": [
+      "arcsin((x + 1)/2) + C",
+      "ln|x + 1 + √(x² + 2x + 5)| + C",
+      "½·arctg((x + 1)/2) + C",
+      "√(x² + 2x + 5) + C"
+    ],
+    "answer": 1,
+    "explanation": "To'liq kvadrat: x² + 2x + 5 = (x + 1)² + 4. t = x + 1, a = 2: ∫ dt/√(t² + a²) = ln|t + √(t² + a²)| + C. Natija: ln|x + 1 + √(x² + 2x + 5)| + C. arcsin ildiz ostida «a² − t²» bo'lganda chiqadi."
+  },
+  {
+    "id": 101,
+    "question": "Ratsional va irratsional sonlar to'plami aksiomalari. Haqiqiy sonlar to'plamini ratsional sonlar to'plamidan ajratib turadigan aksioma qaysi?",
+    "options": [
+      "Uzluksizlik (to'liqlik) aksiomasi: yuqoridan chegaralangan to'plam aniq yuqori chegaraga ega",
+      "Qo'shishning kommutativlik aksiomasi",
+      "Tartib aksiomasi: a < b, a = b yoki a > b",
+      "Ko'paytirishning distributivlik aksiomasi"
+    ],
+    "answer": 0,
+    "explanation": "Boshqa aksiomalar Q uchun ham o'rinli. Q da to'liqlik yo'q: A = {x ∈ Q : x² < 2} yuqoridan chegaralangan, lekin Q da aniq yuqori chegarasi yo'q (u √2 irratsional). R da esa sup A = √2 mavjud."
+  },
+  {
+    "id": 102,
+    "question": "Yuqoridan va quyidan chegaralangan to'plamlarning aniq chegaralari. A = (0; 1] to'plam uchun sup A va inf A ni toping.",
+    "options": [
+      "sup A = 0, inf A = 1",
+      "sup A = 1, inf A = 1",
+      "sup A mavjud emas, inf A = 0",
+      "sup A = 1 (to'plamga kiradi), inf A = 0 (to'plamga kirmaydi)"
+    ],
+    "answer": 3,
+    "explanation": "A ning eng katta elementi 1 (u kiradi), shuning uchun sup A = max A = 1. Quyidan: har qanday musbat son A ga kiruvchi kichikroq sonlar bor, eng katta quyi chegara 0, lekin 0 ∉ A — min A mavjud emas, inf A = 0."
+  },
+  {
+    "id": 103,
+    "question": "Darajali funksiya va uning xossalari. y = x⁻² funksiya haqida qaysi tasdiq to'g'ri?",
+    "options": [
+      "Barcha haqiqiy sonlarda aniqlangan",
+      "Toq funksiya",
+      "x ≠ 0 da aniqlangan, juft va doim musbat",
+      "x = 0 da qiymati 0 ga teng"
+    ],
+    "answer": 2,
+    "explanation": "y = 1/x²: x = 0 da maxraj 0, shuning uchun aniqlanish sohasi (−∞; 0) ∪ (0; +∞). (−x)⁻² = x⁻² — juft. Har doim 1/x² > 0. x → 0 da y → +∞ (vertikal asimptota x = 0)."
+  },
+  {
+    "id": 104,
+    "question": "Murakkab funksiya va funksiyalar kompozitsiyasi. f(x) = 2x + 1 va g(x) = x² bo'lsa, g(f(x)) ni toping.",
+    "options": [
+      "2x² + 1",
+      "(2x + 1)² = 4x² + 4x + 1",
+      "4x² + 1",
+      "2x + 1"
+    ],
+    "answer": 1,
+    "explanation": "g(f(x)) — avval f, keyin g: g(2x + 1) = (2x + 1)² = 4x² + 4x + 1. f(g(x)) esa 2x² + 1 bo'ladi: tartib muhim, kompozitsiya kommutativ emas. Tekshirish x = 1: g(f(1)) = g(3) = 9, 4 + 4 + 1 = 9 ✓."
+  },
+  {
+    "id": 105,
+    "question": "Butun qismli f(x) = [x] funksiya. [−2,3] + [4,7] ni hisoblang.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "−1"
+    ],
+    "answer": 0,
+    "explanation": "[x] — x dan oshmaydigan eng katta butun son. [−2,3] = −3 (−3 ≤ −2,3 < −2), [4,7] = 4. Yig'indi −3 + 4 = 1. Manfiy sonlarda yaxlitlab −2 deb olish — odatiy xato."
+  },
+  {
+    "id": 106,
+    "question": "Chegaralangan ketma-ketlik va uning yaqinlashuvchilik bilan bog'liqligi haqida qaysi tasdiq to'g'ri?",
+    "options": [
+      "Har qanday chegaralangan ketma-ketlik yaqinlashuvchi",
+      "Yaqinlashuvchi ketma-ketlik chegaralanmagan bo'lishi mumkin",
+      "Chegaralangan ketma-ketlik albatta monoton",
+      "Har qanday yaqinlashuvchi ketma-ketlik chegaralangan, lekin teskarisi to'g'ri emas"
+    ],
+    "answer": 3,
+    "explanation": "Yaqinlashuvchi ⇒ chegaralangan (limit atrofidan tashqarida chekli sondagi had qoladi). Teskarisi: x_n = (−1)ⁿ chegaralangan (|x_n| ≤ 1), lekin yaqinlashmaydi. Chegaralanganlikka monotonlik qo'shilsa, yaqinlashish kelib chiqadi."
+  },
+  {
+    "id": 107,
+    "question": "Trigonometrik funksiyalar va ularning xossalari. y = cos 3x funksiyaning eng kichik musbat davrini toping.",
+    "options": [
+      "2π",
+      "3π",
+      "2π/3",
+      "π/3"
+    ],
+    "answer": 2,
+    "explanation": "y = cos(kx) ning davri T = 2π/|k|. k = 3 da T = 2π/3. Tekshirish: cos(3(x + 2π/3)) = cos(3x + 2π) = cos 3x ✓. Davri 2π emas, chunki 2π/3 dan kichikroq ham davr bor."
+  },
+  {
+    "id": 108,
+    "question": "Birinchi ajoyib limit va uning natijalari. lim_{x→0} tg 5x/(2x) limitni toping.",
+    "options": [
+      "2/5",
+      "5/2",
+      "5",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "Natija: lim tg t/t = 1. tg 5x/(2x) = (5/2)·tg 5x/(5x) → (5/2)·1 = 5/2. Tekshirish x = 0,01 da tg 0,05 ≈ 0,05004, bo'lamiz 0,02 ga: ≈ 2,502 ✓."
+  },
+  {
+    "id": 109,
+    "question": "Ikkinchi ajoyib limit va uning natijalari. lim_{x→∞} (1 + 3/x)ˣ limitni toping.",
+    "options": [
+      "e³",
+      "e",
+      "3e",
+      "e^{1/3}"
+    ],
+    "answer": 0,
+    "explanation": "Ikkinchi ajoyib limit: lim (1 + 1/t)ᵗ = e. t = x/3: (1 + 3/x)ˣ = [(1 + 1/t)ᵗ]³ → e³. Tekshirish x = 1000 da (1,003)¹⁰⁰⁰ ≈ 20,06, e³ ≈ 20,09 ✓."
+  },
+  {
+    "id": 110,
+    "question": "Ekvivalent cheksiz kichik funksiyalar. lim_{x→0} ln(1 + 3x)/sin 6x limitni toping.",
+    "options": [
+      "2",
+      "1",
+      "18",
+      "1/2"
+    ],
+    "answer": 3,
+    "explanation": "x → 0 da ln(1 + 3x) ~ 3x va sin 6x ~ 6x. Limit = 3x/(6x) = 1/2. Ekvivalent funksiyalarni ko'paytma yoki bo'linmada almashtirish mumkin, yig'indi/ayirmada esa ehtiyot bo'lish kerak."
+  },
+  {
+    "id": 111,
+    "question": "∞/∞ va 0/0 ko'rinishdagi aniqmasliklarni ochishning Lopital qoidasi. lim_{x→+∞} x²/eˣ limitni toping.",
+    "options": [
+      "1",
+      "∞",
+      "0",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "∞/∞. Lopital: 2x/eˣ — yana ∞/∞, yana: 2/eˣ → 0. Ko'rsatkichli funksiya har qanday darajali funksiyadan tezroq o'sadi."
+  },
+  {
+    "id": 112,
+    "question": "Xosmas integral tushunchasi. I tur xosmas integral va uning xossalari. ∫₀^∞ e^{−x} dx integralni hisoblang.",
+    "options": [
+      "0",
+      "1",
+      "∞",
+      "e"
+    ],
+    "answer": 1,
+    "explanation": "∫₀^b e^{−x} dx = [−e^{−x}]₀^b = 1 − e^{−b}. b → ∞ da e^{−b} → 0, limit 1. Integral yaqinlashuvchi va 1 ga teng."
+  },
+  {
+    "id": 113,
+    "question": "Yig'indi va ko'paytmaning hosilasi qoidalari. y = x²·eˣ funksiyaning hosilasini toping.",
+    "options": [
+      "eˣ·(x² + 2x)",
+      "2x·eˣ",
+      "x²·eˣ",
+      "eˣ·(2x − x²)"
+    ],
+    "answer": 0,
+    "explanation": "(uv)′ = u′v + uv′: (x²)′·eˣ + x²·(eˣ)′ = 2x eˣ + x² eˣ = eˣ(x² + 2x). Tekshirish x = 1: hosila e·3. Faqat bitta hadni olish ko'paytma qoidasini unutishdir."
+  },
+  {
+    "id": 114,
+    "question": "Ayirma va bo'linmaning hosilasi. y = x/(x + 1) funksiyaning hosilasini toping.",
+    "options": [
+      "1/(x + 1)",
+      "(2x + 1)/(x + 1)²",
+      "−1/(x + 1)²",
+      "1/(x + 1)²"
+    ],
+    "answer": 3,
+    "explanation": "(u/v)′ = (u′v − uv′)/v². u = x, v = x + 1: ((x + 1) − x)/(x + 1)² = 1/(x + 1)². Hosila doim musbat — funksiya o'suvchi (x ≠ −1)."
+  },
+  {
+    "id": 115,
+    "question": "Yuqori tartibli hosilalar va differensiallarning xossalari. y = x⁴ funksiyaning uchinchi tartibli hosilasini toping.",
+    "options": [
+      "12x²",
+      "24",
+      "24x",
+      "4x³"
+    ],
+    "answer": 2,
+    "explanation": "y′ = 4x³, y″ = 12x², y‴ = 24x. To'rtinchi hosila y⁗ = 24, beshinchi 0 bo'ladi. n-darajali ko'phadning n-hosilasi o'zgarmas (n!), (n + 1)-hosilasi 0."
+  },
+  {
+    "id": 116,
+    "question": "Funksiya grafigining qavariqligi va botiqligi. f(x) = x³ funksiyaning qavariq, botiq oraliqlari va burilish nuqtasi qaysi javobda to'g'ri? (f″ < 0 — qavariq, f″ > 0 — botiq)",
+    "options": [
+      "(−∞; 0) da botiq, (0; +∞) da qavariq",
+      "(−∞; 0) da qavariq, (0; +∞) da botiq, burilish nuqtasi (0; 0)",
+      "Hamma joyda botiq, burilish nuqtasi yo'q",
+      "Hamma joyda qavariq, burilish nuqtasi yo'q"
+    ],
+    "answer": 1,
+    "explanation": "f″ = 6x. x < 0 da f″ < 0 — qavariq; x > 0 da f″ > 0 — botiq. x = 0 dan o'tganda f″ ishorasi o'zgaradi, shuning uchun (0; 0) burilish nuqtasi."
+  },
+  {
+    "id": 117,
+    "question": "Funksiya grafigining asimptotalari va ularning turlari. y = (2x² + 1)/x funksiyaning asimptotalarini toping.",
+    "options": [
+      "Vertikal x = 0 va qiya y = 2x",
+      "Faqat gorizontal y = 2",
+      "Vertikal x = 0 va gorizontal y = 2",
+      "Qiya y = x va vertikal x = 1"
+    ],
+    "answer": 0,
+    "explanation": "y = 2x + 1/x. x → 0 da y → ±∞ ⇒ vertikal asimptota x = 0. x → ±∞ da y − 2x = 1/x → 0 ⇒ qiya asimptota y = 2x. Gorizontal asimptota yo'q (y → ∞)."
+  },
+  {
+    "id": 118,
+    "question": "Logarifmik funksiyaning xossalari va grafigi. y = log_{1/2} x funksiya haqida qaysi tasdiq to'g'ri?",
+    "options": [
+      "(0; +∞) da aniqlangan va o'suvchi",
+      "Barcha haqiqiy sonlarda aniqlangan",
+      "Juft funksiya",
+      "(0; +∞) da aniqlangan va kamayuvchi, (1; 0) nuqtadan o'tadi"
+    ],
+    "answer": 3,
+    "explanation": "Asos 1/2 < 1 bo'lgani uchun funksiya kamayuvchi. Aniqlanish sohasi x > 0. log_{1/2} 1 = 0, shuning uchun (1; 0) dan o'tadi. Masalan log_{1/2} 2 = −1, log_{1/2} (1/2) = 1."
+  },
+  {
+    "id": 119,
+    "question": "I tur xosmas integrallarning yaqinlashish alomatlari. Quyidagi xosmas integrallardan qaysi biri yaqinlashadi?",
+    "options": [
+      "∫₁^∞ dx/√x",
+      "∫₁^∞ dx/x",
+      "∫₁^∞ dx/x^{3/2}",
+      "∫₁^∞ dx/∛x"
+    ],
+    "answer": 2,
+    "explanation": "∫₁^∞ dx/x^p yaqinlashadi ⇔ p > 1. 3/2 > 1 — yaqinlashadi (= 2). 1/2, 1 va 1/3 ≤ 1 — uzoqlashadi. x^p ga solishtirish alomati ko'p integrallar uchun shu asosda ishlaydi."
+  },
+  {
+    "id": 120,
+    "question": "II tur xosmas integrallarning yaqinlashish alomatlari. Quyidagi integrallardan qaysi biri yaqinlashadi?",
+    "options": [
+      "∫₀¹ dx/x",
+      "∫₀¹ dx/√x",
+      "∫₀¹ dx/x²",
+      "∫₀¹ dx/x^{3/2}"
+    ],
+    "answer": 1,
+    "explanation": "∫₀¹ dx/x^p yaqinlashadi ⇔ p < 1 (I turdan farqli). p = 1/2: ∫₀¹ x^{−1/2} dx = [2√x]₀¹ = 2 — yaqinlashuvchi. p = 1, 2, 3/2 ≥ 1 — uzoqlashuvchi."
   }
 ]
