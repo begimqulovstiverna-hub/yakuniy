@@ -1,277 +1,242 @@
 [
   {
     "id": 1,
-    "question": "A va B to'plamlarning simmetrik ayirmasi (A △ B) nimani anglatadi?",
+    "question": "To'plamlar birlashmasi, kesishmasi, ayirmasi va simmetrik ayirmasi. A = {1, 2, 3, 4} va B = {3, 4, 5, 6} bo'lsa, A △ B nimaga teng?",
     "options": [
-      "(A \\ B) ∪ (B \\ A) — faqat bitta to'plamga tegishli elementlar",
-      "A ∩ B — ikkala to'plamga ham tegishli umumiy elementlar",
-      "A ∪ B — barcha elementlar birlashmasi",
-      "A \\ B — faqat B da bo'lmagan elementlar"
+      "A ∩ B = {3, 4} — faqat ikkala to'plamga ham tegishli umumiy elementlar to'plami (kesishma bilan adashtirmang)",
+      "A △ B = {1, 2, 5, 6} — (A \\ B) = {1, 2} va (B \\ A) = {5, 6} to'plamlar birlashmasi; ya'ni faqat bitta to'plamga tegishli elementlar",
+      "A ∪ B = {1, 2, 3, 4, 5, 6} — barcha elementlar yig'indisi (bu birlashma amali, simmetrik ayirma emas)",
+      "A \\ B = {1, 2} — faqat A da bor, B da yo'q elementlar (bir tomonlama ayirma)"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Ko'z bilan ko'rib tekshiramiz: A = {1, 2, [3, 4]} va B = {[3, 4], 5, 6}. Umumiy qism (kesishma): {3, 4}. A dan B ni olib tashlasak: {1, 2}. B dan A ni olib tashlasak: {5, 6}. Simmetrik ayirma A △ B = (A \\ B) ∪ (B \\ A) = {1, 2} ∪ {5, 6} = {1, 2, 5, 6}."
   },
   {
     "id": 2,
-    "question": "Sonlar to'plamlarining o'zaro ichma-ich joylashish tartibi qaysi qatorda to'g'ri berilgan?",
+    "question": "Haqiqiy sonlar. Natural sonlar (N), butun sonlar (Z), ratsional sonlar (Q). Quyidagi ifodalardan qaysi biri to'g'ri?",
     "options": [
-      "N ⊂ Z ⊂ Q ⊂ R",
-      "Z ⊂ N ⊂ Q ⊂ R",
-      "N ⊂ Q ⊂ Z ⊂ R",
-      "Q ⊂ Z ⊂ N ⊂ R"
+      "Har bir ratsional son natural sondir — masalan, -3/4 ham natural songa kiradi",
+      "Butun sonlar to'plami Z natural sonlar to'plami N ning qism to'plamidir",
+      "N ⊂ Z ⊂ Q ⊂ R munosabati o'rinli: natural sonlar (1, 2, 3...) butun sonlarga (...-2,-1,0,1,2...), ular ratsional kasrlarga (p/q), barchasi haqiqiy sonlarga (R) kiradi",
+      "Haqiqiy sonlar to'plami R ratsional sonlar to'plami Q dan kichikdir"
     ],
-    "answer": 0
+    "answer": 2,
+    "explanation": "Vizual ko'rinish: N = {1, 2, 3, ...} ⊂ Z = {..., -2, -1, 0, 1, 2, ...} ⊂ Q = {m/n : m ∈ Z, n ∈ N} ⊂ R. Masalan, 2 bu N da ham, Z da ham, Q da ham, R da ham bor; -5 esa Z da bor, lekin N da yo'q."
   },
   {
     "id": 3,
-    "question": "Irratsional sonlar qanday ko'rinishdagi o'nli kasr hisoblanadi?",
+    "question": "Cheksiz o'nli kasrlar. Irratsional sonlar. Qaysi son irratsional son hisoblanadi?",
     "options": [
-      "Cheksiz davriy bo'lmagan o'nli kasr",
-      "Chekli o'nli kasr",
-      "Cheksiz davriy o'nli kasr",
-      "Faqat butun qismi bor kasr"
+      "√2 ≈ 1,41421356... — cheksiz, takrorlanmaydigan (davriy bo'lmagan) o'nli kasr ko'rinishida yoziladi va m/n kasr shaklida berilmaydi",
+      "0,75 — chekli o'nli kasr bo'lib, 3/4 ratsional kasrga teng",
+      "0,333... = 0,(3) — davriy qismi (3) takrorlanuvchi ratsional kasr",
+      "-2,5 — chekli o'nli kasr bo'lib, -5/2 ko'rinishida yoziladi"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Ko'z oldimizga keltiramiz: 1/3 = 0,3333... (3 takrorlanadi -> ratsional). √2 = 1,41421356237... — verguldan keyingi raqamlar cheksiz davom etadi, lekin hech qanday davr takrorlanmaydi -> irratsional son."
   },
   {
     "id": 4,
-    "question": "Agar lim(n→∞) x_n = a va lim(n→∞) y_n = b (chekli limitlar) bo'lsa, lim(n→∞) (x_n + y_n) nimaga teng?",
+    "question": "Sonli ketma-ketlikning limiti va ularga oid teoremalar. lim(n→∞) (3n + 1) / (n + 2) limit nimaga teng?",
     "options": [
-      "a + b",
-      "a · b",
-      "a - b",
-      "a / b"
+      "0 — chunki surat maxrajdan tezroq nolinchi qiymatga tushadi",
+      "3 — surat va maxrajni n ga bo'lsak: lim (3 + 1/n) / (1 + 2/n) = (3 + 0) / (1 + 0) = 3",
+      "1/2 — faqat koeffitsientlarning ayirmasiga teng",
+      "∞ — chunki n cheksizlikka intilganda kasr cheksiz kattalashadi"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Bosqichma-bosqich ko'ramiz: n = 10 da (31)/(12) ≈ 2,58; n = 100 da (301)/(102) ≈ 2,95; n = 1000 da (3001)/(1002) ≈ 2,995. n → ∞ da 1/n → 0 va 2/n → 0 bo'lib, qiymat 3 ga yaqinlashadi."
   },
   {
     "id": 5,
-    "question": "Agar barcha n ∈ N uchun x_{n+1} ≥ x_n bajarilsa, {x_n} ketma-ketlik qanday ataladi?",
+    "question": "Monoton va chegaralangan ketma-ketliklar. Qaysi ketma-ketlik ham monoton, ham chegaralangan?",
     "options": [
-      "Monoton o'suvchi ketma-ketlik",
-      "Monoton kamayuvchi ketma-ketlik",
-      "Chegaralanmagan ketma-ketlik",
-      "Davriy ketma-ketlik"
+      "x_n = n^2 — n ortishi bilan cheksiz o'sadi, yuqoridan chegaralanmagan",
+      "x_n = (-1)^n · n — ishorasi almashadi va qiymati cheksiz o'sib boradi",
+      "x_n = 1/n (n ≥ 1) — har qadamda kamayadi (1 > 1/2 > 1/3 > ...) va 0 < 1/n ≤ 1 oralig'ida yotadi",
+      "x_n = (-1)^n — kamaymaydi ham, o'smaydi ham (-1, 1, -1, 1...)"
     ],
-    "answer": 0
+    "answer": 2,
+    "explanation": "Qatorni ko'raylik: x_1 = 1; x_2 = 0,5; x_3 = 0,33; x_4 = 0,25 ... Har bir keyingi had avvalgisidan kichik (monoton kamayuvchi) va barcha hadlar (0; 1] kesmada joylashgan (chegaralangan)."
   },
   {
     "id": 6,
-    "question": "Qaysi shart ketma-ketlikning qat'iy kamayuvchi ekanligini bildiradi?",
+    "question": "O'suvchi va kamayuvchi ketma-ketliklar. x_n = 2n - 5 ketma-ketlik haqida qaysi fikr to'g'ri?",
     "options": [
-      "x_{n+1} < x_n (barcha n ∈ N uchun)",
-      "x_{n+1} ≤ x_n (barcha n ∈ N uchun)",
-      "x_{n+1} > x_n (barcha n ∈ N uchun)",
-      "x_{n+1} = x_n (barcha n ∈ N uchun)"
+      "x_{n+1} - x_n = (2(n+1)-5) - (2n-5) = 2 > 0 bo'lgani uchun qat'iy o'suvchi ketma-ketlik (-3, -1, 1, 3, 5...)",
+      "Har bir keyingi hadi oldingisidan 2 ga kamayib boradigan kamayuvchi ketma-ketlik",
+      "O'zgarmas ketma-ketlik, chunki n o'zgarganda x_n o'zgarmaydi",
+      "Faqat manfiy sonlardan tashkil topgan ketma-ketlik"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Hadlarni yozib ko'ramiz: n=1 → -3; n=2 → -1; n=3 → 1; n=4 → 3. Farq: x_{n+1} - x_n = +2 > 0. Demak, har bir qadamda +2 ga o'sib boradi."
   },
   {
     "id": 7,
-    "question": "Ichma-ich joylashgan kesmalar [a_n, b_n] prinsipiga ko'ra, barcha kesmalarga tegishli nuqta qachon mavjud?",
+    "question": "Ichma-ich joylashgan kesmalar prinsipi. [a_n, b_n] kesmalar tizimida umumiy nuqta mavjudligi nimani bildiradi?",
     "options": [
-      "Har doim mavjud bo'ladi",
-      "Faqat b_n - a_n → 0 bo'lganda",
-      "Faqat a_n > 0 bo'lganda",
-      "Faqat n chekli bo'lganda"
+      "Kesmalar uzunligi noldan katta bo'lsa, kesishma bo'sh to'plam bo'ladi",
+      "a_1 ≤ a_2 ≤ ... ≤ b_2 ≤ b_1 tartibdagi kesmalar oilasida barcha [a_n, b_n] kesmalarga tegishli kamida bitta c nuqta mavjud (agar b_n - a_n → 0 bo'lsa, u yagona)",
+      "Faqat oxirgi chekli kesmada nuqta topiladi",
+      "Prinsip faqat manfiy sonli kesmalar uchun ishlaydi"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Tasavvur qiling: katta quti ichida kichikroq quti, uning ichida yana kichikrog'i. Agar har safar ichkariga kirilsa, eng ichki umumiy nuqta (yoki kesma) hech qachon bo'sh bo'lib qolmaydi."
   },
   {
     "id": 8,
-    "question": "Ketma-ketlikning yuqori limiti (lim sup x_n) nimaga teng?",
+    "question": "Qismiy ketma-ketliklar va qismiy limitlar. Ketma-ketlikning yuqori va quyi limitlari. x_n = (-1)^n + 1/n uchun qismiy limitlar qaysilar?",
     "options": [
-      "Barcha qismiy limitlarning eng kattasiga",
-      "Ketma-ketlikning birinchi hadiga",
-      "Barcha qismiy limitlarning eng kichigiga",
-      "Oxirgi hadiga"
+      "Faqat 0 va 1",
+      "Juft indekslarda (n=2k) x_{2k} = 1 + 1/(2k) → 1 (yuqori limit); toq indekslarda (n=2k-1) x_{2k-1} = -1 + 1/(2k-1) → -1 (quyi limit)",
+      "Faqat 2 va -2",
+      "Ketma-ketlikning yagona limiti 0 ga teng"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Ko'z bilan ko'ramiz: n=1: 0; n=2: 1,5; n=3: -0,67; n=4: 1,25; n=5: -0,8; n=6: 1,17. Juft hadlar 1 ga, toq hadlar -1 ga intiladi. Demak, lim sup = 1, lim inf = -1."
   },
   {
     "id": 9,
-    "question": "f(-x) = f(x) tenglik bajarilsa, f(x) qanday funksiya bo'ladi?",
+    "question": "Funksiya tushunchasi. Aniqlanish va qiymatlar sohasi. f(x) = √(x - 2) funksiyaning aniqlanish sohasi qaysi?",
     "options": [
-      "Juft funksiya",
-      "Toq funksiya",
-      "Davriy funksiya",
-      "O'zgarmas funksiya"
+      "x ∈ (-∞; 2]",
+      "x ∈ [2; +∞) — chunki kvadrat ildiz ostidagi ifoda manfiy bo'lmasligi kerak: x - 2 ≥ 0 ⇒ x ≥ 2",
+      "x ∈ (2; +∞) — nuqta 2 kirmaydi",
+      "Barcha haqiqiy sonlar R"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Tekshiramiz: x = 1 qo'ysak, √(1 - 2) = √(-1) — haqiqiy sonda ma'noga ega emas. x = 2 da √0 = 0; x = 6 da √4 = 2. Shuning uchun aniqlanish sohasi D(f) = [2; +∞)."
   },
   {
     "id": 10,
-    "question": "f(-x) = -f(x) tenglik bajarilsa, f(x) qanday funksiya bo'ladi?",
+    "question": "Teskari va murakkab funksiya tushunchalari. Juft va toq funksiyalar. f(x) = x^3 · sin(x) funksiya qanday?",
     "options": [
-      "Toq funksiya",
-      "Juft funksiya",
-      "Monoton funksiya",
-      "Teskari funksiya"
+      "Toq funksiya — chunki f(-x) = -f(x)",
+      "Juft funksiya — chunki f(-x) = (-x)^3 · sin(-x) = (-x^3) · (-sin x) = x^3 · sin x = f(x) (toq × toq = juft)",
+      "Na juft, na toq funksiya",
+      "Faqat x > 0 da aniqlangan funksiya"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Ishora qoidasini ko'ring: x^3 — toq funksiya (minusni chiqaradi), sin(x) — ham toq funksiya (minusni chiqaradi). Ikki minus ko'paytmasi plyus (+) beradi: (-) × (-) = (+), shuning uchun f(-x) = f(x) — juft funksiya."
   },
   {
     "id": 11,
-    "question": "Funksiyaning x_0 nuqtadagi limiti mavjud bo'lishi uchun chap va o'ng limitlar qanday bo'lishi kerak?",
+    "question": "Funksiya limiti va ularga oid teoremalar. lim(x→3) (x^2 - 9) / (x - 3) limitni hisoblang.",
     "options": [
-      "Ikkalasi ham mavjud va o'zaro teng bo'lishi kerak",
-      "Faqat o'ng limiti mavjud bo'lishi yetarli",
-      "Faqat chap limiti mavjud bo'lishi yetarli",
-      "Ikkalasi ham 0 ga teng bo'lishi shart"
+      "0 — surat ham, maxraj ham x=3 da nolga teng bo'lgani uchun limit 0",
+      "6 — suratni ko'paytuvchilarga ajratamiz: (x - 3)(x + 3) / (x - 3) = x + 3 (x ≠ 3 da), x → 3 da 3 + 3 = 6",
+      "3 — faqat x ning qiymatiga teng",
+      "Limit mavjud emas"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "x = 3 qo'ysak 0/0 aniqlmaslik chiqadi. Qisqartiramiz: (x - 3)(x + 3) / (x - 3) = x + 3. Endi x = 3 qo'ysak: 3 + 3 = 6. (Masalan, x = 2,9 da 5,9; x = 3,1 da 6,1 — ikkisi ham 6 ga intiladi)."
   },
   {
     "id": 12,
-    "question": "Agar lim(x→a) α(x) = 0 bo'lsa, α(x) x → a da qanday funksiya deyiladi?",
+    "question": "Cheksiz kichik va cheksiz katta funksiyalar hamda ularning xossalari. lim(x→2) 1 / (x - 2) qanday funksiya?",
     "options": [
-      "Cheksiz kichik funksiya",
-      "Cheksiz katta funksiya",
-      "Uzluksiz funksiya",
-      "Davriy funksiya"
+      "x → 2 da cheksiz katta funksiya (chunki maxraj 0 ga intilganda kasr qiymati cheksiz ortadi)",
+      "x → 2 da cheksiz kichik funksiya",
+      "x = 2 da uzluksiz va chekli qiymatga ega funksiya",
+      "Barcha x larda 1 ga teng funksiya"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Sonni juda kichik songa bo'lsak natija kattalashadi: x = 2,1 da 1/0,1 = 10; x = 2,01 da 1/0,01 = 100; x = 2,001 da 1/0,001 = 1000. Shuning uchun bu cheksiz katta funksiya."
   },
   {
     "id": 13,
-    "question": "f(x) funksiya x_0 nuqtada uzluksiz bo'lishi uchun lim(x→x_0) f(x) nimaga teng bo'lishi kerak?",
+    "question": "Funksiya uzluksizligi ta'riflari. f(x) funksiya x_0 nuqtada uzluksiz bo'lishining asosiy sharti qaysi?",
     "options": [
-      "f(x_0) ga",
-      "0 ga",
-      "∞ ga",
-      "1 ga"
+      "Funksiya faqat x_0 nuqtaning o'ng tomonida aniqlangan bo'lishi",
+      "lim(x→x_0) f(x) = f(x_0) — ya'ni limit mavjud, f(x_0) aniqlangan va ular o'zaro teng",
+      "f(x_0) = 0 bo'lishi",
+      "Funksiya shu nuqtada hosilaga ega bo'lmasligi"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Oddiy ma'noda: qalamni qog'ozdan uzmasdan chizish. Matematik sharti: chap limit = o'ng limit = funksiya qiymati f(x_0)."
   },
   {
     "id": 14,
-    "question": "Ikki uzluksiz funksiyaning yig'indisi va ko'paytmasi qanday funksiya hisoblanadi?",
+    "question": "Uzluksiz funksiyalarning xossalari. Agar f(x) va g(x) kesmada uzluksiz bo'lsa, qaysi amal doim uzluksiz funksiya beradi?",
     "options": [
-      "Uzluksiz funksiya",
-      "Uzilishli funksiya",
-      "Faqat toq funksiya",
-      "Faqat juft funksiya"
+      "f(x) / g(x) — g(x) ning nolga aylanish nuqtalaridan qat'i nazar har doim uzluksiz",
+      "f(x) + g(x) va f(x) · g(x) — kesmada doim uzluksiz funksiyalar hosil qiladi",
+      "Faqat f(x) - g(x) uzluksiz bo'ladi",
+      "Hech qaysi arifmetik amal uzluksizlikni saqlamaydi"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Uzluksiz funksiyalarning yig'indisi, ayirmasi va ko'paytmasi uzluksiz bo'ladi; bo'linmasi esa faqat maxraj g(x) ≠ 0 bo'lgan nuqtalarda uzluksizdir."
   },
   {
     "id": 15,
-    "question": "Kantor teoremasiga ko'ra, yopiq va chegaralangan [a, b] kesmada uzluksiz funksiya qanday xossaga ega?",
+    "question": "Funksiyaning tekis uzluksizligi va Kantor teoremasi. Kantor teoremasi qanday to'plamda ishlaydi?",
     "options": [
-      "Tekis uzluksiz bo'ladi",
-      "Qat'iy o'suvchi bo'ladi",
-      "Hosilaga ega bo'lmaydi",
-      "Davriy bo'ladi"
+      "Yopiq va chegaralangan kesma [a, b] da uzluksiz funksiya ushbu kesmada tekis uzluksiz bo'ladi",
+      "Faqat ochiq interval (0, +∞) da ishlaydi",
+      "Faqat uzilishli funksiyalar uchun qo'llaniladi",
+      "Faqat butun sonlarda tekshiriladi"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Masalan, f(x) = x^2 funksiya [0, 3] yopiq kesmada uzluksiz bo'lgani uchun Kantor teoremasiga ko'ra shu kesmada tekis uzluksizdir."
   },
   {
     "id": 16,
-    "question": "O'zgarmas C sonning hosilasi (C)' nimaga teng?",
+    "question": "Funksiya hosilasi. Hosilani hisoblashning sodda qoidalari. f(x) = 5x^4 - 3x^2 + 7 funksiyaning hosilasi f'(x) nimaga teng?",
     "options": [
-      "0 ga",
-      "1 ga",
-      "C ga",
-      "x ga"
+      "20x^3 - 6x — (x^n)' = n·x^{n-1} qoidasi bo'yicha: 5·4x^3 - 3·2x + 0 = 20x^3 - 6x",
+      "5x^3 - 3x + 7",
+      "20x^4 - 6x^2",
+      "20x^3 - 6x + 7"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Qadam-baqadam ko'ramiz: (5x^4)' = 20x^3; (-3x^2)' = -6x; o'zgarmas (7)' = 0. Natija: 20x^3 - 6x."
   },
   {
     "id": 17,
-    "question": "Lopital qoidasi asosan qanday aniqlmasliklarni ochishda qo'llaniladi?",
+    "question": "Funksiya limitining Koshi ta'rifini keltiring. lim(x→a) f(x) = L bo'lishi nimani anglatadi?",
     "options": [
-      "0/0 va ∞/∞ ko'rinishidagi aniqlmasliklarda",
-      "Faqat 1^∞ ko'rinishida",
-      "Faqat 0 · ∞ ko'rinishida",
-      "Faqat ∞ - ∞ ko'rinishida"
+      "Ixtiyoriy ε > 0 uchun shunday δ > 0 topiladiki, 0 < |x - a| < δ bajarilganda |f(x) - L| < ε bo'ladi",
+      "x = a bo'lganda f(a) = 0 bo'lishini",
+      "Faqat x > a holatni",
+      "Funksiya qiymatlarining o'zgarmasligini"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Agar siz natijaning L dan ε masofada bo'lishini xohlasangiz, men x ni a dan δ masofada tanlay olaman — shunda f(x) albatta L atrofidagi ε yo'lakka tushadi."
   },
   {
     "id": 18,
-    "question": "Monoton o'suvchi va yuqoridan chegaralangan ketma-ketlik qanday bo'ladi?",
+    "question": "Aniqlmasliklarni Lopital qoidasi bo'yicha ochish. lim(x→0) sin(3x) / x nimaga teng?",
     "options": [
-      "Chekli limitga yaqinlashadi",
-      "Cheksizlikka intiladi",
-      "Limitga ega emas",
-      "Faqat manfiy bo'ladi"
+      "0",
+      "3 — surat hosilasi (sin 3x)' = 3cos(3x), maxraj hosilasi (x)' = 1; x→0 da 3cos(0)/1 = 3",
+      "1/3",
+      "∞"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "x → 0 da 0/0 ko'rinishdagi aniqlmaslik hosil bo'ladi. Surat va maxrajdan alohida hosila olamiz: (3cos 3x) / 1 → 3 · 1 / 1 = 3."
   },
   {
     "id": 19,
-    "question": "Bol'sano-Veyershtrass teoremasiga ko'ra, har qanday chegaralangan ketma-ketlikda nima mavjud?",
+    "question": "Yaqinlashuvchi ketma-ketliklarning xossalari. Agar x_n → a bo'lsa, |x_n| ketma-ketlik qayerga intiladi?",
     "options": [
-      "Yaqinlashuvchi qismiy ketma-ketlik",
-      "Faqat o'suvchi qismiy ketma-ketlik",
-      "Nolga intiluvchi ketma-ketlik",
-      "Davriy ketma-ketlik"
+      "|a| ga — yaqinlashuvchi ketma-ketlikning moduli ham shu limitning moduliga yaqinlashadi",
+      "Har doim 0 ga",
+      "Har doim +∞ ga",
+      "Limitga ega bo'lmaydi"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Agar x_n → -4 bo'lsa, |x_n| → |-4| = 4. Har bir yaqinlashuvchi ketma-ketlik chegaralangan bo'ladi va yagona limitga ega."
   },
   {
     "id": 20,
-    "question": "x → 0 da sin(x) ga ekvivalent cheksiz kichik funksiya qaysi?",
+    "question": "Monoton ketma-ketliklar. Limitning mavjudligi haqidagi teorema. Qaysi shartda monoton ketma-ketlik chekli limitga ega bo'ladi?",
     "options": [
-      "x",
-      "x^2",
-      "cos(x)",
-      "1/x"
+      "Faqat o'suvchi bo'lsa",
+      "Agar o'suvchi ketma-ketlik yuqoridan chegaralangan bo'lsa (yoki kamayuvchi ketma-ketlik quyidan chegaralangan bo'lsa), u albatta chekli limitga ega",
+      "Faqat barcha hadlari musbat bo'lsa",
+      "Hech qachon chekli limitga ega bo'lmaydi"
     ],
-    "answer": 0
-  },
-  {
-    "id": 21,
-    "question": "lim(x→0) (sin x) / x birinchi ajoyib limit nimaga teng?",
-    "options": [
-      "1",
-      "0",
-      "∞",
-      "e"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 22,
-    "question": "lim(n→∞) (1 + 1/n)^n ikkinchi ajoyib limit nimaga teng?",
-    "options": [
-      "e",
-      "1",
-      "0",
-      "π"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 23,
-    "question": "lim(n→∞) (3n^2 + 5n - 1) / (2n^2 - n + 4) limitni hisoblang.",
-    "options": [
-      "3/2",
-      "5/2",
-      "0",
-      "∞"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 24,
-    "question": "lim(x→2) (x^2 - 4) / (x^2 - 5x + 6) limitni hisoblang.",
-    "options": [
-      "-4",
-      "4",
-      "0",
-      "2"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 25,
-    "question": "f(x) = x^3 - 2x funksiyaning x_0 = 1 nuqtadagi hosilasi f'(1) nimaga teng?",
-    "options": [
-      "1",
-      "3",
-      "-1",
-      "2"
-    ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Tasavvur qiling: lift yuqoriga ko'tarilyapti, lekin shift bor (chegaralangan). U shiftdan o'tib keta olmaydi va biror aniq balandlikka yaqinlashib to'xtaydi."
   }
 ]
