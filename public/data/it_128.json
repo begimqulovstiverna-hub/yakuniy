@@ -1,222 +1,122 @@
 [
   {
     "id": 1,
-    "question": "Ma'lumot (Data) va axborot (Information) o'rtasidagi asosiy farq nimada?",
+    "question": "1. Ma’lumot (Data) va axborot (Information) o‘rtasidagi farq nima? „41, 39, 40“ sonlarini ma’lumot va axborot sifatida qanday izohlash mumkin?",
     "options": [
-      "Ma'lumot — xom fakt/belgilar, axborot — kontekst berib, mazmunli holga keltirilgan ma'lumot",
-      "Ikkalasi ham faqat matn ko'rinishidagi fayllardir",
-      "Ma'lumot faqat operativ xotirada saqlanadi",
-      "Farqi yo'q, bir xil tushuncha"
+      "Ma'lumot va axborot bir xil narsa; „41, 39, 40“ faqat kompyuter xotirasidagi fayl nomi",
+      "Ma'lumot — kontekstsiz xom sonlar/belgilar („41, 39, 40“); axborot — ma'no berilganda (masalan, 3 kunlik kunduzgi harorat °C da yoki talabaning 3 ta fandan balli) foydali xulosaga aylanadigan mazmun",
+      "Axborot faqat rasm ko'rinishida bo'ladi, ma'lumot esa faqat matn ko'rinishida",
+      "„41, 39, 40“ sonlari faqat ikkilik kodda saqlangandagina axborot hisoblanadi"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Agar sizga shunchaki „41, 39, 40“ deyilsa, bu hali aniq ma'nosiz ma'lumot (data). Agar „Bu uch kishining tana harorati (°C)“ deyilsa — bu axborot (information) bo'lib, shoshilinch choralar ko'rishga xizmat qiladi."
   },
   {
     "id": 2,
-    "question": "GIGO (Garbage In, Garbage Out) tamoyili nimani anglatadi?",
+    "question": "2. Kompyuter savodxonligining qanday darajalari bor? „Foydalanuvchi“, „kuchli foydalanuvchi“ va „mutaxassis“ farqi nimada?",
     "options": [
-      "Kirishga noto'g'ri ma'lumot berilsa, chiqishda ham noto'g'ri natija olinadi",
-      "Fayllarni o'chirishda savatdan (Trash) tozalash qoidasi",
-      "Internet tezligining pasayish hodisasi",
-      "Dasturni o'chirib qayta o'rnatish usuli"
+      "Foydalanuvchi kundalik vazifalarni (Word, brauzer, fayl) bajaradi; kuchli foydalanuvchi formulalar, makros/avtomatlashtirish, sozlamalar va muammolarni hal qilishni biladi; mutaxassis esa tizim/dastur/tarmoqni chuqur loyihalaydi, boshqaradi va ishlab chiqadi",
+      "Farqi faqat ishlatiladigan operatsion tizim versiyasida",
+      "Mutaxassis faqat kompyuter yig'adi, foydalanuvchi esa faqat o'yin o'ynaydi",
+      "Kuchli foydalanuvchi faqat klaviatura tugmalarini tez bosadigan shaxs"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Masalan, Excelda jadval kiritish — foydalanuvchi; VLOOKUP, IF va Pivot Table bilan hisobot avtomatlashtirish — kuchli foydalanuvchi; bazalar, skriptlar va xavfsizlik arxitekturasini qurish — mutaxassis darajasi."
   },
   {
     "id": 3,
-    "question": "1 bayt necha bitga teng?",
+    "question": "3. GIGO printsipi nima? Noto‘g‘ri ma’lumot kiritilganda Excel hisoboti qanday o‘zgaradi?",
     "options": [
-      "8 bit",
-      "10 bit",
-      "16 bit",
-      "1024 bit"
+      "GIGO (Garbage In, Garbage Out) — „Kirishda axlat bo'lsa, chiqishda ham axlat“. Excel formulasi (masalan, =AVERAGE yoki =SUM) xato kiritilmagan bo'lsa ham, boshlang'ich raqam noto'g'ri bo'lsa hisobot natijasi ham noto'g'ri chiqadi",
+      "GIGO — Excel xatolarni o'zi avtomatik to'g'rilab, to'g'ri hisobot chiqarish qoidasi",
+      "GIGO — faylni o'chirishda savatdan tozalash printsipi",
+      "Noto'g'ri ma'lumot kiritilganda Excel faqat #NAME? xatosini chiqaradi"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Amaliy misol: talabaning balli 85 o'rniga 58 kiritilsa, =IF(D2>=60;\"O'tdi\";\"O'tmadi\") formulasi sintaktik jihatdan to'g'ri ishlasa-da, natijani „O'tmadi“ deb noto'g'ri ko'rsatadi."
   },
   {
     "id": 4,
-    "question": "Markaziy protsessor (CPU) ning arifmetik-mantiqiy qurilmasi (ALU) qanday vazifani bajaradi?",
+    "question": "4. Bit, bayt, kilobayt, megabytes, gigabytes o‘rtasidagi munosabatni yozing. 1 ta 4K rasm taxminan necha MB bo‘ladi?",
     "options": [
-      "Arifmetik va mantiqiy amallarni bajaradi",
-      "Fayllarni uzoq muddatga diskda saqlaydi",
-      "Tasvirni monitor yorqinligiga moslaydi",
-      "Tarmoq kabelidan signal qabul qiladi"
+      "1 bit = 8 bayt; 1 ta 4K rasm odatda 1000 GB bo'ladi",
+      "1 bayt = 8 bit; 1 KB = 1024 bayt (yoki 1000 B), 1 MB = 1024 KB, 1 GB = 1024 MB. Siqilmagan yoki yuqori sifatli 4K rasm odatda bir necha megabaytdan (~3–15+ MB, RAW/ochiq formatda undan ham ko'p) hajmga ega bo'ladi",
+      "1 MB = 8 GB; 1 ta 4K rasm doim 1 kilobayt bo'ladi",
+      "Bit va bayt faqat internet tezligini o'lchaydi"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "8 ta bit bitta baytni tashkil qiladi (1 belgiga 1 bayt ASCII). 4K (masalan, 3840×2160) rasm piksellari ko'p bo'lgani sababli JPEG formatda odatda ~3–10 MB atrofida bo'ladi."
   },
   {
     "id": 5,
-    "question": "RAM va ROM o'rtasidagi asosiy farq qaysi?",
+    "question": "5. Kompyuter qanday ma’lumotni ikkilik kodda saqlaydi? Matn, rasm va ovoz qanday kodlanadi?",
     "options": [
-      "RAM vaqtinchalik xotira (quvvat o'chsa tozalanadi), ROM esa doimiy o'qish xotirasi",
-      "ROM foydalanuvchi hujjatlarini saqlash uchun ishlatiladi",
-      "RAM faqat qattiq diskda (HDD) joylashadi",
-      "RAM tezligi keshdan yuqori"
+      "Faqat matn 0 va 1 da saqlanadi, rasm va ovoz esa o'nlik kasrda saqlanadi",
+      "Kompyuter barcha ma'lumotni 0 va 1 (ikkilik kod) ko'rinishida saqlaydi: matn belgilar kodi (UTF-8/ASCII) orqali, rasm piksellar matritsasi va RGB rang sonlari orqali, ovoz esa vaqt bo'yicha diskretlash (sampling) va amplituda qiymatlari orqali kodlanadi",
+      "Ovoz faqat magnit lentada saqlanadi, ikkilik kodga o'tkazilmaydi",
+      "Rasm faqat so'zlar tavsifi ko'rinishida saqlanadi"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Mikrosxemalar ikki holatni (tok bor/yo'q yoki yuqori/past kuchlanish) farqlaydi — shuning uchun matn, rasm va ovozning barchasi sonlarga aylantirilib, 0 va 1 ketma-ketligiga o'tkaziladi."
   },
   {
     "id": 6,
-    "question": "32-bitli va 64-bitli tizimlarning xotira bilan ishlashdagi asosiy farqi nimada?",
+    "question": "6. Raqamli texnologiyalar kundalik hayotda qanday xavf va imkoniyatlar yaratadi? 3 ta misol keltiring.",
     "options": [
-      "64-bitli tizim 4 GB dan ortiq operativ xotirani (RAM) samarali manzillay oladi",
-      "32-bitli tizim faqat Linuxda ishlaydi",
-      "64-bitli tizimda Word va Excel ishlamaydi",
-      "Farqi faqat ekran o'lchamida"
+      "Faqat xavf yaratadi, foydali imkoniyati yo'q",
+      "Imkoniyatlar: 1) masofaviy ta'lim va elektron kutubxonalar; 2) tezkor onlayn to'lov va davlat xizmatlari; 3) ma'lumotlarni bulutda saqlash va hamkorlik. Xavflar: 1) fishing va parol o'g'irlanishi; 2) shaxsiy ma'lumotlar sizib chiqishi; 3) yolg'on axborot va ekran charchog'i",
+      "Faqat tezroq hisoblash imkonini beradi, boshqa ta'siri yo'q",
+      "Faqat ijtimoiy tarmoqlarda video ko'rish imkoniyati"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Raqamli texnologiya qulaylik bilan birga kiberxavfsizlik va axborot gigiyenasi madaniyatini ham talab qiladi."
   },
   {
     "id": 7,
-    "question": "HDD ga qo'llaniladigan qaysi amalni SSD ga ko'p qilish tavsiya etilmaydi?",
+    "question": "7. CPU nima? Uning asosiy qismlari (ALU, CU, register, cache) vazifalari nima?",
     "options": [
-      "Muntazam defragmentatsiya qilish",
-      "Fayllarni nusxalash",
-      "Operatsion tizimni o'rnatish",
-      "Fayllarni o'chirish"
+      "CPU (Central Processing Unit) — kompyuterning markaziy protsessori. ALU arifmetik/mantiqiy amallarni bajaradi, CU (Control Unit) buyruqlar oqimini boshqaradi, registrlar protsessor ichidagi eng tezkor vaqtinchalik yacheykalar, cache esa tez-tez ishlatiladigan ma'lumotlarni RAM dan tezroq yetkazib beradi",
+      "CPU — faqat monitor tasvirini chiqaruvchi kabel",
+      "ALU — faqat qattiq diskdagi fayllarni o'chiruvchi dastur",
+      "Cache — kompyuter o'chirilganda operatsion tizimni saqlaydigan disk"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "CPU ni „miya“ desak, CU — buyruq beruvchi dirijyor, ALU — hisobchi, registrlar va kesh esa qo'l ostidagi tezkor ish stoli."
   },
   {
     "id": 8,
-    "question": "3-2-1 backup qoidasining mazmuni nima?",
+    "question": "8. Xotira ierarxiyasini tezlik va hajm bo‘yicha tartiblang: register, cache, RAM, SSD, HDD, bulut. Nega bu tartib muhim?",
     "options": [
-      "3 nusxa ma'lumot, 2 xil tashuvchida, 1 nusxasi tashqarida/bulutda",
-      "3 ta parol, 2 ta antivirus, 1 ta brauzer",
-      "3 kunda 2 marta, 1 soat davomida saqlash",
-      "3 ta papka, 2 ta arxiv, 1 ta disk"
+      "Bulut eng tez, registr eng sekin xotiradir",
+      "Tezlik kamayish (va odatda hajm/arzonlik ortish) tartibi: Register → Cache → RAM → SSD → HDD → Bulut. Bu tartib protsessorni ma'lumot kutib qolmasdan tez ishlashi va katta hajmdagi ma'lumotlarni tejamkor saqlash muvozanati uchun muhim",
+      "HDD har doim RAM va Cache dan tezroq ishlaydi",
+      "Xotira ierarxiyasi faqat kompyuterning tashqi ko'rinishi uchun kerak"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Protsessorga eng yaqin va eng tezkor xotira (registr, kesh) hajmi kichik va qimmat; hajmi katta xotiralar (HDD, bulut) nisbatan sekinroq, lekin ko'p ma'lumot sig'diradi."
   },
   {
     "id": 9,
-    "question": "Qaysi fayl tizimiga 4 GB dan katta (masalan, 5 GB li) bitta faylni yozib bo'lmaydi?",
+    "question": "9. RAM va ROM farqi nima? Nega ROM dastur o‘chsa ham saqlanadi?",
     "options": [
-      "FAT32",
-      "NTFS",
-      "exFAT",
-      "APFS"
+      "RAM — vaqtinchalik (energiyaga bog'liq) tezkor xotira, ROM — doimiy o'qish xotirasi (energiya uzilsa ham ichidagi dastur/mikrokod saqlanadi, chunki u maxsus doimiy yacheykalarga yozilgan)",
+      "ROM — faqat vaqtinchalik kesh xotira, elektr o'chsa tozalanadi",
+      "RAM — doimiy xotira, elektr o'chsa ham o'chmaydi",
+      "Farqi faqat rangida"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Kompyuter yoqilganda dastlab ROM/UEFI/BIOS dagi boshlang'ich kod ishga tushib, qurilmalarni tekshiradi va keyin operatsion tizimni RAM ga yuklaydi."
   },
   {
     "id": 10,
-    "question": "DNS (Domain Name System) nima vazifani bajaradi?",
+    "question": "10. 8 GB RAM li kompyuterda katta Excel fayli sekin ochilyapti. Buning oddiy sababi nima?",
     "options": [
-      "Domen nomini (masalan, hemis.samdpi.uz) IP manzilga aylantiradi",
-      "Fayllarni ZIP arxivga siqadi",
-      "Parollarni shifrlab saqlaydi",
-      "Printerga hujjat yuboradi"
+      "Sichqoncha batareyasi o'tirgani uchun",
+      "Katta jadvalda ko'p qator/ustun, murakkab formulalar (masalan, ko'p VLOOKUP/array hisob-kitoblari) borligi sababli RAM va CPU ma'lumotlarni o'qib, qayta hisoblashga vaqt sarflaydi (shuningdek, parallel ochiq og'ir dasturlar ham RAM ni band qilishi mumkin)",
+      "Excel faqat 1 GB RAM da tez ishlaydi",
+      "Monitor ruxsati 4K bo'lgani uchun formula xato hisoblanadi"
     ],
-    "answer": 0
-  },
-  {
-    "id": 11,
-    "question": "HTTP va HTTPS o'rtasidagi asosiy farq nimada?",
-    "options": [
-      "HTTPS ma'lumotlarni SSL/TLS orqali shifrlab uzatadi",
-      "HTTPS faqat rasmlarni ko'rsatadi",
-      "HTTP faqat mobil qurilmalarda ishlaydi",
-      "Farqi faqat port raqamida, xavfsizlik bir xil"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 12,
-    "question": "Ikki bosqichli autentifikatsiya (2FA) hisobni qanday himoya qiladi?",
-    "options": [
-      "Paroldan tashqari ikkinchi tasdiqlash omilini (kod/ilova) ham talab qiladi",
-      "Parolni avtomatik o'chirib tashlaydi",
-      "Internet tezligini oshiradi",
-      "Fayllarni Google Diskka yuklaydi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 13,
-    "question": "Excel/Sheets da =IF(D2>=60;\"O'tdi\";\"O'tmadi\") formulasi nimani bajaradi?",
-    "options": [
-      "D2 katakdagi qiymat 60 yoki undan katta bo'lsa \"O'tdi\", aks holda \"O'tmadi\" chiqaradi",
-      "D2 dan D60 gacha sonlarni qo'shadi",
-      "60 ta qatorni o'chiradi",
-      "Foizni hisoblaydi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 14,
-    "question": "Excel da mutlaq havola ($A$1) belgisi ($) nima uchun ishlatiladi?",
-    "options": [
-      "Formula boshqa kataklarga nusxalanganda ustun va qator o'zgarmasligi uchun",
-      "Sonni valyuta formatida ko'rsatish uchun",
-      "Xatolikni yashirish uchun",
-      "Katakni qulflash uchun"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 15,
-    "question": "=VLOOKUP(E2;A2:C100;3;0) formulasidagi oxirgi 0 parametri nimani bildiradi?",
-    "options": [
-      "Aniq moslik (exact match) bo'yicha qidirishni",
-      "Ustun raqamini",
-      "Xatolik bo'lsa 0 chiqarishni",
-      "Jadvalni teskari saralashni"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 16,
-    "question": "PowerPoint / Taqdimotda \"Образец слайдов\" (Slide Master) nima uchun kerak?",
-    "options": [
-      "Barcha slaydlarga yagona dizayn, shrift va logotipni markazlashgan holda qo'llash uchun",
-      "Videoni MP4 formatga o'tkazish uchun",
-      "Slaydlar sonini sanash uchun",
-      "Matnni tarjima qilish uchun"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 17,
-    "question": "Fishing (Phishing) hujumi nimadan iborat?",
-    "options": [
-      "Soxta havola yoki xabarlar orqali foydalanuvchining parol va maxfiy ma'lumotlarini aldab olish",
-      "Qattiq diskni formatlash",
-      "Monitor yorqinligini kamaytirish",
-      "Faylni ZIP arxivga joylash"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 18,
-    "question": "Ransomware (tovlamachi dastur) qanday zarar yetkazadi?",
-    "options": [
-      "Fayllarni shifrlab qo'yib, ularni qaytarish uchun to'lov talab qiladi",
-      "Faqat ish stolining fon rasmini o'zgartiradi",
-      "Klaviatura tugmalarini almashtiradi",
-      "Kesh xotirani tozalaydi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 19,
-    "question": "Excelda #DIV/0! xatosi nimani anglatadi?",
-    "options": [
-      "Sonni nolga yoki bo'sh katakka bo'lishga urinish yuz berganini",
-      "Formula nomi noto'g'ri yozilganini",
-      "Ustun kengligi torligini",
-      "Sana formati xatoligini"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 20,
-    "question": "Word hujjatida \"Section Break\" (bo'lim uzilishi) nima uchun ishlatiladi?",
-    "options": [
-      "Hujjatning turli qismlarida alohida sahifa raqamlash, yo'nalish yoki kolontitul sozlash uchun",
-      "Matn shriftini qalin qilish uchun",
-      "Faylni o'chirish uchun",
-      "Jadval ustunini yashirish uchun"
-    ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Agar jadvalda minglab formulalar har o'zgarishda qayta hisoblansa, hatto 8 GB RAM ham vaqtincha to'lib, fayl sekin ochilishi yoki qotishi mumkin."
   }
 ]
