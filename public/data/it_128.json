@@ -1,12 +1,221 @@
 [
   {
     "id": 1,
-    "question": "Ma’lumot (data) va axborot (information) tushunchalarining asosiy farqi nimada?",
+    "question": "Ma'lumot (Data) va axborot (Information) o'rtasidagi asosiy farq nimada?",
     "options": [
-      "Ma’lumot — xom faktlar, axborot — qayta ishlangan va ma’noga ega xabar",
-      "Ma’lumot faqat raqamlardan, axborot esa faqat matndan iborat",
-      "Ikkalasi ham bir xil tushuncha bo‘lib, farqi yo‘q",
-      "Axborot kompyuter xotirasida saqlanmaydi, ma’lumot esa saqlanadi"
+      "Ma'lumot — xom fakt/belgilar, axborot — kontekst berib, mazmunli holga keltirilgan ma'lumot",
+      "Ikkalasi ham faqat matn ko'rinishidagi fayllardir",
+      "Ma'lumot faqat operativ xotirada saqlanadi",
+      "Farqi yo'q, bir xil tushuncha"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 2,
+    "question": "GIGO (Garbage In, Garbage Out) tamoyili nimani anglatadi?",
+    "options": [
+      "Kirishga noto'g'ri ma'lumot berilsa, chiqishda ham noto'g'ri natija olinadi",
+      "Fayllarni o'chirishda savatdan (Trash) tozalash qoidasi",
+      "Internet tezligining pasayish hodisasi",
+      "Dasturni o'chirib qayta o'rnatish usuli"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 3,
+    "question": "1 bayt necha bitga teng?",
+    "options": [
+      "8 bit",
+      "10 bit",
+      "16 bit",
+      "1024 bit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 4,
+    "question": "Markaziy protsessor (CPU) ning arifmetik-mantiqiy qurilmasi (ALU) qanday vazifani bajaradi?",
+    "options": [
+      "Arifmetik va mantiqiy amallarni bajaradi",
+      "Fayllarni uzoq muddatga diskda saqlaydi",
+      "Tasvirni monitor yorqinligiga moslaydi",
+      "Tarmoq kabelidan signal qabul qiladi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 5,
+    "question": "RAM va ROM o'rtasidagi asosiy farq qaysi?",
+    "options": [
+      "RAM vaqtinchalik xotira (quvvat o'chsa tozalanadi), ROM esa doimiy o'qish xotirasi",
+      "ROM foydalanuvchi hujjatlarini saqlash uchun ishlatiladi",
+      "RAM faqat qattiq diskda (HDD) joylashadi",
+      "RAM tezligi keshdan yuqori"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 6,
+    "question": "32-bitli va 64-bitli tizimlarning xotira bilan ishlashdagi asosiy farqi nimada?",
+    "options": [
+      "64-bitli tizim 4 GB dan ortiq operativ xotirani (RAM) samarali manzillay oladi",
+      "32-bitli tizim faqat Linuxda ishlaydi",
+      "64-bitli tizimda Word va Excel ishlamaydi",
+      "Farqi faqat ekran o'lchamida"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 7,
+    "question": "HDD ga qo'llaniladigan qaysi amalni SSD ga ko'p qilish tavsiya etilmaydi?",
+    "options": [
+      "Muntazam defragmentatsiya qilish",
+      "Fayllarni nusxalash",
+      "Operatsion tizimni o'rnatish",
+      "Fayllarni o'chirish"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 8,
+    "question": "3-2-1 backup qoidasining mazmuni nima?",
+    "options": [
+      "3 nusxa ma'lumot, 2 xil tashuvchida, 1 nusxasi tashqarida/bulutda",
+      "3 ta parol, 2 ta antivirus, 1 ta brauzer",
+      "3 kunda 2 marta, 1 soat davomida saqlash",
+      "3 ta papka, 2 ta arxiv, 1 ta disk"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 9,
+    "question": "Qaysi fayl tizimiga 4 GB dan katta (masalan, 5 GB li) bitta faylni yozib bo'lmaydi?",
+    "options": [
+      "FAT32",
+      "NTFS",
+      "exFAT",
+      "APFS"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 10,
+    "question": "DNS (Domain Name System) nima vazifani bajaradi?",
+    "options": [
+      "Domen nomini (masalan, hemis.samdpi.uz) IP manzilga aylantiradi",
+      "Fayllarni ZIP arxivga siqadi",
+      "Parollarni shifrlab saqlaydi",
+      "Printerga hujjat yuboradi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 11,
+    "question": "HTTP va HTTPS o'rtasidagi asosiy farq nimada?",
+    "options": [
+      "HTTPS ma'lumotlarni SSL/TLS orqali shifrlab uzatadi",
+      "HTTPS faqat rasmlarni ko'rsatadi",
+      "HTTP faqat mobil qurilmalarda ishlaydi",
+      "Farqi faqat port raqamida, xavfsizlik bir xil"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 12,
+    "question": "Ikki bosqichli autentifikatsiya (2FA) hisobni qanday himoya qiladi?",
+    "options": [
+      "Paroldan tashqari ikkinchi tasdiqlash omilini (kod/ilova) ham talab qiladi",
+      "Parolni avtomatik o'chirib tashlaydi",
+      "Internet tezligini oshiradi",
+      "Fayllarni Google Diskka yuklaydi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 13,
+    "question": "Excel/Sheets da =IF(D2>=60;\"O'tdi\";\"O'tmadi\") formulasi nimani bajaradi?",
+    "options": [
+      "D2 katakdagi qiymat 60 yoki undan katta bo'lsa \"O'tdi\", aks holda \"O'tmadi\" chiqaradi",
+      "D2 dan D60 gacha sonlarni qo'shadi",
+      "60 ta qatorni o'chiradi",
+      "Foizni hisoblaydi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 14,
+    "question": "Excel da mutlaq havola ($A$1) belgisi ($) nima uchun ishlatiladi?",
+    "options": [
+      "Formula boshqa kataklarga nusxalanganda ustun va qator o'zgarmasligi uchun",
+      "Sonni valyuta formatida ko'rsatish uchun",
+      "Xatolikni yashirish uchun",
+      "Katakni qulflash uchun"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 15,
+    "question": "=VLOOKUP(E2;A2:C100;3;0) formulasidagi oxirgi 0 parametri nimani bildiradi?",
+    "options": [
+      "Aniq moslik (exact match) bo'yicha qidirishni",
+      "Ustun raqamini",
+      "Xatolik bo'lsa 0 chiqarishni",
+      "Jadvalni teskari saralashni"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 16,
+    "question": "PowerPoint / Taqdimotda \"Образец слайдов\" (Slide Master) nima uchun kerak?",
+    "options": [
+      "Barcha slaydlarga yagona dizayn, shrift va logotipni markazlashgan holda qo'llash uchun",
+      "Videoni MP4 formatga o'tkazish uchun",
+      "Slaydlar sonini sanash uchun",
+      "Matnni tarjima qilish uchun"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 17,
+    "question": "Fishing (Phishing) hujumi nimadan iborat?",
+    "options": [
+      "Soxta havola yoki xabarlar orqali foydalanuvchining parol va maxfiy ma'lumotlarini aldab olish",
+      "Qattiq diskni formatlash",
+      "Monitor yorqinligini kamaytirish",
+      "Faylni ZIP arxivga joylash"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 18,
+    "question": "Ransomware (tovlamachi dastur) qanday zarar yetkazadi?",
+    "options": [
+      "Fayllarni shifrlab qo'yib, ularni qaytarish uchun to'lov talab qiladi",
+      "Faqat ish stolining fon rasmini o'zgartiradi",
+      "Klaviatura tugmalarini almashtiradi",
+      "Kesh xotirani tozalaydi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 19,
+    "question": "Excelda #DIV/0! xatosi nimani anglatadi?",
+    "options": [
+      "Sonni nolga yoki bo'sh katakka bo'lishga urinish yuz berganini",
+      "Formula nomi noto'g'ri yozilganini",
+      "Ustun kengligi torligini",
+      "Sana formati xatoligini"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 20,
+    "question": "Word hujjatida \"Section Break\" (bo'lim uzilishi) nima uchun ishlatiladi?",
+    "options": [
+      "Hujjatning turli qismlarida alohida sahifa raqamlash, yo'nalish yoki kolontitul sozlash uchun",
+      "Matn shriftini qalin qilish uchun",
+      "Faylni o'chirish uchun",
+      "Jadval ustunini yashirish uchun"
     ],
     "answer": 0
   }
