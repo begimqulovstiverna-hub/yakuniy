@@ -1,277 +1,122 @@
 [
   {
     "id": 1,
-    "question": "Kasbiy maqsad tushunchasi nimani anglatadi?",
+    "question": "1. Kasbiy maqsad tushunchasi nima?",
     "options": [
-      "Mutaxassisning o'z kasbiy faoliyatida erishmoqchi bo'lgan aniq natijalari va rivojlanish yo'nalishi",
-      "Faqat ish haqi miqdorini bilish",
-      "Tasodifiy tanlangan ish joyi",
-      "Faqat diplom olishning o'zi"
+      "Mutaxassisning faqat ish vaqtida soat sanash odatini bildiradi",
+      "Mutaxassisning o'z kasbiy faoliyatida erishmoqchi bo'lgan aniq natijalari, kompetensiyalari va rivojlanish yo'nalishini ifodalovchi mo'ljal",
+      "Tasodifiy tanlangan kasb nomining o'zi",
+      "Faqat oylik maosh miqdorini bilish"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Kasbiy maqsad pedagog yoki mutaxassisga qayerga borishini, qanday ko'nikmalarni rivojlantirishini va qanday natijaga intilishini aniq belgilab beradi."
   },
   {
     "id": 2,
-    "question": "Pedagogik faoliyatda motivatsiyaning asosiy ahamiyati nimadan iborat?",
+    "question": "2. Bo‘lajak pedagogning kasbiy maqsadlari qanday belgilanadi?",
     "options": [
-      "O'qituvchi va o'quvchilarning faolligini oshirib, ta'lim sifatini yuksaltiradi",
-      "Faqat hisobot topshirishni osonlashtiradi",
-      "Dars soatlarini qisqartiradi",
-      "Baholash mezonlarini bekor qiladi"
+      "Hech qanday tahlilsiz boshqalarning maqsadini ko'chirib olish orqali",
+      "O'z qiziqishlari, kuchli va zaif tomonlari, zamonaviy ta'lim talablari, amaliyot tajribasi va uzoq muddatli rivojlanish rejasini tahlil qilish asosida",
+      "Faqat bir semestr bilan cheklanib, kelajak rejasiz",
+      "Faqat tasodifiy tanlov asosida"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Bo'lajak pedagog maqsadni o'z imkoniyatlari va ta'lim muhiti ehtiyojlarini solishtirib, bosqichma-bosqich belgilaydi."
   },
   {
     "id": 3,
-    "question": "Ichki va tashqi motivatsiya o'rtasidagi farq nimada?",
+    "question": "3. Pedagogik faoliyatda motivatsiyaning ahamiyati nimadan iborat?",
     "options": [
-      "Ichki motivatsiya qiziqish va o'zini rivojlantirishdan, tashqi motivatsiya rag'bat, baho yoki mukofotdan kelib chiqadi",
-      "Tashqi motivatsiya doim ichkisidan kuchliroq bo'ladi",
-      "Ichki motivatsiya faqat majburlash orqali paydo bo'ladi",
-      "Ikkalasi ham faqat moddiy rag'batdir"
+      "Motivatsiya dars o'tish jarayonini sekinlashtiradi",
+      "Pedagogning ijodkorligi, tashabbuskorligi va o'quvchilarning o'rganishga qiziqishini oshirib, ta'lim sifatini yuksaltiradi",
+      "Faqat hisobot yozishni osonlashtiradi",
+      "Motivatsiya pedagogik faoliyatda ikkinchi darajali ham emas, keraksiz omil"
     ],
-    "answer": 0
+    "answer": 1,
+    "explanation": "Yuqori motivatsiya o'qituvchini yangi metodlar izlashga, o'quvchilarni esa faol ishtirok etishga undaydi."
   },
   {
     "id": 4,
-    "question": "SMART usuli bo'yicha maqsad qanday xususiyatlarga ega bo'lishi kerak?",
+    "question": "4. Ichki va tashqi motivatsiya o‘rtasidagi farq nimada?",
     "options": [
-      "Aniq (Specific), o'lchanadigan (Measurable), erishish mumkin (Achievable), dolzarb (Relevant) va vaqt bilan chegaralangan (Time-bound)",
-      "Noaniq va umumiy bo'lishi kerak",
-      "Faqat 10 yillik muddatga mo'ljallangan bo'lishi shart",
-      "Hech qanday o'lchov mezonisiz bo'lishi kerak"
+      "Ichki motivatsiya qiziqish, o'zini rivojlantirish va kasbga muhabbatdan; tashqi motivatsiya esa rag'bat, baho, mukofot, maqtov yoki nazoratdan kelib chiqadi",
+      "Ichki motivatsiya faqat pul mukofoti bo'lganda paydo bo'ladi",
+      "Tashqi motivatsiya har doim ichki motivatsiyadan mazmunliroq",
+      "Ikkalasi o'rtasida hech qanday farq yo'q"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Masalan, yangi metodikani qiziqib o'rganish — ichki motivatsiya; ustama, unvon yoki baho uchun harakat qilish — tashqi motivatsiya."
   },
   {
     "id": 5,
-    "question": "Akademik halollik tushunchasi nimani anglatadi?",
+    "question": "6. SMART texnologiyasi asosida kasbiy maqsadlarni qanday shakllantirish mumkin?",
     "options": [
-      "O'quv va ilmiy ishda halollik, mustaqillik, manbalarga to'g'ri murojaat va plagiatga yo'l qo'ymaslik",
-      "Faqat imtihonda ko'chirmaslikning o'zi",
-      "Barcha vazifalarni boshqaga yozdirish",
-      "Manba ko'rsatmasdan tayyor matn ishlatish"
+      "Maqsadni aniq (Specific), o'lchanadigan (Measurable), erishish mumkin (Achievable), dolzarb (Relevant) va vaqt bilan chegaralangan (Time-bound) qilib tuzish orqali",
+      "Maqsadni umumiy, o'lchovsiz va muddatsiz qilib qoldirish orqali",
+      "Faqat bitta so'z yozish orqali",
+      "Faqat o'tmishdagi voqealarni sanash orqali"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Masalan: „Joriy o'quv yili oxirigacha (Time-bound) 3 ta interaktiv dars ssenariysini tayyorlab, amaliyotda sinash (Specific, Measurable, Achievable, Relevant)“."
   },
   {
     "id": 6,
-    "question": "Plagiat nima?",
+    "question": "23. Akademik halollik tushunchasi nima?",
     "options": [
-      "Boshqaning g'oyasi, matni yoki asarini manbasini ko'rsatmay o'ziniki qilib ko'rsatish",
-      "Manbani to'g'ri iqtibos keltirib ko'rsatish",
-      "O'z fikrini mustaqil yozish",
-      "Jamoaviy muhokamada qatnashish"
+      "Ilmiy va o'quv faoliyatda halollik, mustaqil mehnat, manbalarga to'g'ri havola berish va plagiat/firibgarlikka yo'l qo'ymaslik tamoyili",
+      "Faqat imtihonda yonidagi talabaga qaramaslik",
+      "Boshqa muallifning matnini o'ziniki deb topshirish",
+      "Manbalarni ataylab yashirish"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Akademik halollik ta'lim natijalarining haqqoniyligi va ilmiy ishonchlilikning asosidir."
   },
   {
     "id": 7,
-    "question": "Manfaatlar to'qnashuvi deganda nima tushuniladi?",
+    "question": "26. Plagiat nima va uning qanday turlari mavjud?",
     "options": [
-      "Shaxsiy manfaatlar xizmat yoki kasbiy majburiyatlarning xolis bajarilishiga ta'sir ko'rsatishi mumkin bo'lgan holat",
-      "Ikkita darsning bir vaqtga tushib qolishi",
-      "Kompyuter dasturlarining mos kelmasligi",
-      "Guruhda fikrlarning farq qilishi"
+      "Plagiat — o'zga shaxsning matni, g'oyasi yoki ishini manbasini ko'rsatmay o'ziniki qilib ko'rsatish; turlari: so'zma-so'z ko'chirish, qayta ifodalab (parafraz qilib) manbasiz berish, g'oyani o'zlashtirish yoki boshqaga yozdirish",
+      "Plagiat — manbani to'g'ri ko'rsatib iqtibos olish",
+      "Plagiat faqat she'riy asarlarga tegishli",
+      "Plagiatning turlari mavjud emas"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Hatton matn so'zlarini o'zgartirib, lekin asl g'oya manbasini ko'rsatmaslik ham akademik yozuvda plagiat hisoblanadi."
   },
   {
     "id": 8,
-    "question": "Verbal va noverbal muloqot vositalarining farqi nimada?",
+    "question": "31. Manfaatlar to‘qnashuvi nima?",
     "options": [
-      "Verbal muloqot so'z va nutq orqali, noverbal muloqot esa mimika, imo-ishora, nigoh va ohang orqali kechadi",
-      "Noverbal muloqot faqat yozma matndan iborat",
-      "Verbal muloqot faqat imo-ishoralardan iborat",
-      "Ikkalasi faqat telefon orqali muloqotdir"
+      "Shaxsiy yoki oilaviy manfaatlarning kasbiy/xizmat vazifalarini xolis va adolatli bajarishga ta'sir qilishi yoki shubha tug'dirishi mumkin bo'lgan holat",
+      "Ikkita darsning jadvalda ketma-ket kelishi",
+      "Kompyuterda ikkita dasturning bir vaqtda ochilishi",
+      "Talabaning darsga kechikishi"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Masalan, qarindoshi yoki yaqin tanishini baholashda xolislik xavfi tug'ilsa, manfaatlar to'qnashuvining oldini olish choralari ko'riladi."
   },
   {
     "id": 9,
-    "question": "Aqliy xarita (Mind Map) va klaster nima uchun qo'llaniladi?",
+    "question": "51. Verbal va noverbal muloqot vositalari nimalardan iborat?",
     "options": [
-      "G'oyalar va tushunchalarni markaziy mavzu atrofida tizimli va vizual bog'lab tasvirlash uchun",
-      "Matnni faqat alifbo tartibida sanash uchun",
-      "Jadvalda sonlarni ko'paytirish uchun",
-      "Faylni o'chirish uchun"
+      "Verbal vositalar — og'zaki va yozma nutq, so'z boyligi, jumla tuzilishi; noverbal vositalar — mimika, imo-ishora, ko'z kontakti, tana holati, masofa va ovoz ohangi",
+      "Noverbal muloqot faqat elektron pochta xabarlaridan iborat",
+      "Verbal muloqot faqat yuz ifodasini anglatadi",
+      "Ikkalasi faqat telefon qo'ng'irog'idir"
     ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Darsda o'qituvchining so'zi (verbal) bilan nigohi va imo-ishorasi (noverbal) mos kelsa, muloqot ta'sirchanligi kuchayadi."
   },
   {
     "id": 10,
-    "question": "Qisqa muddatli va uzoq muddatli xotiraning asosiy farqi nimada?",
+    "question": "76. Aqliy xarita (Mind Map) nima va klasterning axborotni tizimlashtirishdagi ahamiyati qanday?",
     "options": [
-      "Qisqa muddatli xotira hajmi va saqlash vaqti cheklangan, uzoq muddatli xotira esa ma'lumotni uzoq saqlaydi",
-      "Uzoq muddatli xotira faqat bir necha soniya saqlaydi",
-      "Qisqa muddatli xotira faqat rasmlarni saqlaydi",
-      "Farqi yo'q, ikkalasi ham bir xil"
+      "Aqliy xarita va klaster markaziy tushuncha atrofida bog'liq g'oya, sabab va misollarni tarmoq ko'rinishida vizual tasvirlab, axborotni eslab qolish va tahlil qilishni osonlashtiradi",
+      "Aqliy xarita faqat uzun matnni so'zma-so'z ko'chirish usuli",
+      "Klaster faqat matematik tenglamalarni yechish uchun ishlatiladi",
+      "Ikkalasi ham axborotni chalkashtirish uchun qo'llaniladi"
     ],
-    "answer": 0
-  },
-  {
-    "id": 11,
-    "question": "Birlamchi va ikkilamchi axborot manbalari o'rtasidagi farq nimada?",
-    "options": [
-      "Birlamchi manba — bevosita tadqiqot/hodisa natijasi, ikkilamchi manba — birlamchi manbalarni tahlil va umumlashtirish",
-      "Ikkilamchi manba doim birlamchisidan ishonchliroq",
-      "Birlamchi manba faqat internetdagi bloglardir",
-      "Farqi faqat sahifalar sonida"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 12,
-    "question": "Pedagogik refleksiya nima?",
-    "options": [
-      "O'qituvchining o'z faoliyati, qarorlari va natijalarini tanqidiy tahlil qilib, xulosa chiqarishi",
-      "Faqat o'quvchilarga uy vazifasi berish",
-      "Dars jadvalini chop etish",
-      "Baholarni o'zgartirish"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 13,
-    "question": "Pedagogik portfolio qanday vazifani bajaradi?",
-    "options": [
-      "Pedagogning kasbiy yutuqlari, ishlari va rivojlanish dinamikasini hujjatlashtirib ko'rsatadi",
-      "Faqat oylik maosh hisob-kitobini yuritadi",
-      "Dars xonalarini taqsimlaydi",
-      "Faqat o'quvchilar davomatini oladi"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 14,
-    "question": "Divergent va konvergent fikrlashning farqi nimada?",
-    "options": [
-      "Divergent fikrlash ko'p xil g'oyalar yaratadi, konvergent fikrlash esa eng maqbul yechimni tanlaydi",
-      "Konvergent fikrlash faqat xayol surishdir",
-      "Divergent fikrlash faqat bitta javobni izlaydi",
-      "Ikkalasi bir xil jarayon"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 15,
-    "question": "STEAM ta'lim texnologiyasining tarkibiy qismlari qaysilar?",
-    "options": [
-      "Science, Technology, Engineering, Arts, Mathematics",
-      "System, Tools, Energy, Analysis, Math",
-      "Study, Teach, Evaluate, Apply, Manage",
-      "Software, Text, Education, Art, Model"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 16,
-    "question": "SCAMPER metodining asosiy vazifasi nimadan iborat?",
-    "options": [
-      "Mavjud g'oya yoki obyektni o'zgartirish, birlashtirish, moslashtirish kabi usullar bilan yangi yechim topish",
-      "Matndagi imloviy xatolarni tekshirish",
-      "Statistik hisobot tuzish",
-      "Test ballarini qo'shish"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 17,
-    "question": "Blum taksonomiyasining yuqori darajalariga qaysilar kiradi?",
-    "options": [
-      "Baholash (Evaluating) va Yaratish (Creating)",
-      "Faqat eslab qolish va ko'chirib yozish",
-      "Faqat so'zlarni yodlash",
-      "Faqat nusxa ko'chirish"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 18,
-    "question": "Dizayn tafakkuri (Design Thinking) da birinchi qadam odatda nima?",
-    "options": [
-      "Empatiya — foydalanuvchi ehtiyoji va muammosini chuqur anglash",
-      "Darhol yakuniy mahsulotni sotish",
-      "Natijani baholash hisobotini yopish",
-      "G'oyalarni muhokama qilmasdan rad etish"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 19,
-    "question": "Prototiplashning ta'limiy ahamiyati nimada?",
-    "options": [
-      "G'oyani tezkor va kam xarajatli maket/namuna shaklida sinab ko'rib, kamchiliklarni erta aniqlash imkonini beradi",
-      "Faqat yakuniy qimmat qurilma yasashni talab qiladi",
-      "G'oyani tekshirmasdan qabul qilishga undaydi",
-      "Faqat nazariy matn yozishdan iborat"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 20,
-    "question": "Brainstorming (aqliy hujum) ning asosiy qoidalaridan biri qaysi?",
-    "options": [
-      "G'oyalar yaratish bosqichida tanqidni vaqtincha to'xtatib, ko'proq g'oya chiqarish",
-      "Birinchi g'oyadayoq bahslashib rad etish",
-      "Faqat bitta kishi gapirishi",
-      "Yangi g'oyalarni yozmaslik"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 21,
-    "question": "Sun'iy intellektdagi \"gallyutsinatsiya\" hodisasi nimani anglatadi?",
-    "options": [
-      "AI ishonchli ohangda noto'g'ri yoki o'ylab topilgan ma'lumot berishi holatini",
-      "AI ning ekran yorqinligini oshirishi",
-      "Internet uzilib qolishini",
-      "Fayl formatining o'zgarishini"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 22,
-    "question": "Samarali prompt yozishda nimaga e'tibor berish kerak?",
-    "options": [
-      "Vazifa, kontekst, format va cheklovlarni aniq va tushunarli ifodalashga",
-      "Mumkin qadar mavhum va qisqa so'z tashlashga",
-      "Hech qanday maqsad ko'rsatmaslikka",
-      "Faqat bitta so'z yozishga"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 23,
-    "question": "Aralash ta'lim (Blended Learning) nimani anglatadi?",
-    "options": [
-      "An'anaviy yuzma-yuz o'qitish va raqamli/onlayn resurslarning uyg'unligini",
-      "Faqat televizor orqali dars o'tishni",
-      "Faqat kitob o'qishni",
-      "Imtihonlarni bekor qilishni"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 24,
-    "question": "Inklyuziv ta'limning asosiy maqsadi nima?",
-    "options": [
-      "Barcha o'quvchilarning, jumladan alohida ta'lim ehtiyojiga ega bolalarning sifatli ta'limda teng ishtirokini ta'minlash",
-      "Faqat maxsus maktablarda o'qitish",
-      "Ayrim guruhlarni umumiy jarayondan ajratish",
-      "Faqat imtihon ballarini oshirish"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 25,
-    "question": "Capstone Project an'anaviy topshiriqlardan nimasi bilan farq qiladi?",
-    "options": [
-      "O'rganilgan bilim va ko'nikmalarni yaxlit amaliy yoki tadqiqot loyihasida birlashtirib namoyish etishi bilan",
-      "Faqat bitta qisqa test yechishdan iboratligi bilan",
-      "Hech qanday reja va tadqiqot talab qilmasligi bilan",
-      "Faqat lug'at yodlash bilan"
-    ],
-    "answer": 0
+    "answer": 0,
+    "explanation": "Vizual tarmoqlar miyaga mavzu ichidagi bog'lanishlarni bir qarashda ko'rish va yangi g'oyalar qo'shish imkonini beradi."
   }
 ]
