@@ -1,3 +1,4 @@
+<script>
 async function buySubject(id, title, price) {
       try {
         const res = await fetch('/api/create-order', {
@@ -32,3 +33,4 @@ async function buySubject(id, title, price) {
         tg.showAlert('Xatolik: ' + e.message);
       }
     }
+</script>
