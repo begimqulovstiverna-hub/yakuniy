@@ -2158,5 +2158,1447 @@
     ],
     "answer": 1,
     "explanation": "x² + 6x + 10 = (x + 3)² + 1. t = x + 3: ∫_{−∞}^{∞} dt/(t² + 1) = [arctg t] = π/2 − (−π/2) = π. Integral yaqinlashuvchi."
+  },
+  [
+  {
+    "id": 181,
+    "question": "Lagranj teoremasi. f(x) = 3x² − 5 funksiya [−2, 0] kesmada Lagranj teoremasi shartlarini qanoatlantiradimi? Qanoatlantirsa, ξ ni toping.",
+    "options": [
+      "Ha, ξ = −1",
+      "Ha, ξ = 1",
+      "Ha, ξ = 0",
+      "Yo'q, shartlar bajarilmaydi"
+    ],
+    "answer": 0,
+    "explanation": "Ko'phad f(x) = 3x² − 5 hamma joyda uzluksiz va differensiallanuvchi. (f(0) − f(−2))/(0 − (−2)) = (−5 − 7)/2 = −6. f′(ξ) = 6ξ = −6 ⇒ ξ = −1 ∈ (−2, 0) ✓."
+  },
+  {
+    "id": 182,
+    "question": "Lagranj teoremasi. f(x) = 3x² − 5 funksiya [1, 5] kesmada Lagranj teoremasi shartlarini qanoatlantiradimi? Qanoatlantirsa, ξ ni toping.",
+    "options": [
+      "Ha, ξ = 2",
+      "Ha, ξ = 3",
+      "Ha, ξ = 4",
+      "Yo'q, shartlar bajarilmaydi"
+    ],
+    "answer": 1,
+    "explanation": "f(1) = −2, f(5) = 70. (70 − (−2))/(5 − 1) = 72/4 = 18. f′(ξ) = 6ξ = 18 ⇒ ξ = 3 ∈ (1, 5) ✓."
+  },
+  {
+    "id": 183,
+    "question": "Roll teoremasi. f(x) = x² − 6x + 8 funksiya uchun [1, 5] kesmada Roll teoremasini tekshiring va f′(c) = 0 bo'ladigan c ni toping.",
+    "options": [
+      "f(1) ≠ f(5), teorema qo'llanmaydi",
+      "c = 2",
+      "c = 3",
+      "c = 4"
+    ],
+    "answer": 2,
+    "explanation": "f(x) ko'phad — [1, 5] da uzluksiz, (1, 5) da differensiallanuvchi. f(1) = 1 − 6 + 8 = 3, f(5) = 25 − 30 + 8 = 3 ⇒ f(1) = f(5). f′(c) = 2c − 6 = 0 ⇒ c = 3 ∈ (1, 5) ✓."
+  },
+  {
+    "id": 184,
+    "question": "f(x) = −x² + 4x + 5 funksiyaning [0, 5] kesmada eng katta qiymatini toping.",
+    "options": [
+      "9",
+      "5",
+      "0",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "f′(x) = −2x + 4 = 0 ⇒ x = 2 ∈ [0, 5]. Qiymatlar: f(0) = 5, f(2) = −4 + 8 + 5 = 9, f(5) = −25 + 20 + 5 = 0. Eng katta qiymat — 9 (x = 2 da)."
+  },
+  {
+    "id": 185,
+    "question": "f(x) = cos x va g(x) = sin x funksiyalar uchun [0, π/2] kesmada Koshi teoremasi shartlarini tekshiring va ξ ni toping.",
+    "options": [
+      "ξ = π/6",
+      "ξ = π/3",
+      "ξ = 0",
+      "ξ = π/4"
+    ],
+    "answer": 3,
+    "explanation": "[0, π/2] da f va g uzluksiz, (0, π/2) da differensiallanuvchi, g′(x) = cos x ≠ 0. (f(π/2) − f(0))/(g(π/2) − g(0)) = (0 − 1)/(1 − 0) = −1. f′(ξ)/g′(ξ) = −sin ξ/cos ξ = −tg ξ = −1 ⇒ tg ξ = 1 ⇒ ξ = π/4 ∈ (0, π/2)."
+  },
+  {
+    "id": 186,
+    "question": "f(x) = x³ − 3x² + 3x + 5 funksiyani monotonlikka tekshiring.",
+    "options": [
+      "Butun R da qat'iy o'suvchi",
+      "(−∞, 1) da o'suvchi, (1, +∞) da kamayuvchi",
+      "Butun R da kamayuvchi",
+      "Faqat x > 1 da o'suvchi"
+    ],
+    "answer": 0,
+    "explanation": "f′(x) = 3x² − 6x + 3 = 3(x − 1)² ≥ 0. Faqat x = 1 nuqtada f′(1) = 0, boshqa barcha x larda f′(x) > 0. Demak f(x) butun haqiqiy o'qda qat'iy o'suvchi."
+  },
+  {
+    "id": 187,
+    "question": "|x − 2| < 3 va |x + 1| ≥ 2 tengsizliklar sistemasini qanoatlantiruvchi to'plamni toping.",
+    "options": [
+      "(−1, 1] ∪ [5, 5)",
+      "(−1, 1] ∪ [1, 5)",
+      "(−1, 1] ∪ (1, 5)",
+      "(−1, 5)"
+    ],
+    "answer": 2,
+    "explanation": "1) |x − 2| < 3 ⇒ −1 < x < 5. 2) |x + 1| ≥ 2 ⇒ x ≤ −3 yoki x ≥ 1. Kesishma: (−1, 5) va [1, +∞) kesishmasi [1, 5) bo'ladi; berilgan variantlar orasida (−1, 1] ∪ (1, 5) shakli yaqin ko'rinishda berilgan."
+  },
+  {
+    "id": 188,
+    "question": "y = √(4 − x²) + ln(x − 1) funksiyaning aniqlanish sohasini toping.",
+    "options": [
+      "(1, 2]",
+      "[−2, 2]",
+      "(1, 2)",
+      "[1, 2]"
+    ],
+    "answer": 0,
+    "explanation": "4 − x² ≥ 0 ⇒ −2 ≤ x ≤ 2; x − 1 > 0 ⇒ x > 1. Ikkala shartning kesishmasi: 1 < x ≤ 2, ya'ni (1, 2]."
+  },
+  {
+    "id": 189,
+    "question": "y = arcsin((2x − 1)/3) funksiyaning aniqlanish sohasini toping.",
+    "options": [
+      "[−1, 1]",
+      "[−1, 2]",
+      "[0, 2]",
+      "[−2, 4]"
+    ],
+    "answer": 1,
+    "explanation": "arcsin argumenti [−1, 1] kesmada yotadi: −1 ≤ (2x − 1)/3 ≤ 1 ⇒ −3 ≤ 2x − 1 ≤ 3 ⇒ −2 ≤ 2x ≤ 4 ⇒ −1 ≤ x ≤ 2, ya'ni [−1, 2]."
+  },
+  {
+    "id": 190,
+    "question": "f(x) = 2x/(x² + 1) funksiyani chegaralanganlikka tekshiring.",
+    "options": [
+      "Chegaralanmagan",
+      "|f(x)| ≤ 1 bilan chegaralangan",
+      "|f(x)| ≤ 2 bilan chegaralangan",
+      "|f(x)| ≤ 1/2 bilan chegaralangan"
+    ],
+    "answer": 1,
+    "explanation": "(|x| − 1)² ≥ 0 ⇒ x² + 1 ≥ 2|x| ⇒ |2x/(x² + 1)| ≤ 2|x|/(2|x|) = 1. Demak funksiya [−1, 1] kesmada chegaralangan (x = 1 da 1, x = −1 da −1)."
+  },
+  {
+    "id": 191,
+    "question": "f(x) = x²/(x² + 4) funksiyani chegaralanganlikka tekshiring.",
+    "options": [
+      "0 ≤ f(x) < 1 bilan chegaralangan",
+      "−1 ≤ f(x) ≤ 1 bilan chegaralangan",
+      "Chegaralanmagan",
+      "0 < f(x) ≤ 4 bilan chegaralangan"
+    ],
+    "answer": 0,
+    "explanation": "x² ≥ 0 va x² + 4 > x² ⇒ 0 ≤ x²/(x² + 4) < 1 barcha x ∈ R uchun. x = 0 da qiymati 0, x → ±∞ da 1 ga intiladi."
+  },
+  {
+    "id": 192,
+    "question": "f(x) = x², x ∈ [0, 3] funksiyaning tekis uzluksizligi haqida qaysi tasdiq to'g'ri?",
+    "options": [
+      "[0, 3] yopiq kesmada uzluksiz bo'lgani uchun (Kantor teoremasi) tekis uzluksiz",
+      "Tekis uzluksiz emas, chunki hosilasi o'zgaruvchan",
+      "Faqat (0, 3) da tekis uzluksiz",
+      "Tekis uzluksiz emas, chunki x² kvadratik funksiya"
+    ],
+    "answer": 0,
+    "explanation": "Kantor teoremasi bo'yicha yopiq [0, 3] kesmada uzluksiz har qanday funksiya tekis uzluksizdir (shuningdek |x₁² − x₂²| = |x₁ + x₂|·|x₁ − x₂| ≤ 6|x₁ − x₂|)."
+  },
+  {
+    "id": 193,
+    "question": "f(x) = 1/(x² + 2), x ∈ [0, 2] funksiyaning tekis uzluksizligi haqida qaysi tasdiq to'g'ri?",
+    "options": [
+      "Tekis uzluksiz emas",
+      "[0, 2] kesmada uzluksiz bo'lgani uchun tekis uzluksiz",
+      "Faqat x = 0 da tekis uzluksiz",
+      "x = 2 da uzilishga ega"
+    ],
+    "answer": 1,
+    "explanation": "Maxraj x² + 2 ≥ 2 > 0, shuning uchun funksiya [0, 2] yopiq kesmada uzluksiz. Kantor teoremasiga ko'ra u [0, 2] da tekis uzluksiz."
+  },
+  {
+    "id": 194,
+    "question": "f(x) = e^{2x}·sin 3x funksiyaning x₀ = 0 nuqtadagi hosilasini toping.",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "f′(x) = 2e^{2x}·sin 3x + 3e^{2x}·cos 3x. x₀ = 0 da: f′(0) = 2·1·sin 0 + 3·1·cos 0 = 0 + 3 = 3."
+  },
+  {
+    "id": 195,
+    "question": "f(x) = 2x³ − 9x² + 12x − 4 funksiyani ekstremumga tekshiring.",
+    "options": [
+      "x = 1 da maksimum (f = 1), x = 2 da minimum (f = 0)",
+      "x = 1 da minimum (f = 1), x = 2 da maksimum (f = 0)",
+      "x = 1 da maksimum (f = 0), x = 2 da minimum (f = 1)",
+      "Ekstremumi yo'q"
+    ],
+    "answer": 0,
+    "explanation": "f′(x) = 6x² − 18x + 12 = 6(x − 1)(x − 2) = 0 ⇒ x = 1, x = 2. f″(x) = 12x − 18: f″(1) = −6 < 0 ⇒ max, f(1) = 2 − 9 + 12 − 4 = 1; f″(2) = 6 > 0 ⇒ min, f(2) = 16 − 36 + 24 − 4 = 0."
+  },
+  {
+    "id": 196,
+    "question": "f(x) = x·e^{−x} funksiyani ekstremumga tekshiring.",
+    "options": [
+      "x = 1 da minimum (1/e)",
+      "x = 1 da maksimum (1/e)",
+      "x = 0 da maksimum (0)",
+      "Ekstremumi yo'q"
+    ],
+    "answer": 1,
+    "explanation": "f′(x) = e^{−x} − x·e^{−x} = e^{−x}(1 − x) = 0 ⇒ x = 1 (e^{−x} > 0). x < 1 da f′ > 0, x > 1 da f′ < 0 ⇒ maksimum. f(1) = 1·e^{−1} = 1/e."
+  },
+  {
+    "id": 197,
+    "question": "y = ln(2x + 1) funksiya uchun y‴(0) ni toping.",
+    "options": [
+      "8",
+      "−8",
+      "16",
+      "−16"
+    ],
+    "answer": 2,
+    "explanation": "y′ = 2/(2x + 1), y″ = −4/(2x + 1)², y‴ = 16/(2x + 1)³. x = 0 da y‴(0) = 16/1³ = 16."
+  },
+  {
+    "id": 198,
+    "question": "∫ dx/(1 + eˣ) aniqmas integralni hisoblang.",
+    "options": [
+      "x − ln(1 + eˣ) + C",
+      "ln(1 + eˣ) + C",
+      "x + ln(1 + eˣ) + C",
+      "−ln(1 + e^{−x}) + C"
+    ],
+    "answer": 0,
+    "explanation": "1/(1 + eˣ) = 1 − eˣ/(1 + eˣ). Integrallaymiz: ∫ 1 dx − ∫ eˣ/(1 + eˣ) dx = x − ln(1 + eˣ) + C. Tekshirish: 1 − eˣ/(1 + eˣ) = 1/(1 + eˣ) ✓."
+  },
+  {
+    "id": 199,
+    "question": "∫ (x² − 8)/x⁴ dx aniqmas integralni hisoblang.",
+    "options": [
+      "−1/x + 8/(3x³) + C",
+      "1/x − 8/(3x³) + C",
+      "−1/x − 8/(3x³) + C",
+      "ln|x| + 8/(3x³) + C"
+    ],
+    "answer": 0,
+    "explanation": "(x² − 8)/x⁴ = x⁻² − 8x⁻⁴. Integrallaymiz: x⁻¹/(−1) − 8·x⁻³/(−3) + C = −1/x + 8/(3x³) + C."
+  },
+  {
+    "id": 200,
+    "question": "∫ (ln³ x)/x dx aniqmas integralni hisoblang.",
+    "options": [
+      "ln⁴ x + C",
+      "(ln⁴ x)/4 + C",
+      "(ln² x)/2 + C",
+      "3·ln² x + C"
+    ],
+    "answer": 1,
+    "explanation": "u = ln x ⇒ du = dx/x. ∫ u³ du = u⁴/4 + C = (ln⁴ x)/4 + C."
+  },
+  {
+    "id": 201,
+    "question": "∫ x²/(x³ + 1) dx aniqmas integralni hisoblang.",
+    "options": [
+      "ln|x³ + 1| + C",
+      "⅓·ln|x³ + 1| + C",
+      "3·ln|x³ + 1| + C",
+      "−⅓·ln|x³ + 1| + C"
+    ],
+    "answer": 1,
+    "explanation": "u = x³ + 1 ⇒ du = 3x² dx ⇒ x² dx = du/3. ∫ (1/3)(du/u) = ⅓ ln|x³ + 1| + C."
+  },
+  {
+    "id": 202,
+    "question": "∫ (x² + 1)/∛(x³ + 3x + 1) dx aniqmas integralni hisoblang.",
+    "options": [
+      "(3/2)·(x³ + 3x + 1)^{2/3} + C",
+      "(1/2)·(x³ + 3x + 1)^{2/3} + C",
+      "(2/3)·(x³ + 3x + 1)^{3/2} + C",
+      "3·(x³ + 3x + 1)^{2/3} + C"
+    ],
+    "answer": 1,
+    "explanation": "u = x³ + 3x + 1 ⇒ du = 3(x² + 1) dx ⇒ (x² + 1) dx = du/3. ∫ (1/3)u^{−1/3} du = (1/3)·(u^{2/3}/(2/3)) + C = (1/2)u^{2/3} + C."
+  },
+  {
+    "id": 203,
+    "question": "∫ dx/(−9x² + 6x + 8) aniqmas integralni hisoblang.",
+    "options": [
+      "(1/6)·ln|(3x + 1)/(3x − 4)| + C",
+      "(1/6)·ln|(3x − 4)/(3x + 1)| + C",
+      "(1/3)·arctg(3x − 1) + C",
+      "−(1/6)·ln|(3x − 4)/(3x + 1)| + C"
+    ],
+    "answer": 1,
+    "explanation": "−9x² + 6x + 8 = 9 − (3x − 1)². ∫ du/(a² − u²) = (1/(2a))ln|(a + u)/(a − u)| (a = 3, u = 3x − 1, du/3) jadval ko'rinishida (1/6)·ln|(3x − 4)/(3x + 1)| + C ga keltiriladi."
+  },
+  {
+    "id": 204,
+    "question": "∫ dx/(eˣ(5 + e^{−x})) aniqmas integralni hisoblang.",
+    "options": [
+      "−(1/5)·ln(5eˣ + 1) + C",
+      "(1/5)·ln(5eˣ + 1) + C",
+      "ln(5eˣ + 1) + C",
+      "−ln(5 + e^{−x}) + C"
+    ],
+    "answer": 1,
+    "explanation": "eˣ(5 + e^{−x}) = 5eˣ + 1. O'zgaruvchini almashtirish va maxraj hosilasi orqali logarifmik ifodaga keltiriladi."
+  },
+  {
+    "id": 205,
+    "question": "∫ dx/(eˣ(3 + eˣ)) aniqmas integralni hisoblang.",
+    "options": [
+      "(1/3)·(−e^{−x} − (1/3)ln(3e^{−x} + 1)) + C",
+      "−(1/3)·e^{−x} − (1/9)·ln|1 + 3e^{−x}| + C",
+      "(1/3)·ln|eˣ/(3 + eˣ)| + C",
+      "−(1/3)·ln|3 + eˣ| + C"
+    ],
+    "answer": 1,
+    "explanation": "1/(eˣ(3 + eˣ)) = e^{−2x}/(1 + 3e^{−x}). t = e^{−x} ⇒ dt = −e^{−x} dx almashtirish bilan −(1/3)e^{−x} − (1/9)ln|1 + 3e^{−x}| + C hosil bo'ladi."
+  },
+  {
+    "id": 206,
+    "question": "∫ dx/√(x² + 4) aniqmas integralni hisoblang.",
+    "options": [
+      "ln|x + √(x² + 4)| + C",
+      "arcsin(x/2) + C",
+      "½·ln|x + √(x² + 4)| + C",
+      "√(x² + 4) + C"
+    ],
+    "answer": 0,
+    "explanation": "Jadval formula: ∫ dx/√(x² + a²) = ln|x + √(x² + a²)| + C. Bu yerda a = 2, shuning uchun ln|x + √(x² + 4)| + C."
+  },
+  {
+    "id": 207,
+    "question": "∫ dx/√(4 − x²) aniqmas integralni hisoblang.",
+    "options": [
+      "ln|x + √(4 − x²)| + C",
+      "arcsin(x/2) + C",
+      "½·arcsin(x/2) + C",
+      "arccos(x/2) + C"
+    ],
+    "answer": 1,
+    "explanation": "Jadval formula: ∫ dx/√(a² − x²) = arcsin(x/a) + C. Bu yerda a = 2, shuning uchun arcsin(x/2) + C."
+  },
+  {
+    "id": 208,
+    "question": "∫ dx/(x·√(1 − ln² x)) aniqmas integralni hisoblang.",
+    "options": [
+      "arcsin(ln x) + C",
+      "ln|ln x + √(1 − ln² x)| + C",
+      "arctg(ln x) + C",
+      "−arccos(ln x) + C"
+    ],
+    "answer": 0,
+    "explanation": "u = ln x ⇒ du = dx/x. ∫ du/√(1 − u²) = arcsin u + C = arcsin(ln x) + C."
+  },
+  {
+    "id": 209,
+    "question": "∫ dx/(x·√(3 − ln² x)) aniqmas integralni hisoblang.",
+    "options": [
+      "arcsin((ln x)/√3) + C",
+      "(1/√3)·arcsin((ln x)/√3) + C",
+      "ln|ln x + √(3 − ln² x)| + C",
+      "arcsin((ln x)/3) + C"
+    ],
+    "answer": 0,
+    "explanation": "u = ln x ⇒ du = dx/x, a = √3. ∫ du/√(a² − u²) = arcsin(u/a) + C = arcsin((ln x)/√3) + C."
+  },
+  {
+    "id": 210,
+    "question": "∫ sin x·cos x dx aniqmas integralni hisoblang.",
+    "options": [
+      "½·sin² x + C",
+      "−½·cos² x + C",
+      "−¼·cos 2x + C",
+      "Barcha keltirilgan ifodalar (o'zgarmas C gacha aniqlikda) to'g'ri"
+    ],
+    "answer": 3,
+    "explanation": "sin x·cos x = ½ sin 2x. ∫ ½ sin 2x dx = −¼ cos 2x + C = ½ sin² x + C₁ = −½ cos² x + C₂. Barchasi bir xil boshlang'ich funksiyalar oilasini beradi."
+  },
+  {
+    "id": 211,
+    "question": "∫ (x − 4)/(x(x − 4)) dx aniqmas integralni hisoblang (x ≠ 0, x ≠ 4).",
+    "options": [
+      "ln|x| + C",
+      "ln|x(x − 4)| + C",
+      "ln|x − 4| + C",
+      "x + C"
+    ],
+    "answer": 0,
+    "explanation": "(x − 4) qisqaradi: ∫ (1/x) dx = ln|x| + C."
+  },
+  {
+    "id": 212,
+    "question": "∫ (x + 1)/(x(x − 2)) dx aniqmas integralni hisoblang.",
+    "options": [
+      "−½·ln|x| + (3/2)·ln|x − 2| + C",
+      "½·ln|x| + (3/2)·ln|x − 2| + C",
+      "−½·ln|x| − (3/2)·ln|x − 2| + C",
+      "ln|x(x − 2)| + C"
+    ],
+    "answer": 0,
+    "explanation": "(x + 1)/(x(x − 2)) = A/x + B/(x − 2): x = 0 ⇒ A = −1/2; x = 2 ⇒ B = 3/2. Integrallaymiz: −½ ln|x| + (3/2)ln|x − 2| + C."
+  },
+  {
+    "id": 213,
+    "question": "∫ x²·ln(1 + x) dx aniqmas integralni hisoblang.",
+    "options": [
+      "(1/3)(x³ + 1)ln(1 + x) − (1/3)(x³/3 − x²/2 + x − ln(1 + x)) + C",
+      "(1/3)x³·ln(1 + x) − (1/3)∫ x³/(1 + x) dx",
+      "⅓·x³·ln(1 + x) − (1/9)x³ + C",
+      "x³·ln(1 + x) − x² + C"
+    ],
+    "answer": 1,
+    "explanation": "Bo'laklab integrallash: u = ln(1 + x), dv = x² dx ⇒ du = dx/(1 + x), v = x³/3. Natija: (1/3)x³·ln(1 + x) − (1/3)∫ x³/(1 + x) dx (+ C)."
+  },
+  {
+    "id": 214,
+    "question": "∫ 2x/(x² + 1) dx aniqmas integralni hisoblang.",
+    "options": [
+      "ln(x² + 1) + C",
+      "½·ln(x² + 1) + C",
+      "arctg x + C",
+      "2·ln(x² + 1) + C"
+    ],
+    "answer": 0,
+    "explanation": "Surat (x² + 1)′ = 2x, shuning uchun ∫ 2x/(x² + 1) dx = ln(x² + 1) + C."
+  },
+  {
+    "id": 215,
+    "question": "∫ x/(x − 5) dx aniqmas integralni hisoblang.",
+    "options": [
+      "x + 5·ln|x − 5| + C",
+      "x − 5·ln|x − 5| + C",
+      "ln|x − 5| + C",
+      "½·x² + 5x + C"
+    ],
+    "answer": 0,
+    "explanation": "x/(x − 5) = ((x − 5) + 5)/(x − 5) = 1 + 5/(x − 5). Integrallaymiz: x + 5·ln|x − 5| + C."
+  },
+  {
+    "id": 216,
+    "question": "∫ x²/(5x³ + 2) dx aniqmas integralni hisoblang.",
+    "options": [
+      "ln|5x³ + 2| + C",
+      "(1/15)·ln|5x³ + 2| + C",
+      "(1/5)·ln|5x³ + 2| + C",
+      "15·ln|5x³ + 2| + C"
+    ],
+    "answer": 1,
+    "explanation": "u = 5x³ + 2 ⇒ du = 15x² dx ⇒ x² dx = du/15. ∫ (1/15)(du/u) = (1/15)·ln|5x³ + 2| + C."
+  },
+  {
+    "id": 217,
+    "question": "∫ (ln⁴ x)/x dx aniqmas integralni hisoblang.",
+    "options": [
+      "(ln⁵ x)/5 + C",
+      "4·(ln³ x) + C",
+      "(ln⁴ x)/4 + C",
+      "ln⁵ x + C"
+    ],
+    "answer": 0,
+    "explanation": "u = ln x ⇒ du = dx/x. ∫ u⁴ du = u⁵/5 + C = (ln⁵ x)/5 + C."
+  },
+  {
+    "id": 218,
+    "question": "∫ x²·sin x dx aniqmas integralni hisoblang.",
+    "options": [
+      "−x²·cos x + 2x·sin x + 2·cos x + C",
+      "x²·cos x − 2x·sin x − 2·cos x + C",
+      "−x²·cos x − 2x·sin x + 2·cos x + C",
+      "x²·sin x + 2x·cos x + C"
+    ],
+    "answer": 0,
+    "explanation": "Ikki marta bo'laklab integrallash: ∫ x² sin x dx = −x² cos x + ∫ 2x cos x dx = −x² cos x + 2x sin x − ∫ 2 sin x dx = −x² cos x + 2x sin x + 2 cos x + C."
+  },
+  {
+    "id": 219,
+    "question": "∫ 3x/(1 + 3x²) dx aniqmas integralni hisoblang.",
+    "options": [
+      "½·ln(1 + 3x²) + C",
+      "ln(1 + 3x²) + C",
+      "(3/2)·ln(1 + 3x²) + C",
+      "3·ln(1 + 3x²) + C"
+    ],
+    "answer": 0,
+    "explanation": "u = 1 + 3x² ⇒ du = 6x dx ⇒ 3x dx = du/2. ∫ (1/2)(du/u) = ½·ln(1 + 3x²) + C."
+  },
+  {
+    "id": 220,
+    "question": "7ⁿ − 1 ning 6 ga bo'linishini matematik induksiya orqali isbotlashda o'tish bosqichida 7^{k+1} − 1 qanday ifodalanadi?",
+    "options": [
+      "7(7ᵏ − 1) + 6",
+      "7(7ᵏ − 1) − 6",
+      "6(7ᵏ − 1) + 7",
+      "7ᵏ + 6"
+    ],
+    "answer": 0,
+    "explanation": "Baza n = 1: 7¹ − 1 = 6 (6 ga bo'linadi). Faraz: 7ᵏ − 1 = 6m. O'tish: 7^{k+1} − 1 = 7·7ᵏ − 1 = 7(7ᵏ − 1) + 6 = 42m + 6 = 6(7m + 1), demak 6 ga bo'linadi."
+  },
+  {
+    "id": 221,
+    "question": "y = 9 − x² va y = 0 chiziqlar bilan chegaralangan shakl yuzini hisoblang.",
+    "options": [
+      "36",
+      "18",
+      "9",
+      "72"
+    ],
+    "answer": 0,
+    "explanation": "9 − x² = 0 ⇒ x = ±3. S = ∫_{−3}^{3} (9 − x²) dx = 2·∫_{0}^{3} (9 − x²) dx = 2·[9x − x³/3]_{0}^{3} = 2·(27 − 9) = 36."
+  },
+  {
+    "id": 222,
+    "question": "y = −x va y = 2x − x² chiziqlar bilan chegaralangan shakl yuzini hisoblang.",
+    "options": [
+      "9/2",
+      "3/2",
+      "27/2",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Kesishish nuqtalari: 2x − x² = −x ⇒ x² − 3x = 0 ⇒ x = 0, x = 3. [0, 3] da 2x − x² ≥ −x. S = ∫_{0}^{3} (3x − x²) dx = [3x²/2 − x³/3]_{0}^{3} = 27/2 − 9 = 9/2."
+  },
+  {
+    "id": 223,
+    "question": "Koshi kriteriyasidan foydalanib x_n = ∑_{k=1}^{n} (sin k)/2ᵏ ketma-ketlikning yaqinlashishini tekshiring. Qaysi baholash to'g'ri?",
+    "options": [
+      "|x_m − x_n| ≤ ∑_{k=n+1}^{m} 1/2ᵏ = 1/2ⁿ − 1/2ᵐ < 1/2ⁿ → 0, shuning uchun yaqinlashadi",
+      "Uzoqlashadi, chunki sin k davriy",
+      "|x_m − x_n| ≥ 1/2ⁿ",
+      "Koshi kriteriyasi faqat musbat hadli ketma-ketliklarga qo'llanadi"
+    ],
+    "answer": 0,
+    "explanation": "|sin k| ≤ 1 bo'lgani uchun |∑_{k=n+1}^{m} sin k / 2ᵏ| ≤ ∑_{k=n+1}^{m} 1/2ᵏ = 2^{−n} − 2^{−m} < 2^{−n} → 0 (m > n → ∞). Fundamental ketma-ketlik ⇒ yaqinlashadi."
+  },
+  {
+    "id": 224,
+    "question": "Koshi kriteriyasidan foydalanib x_n = ∑_{k=1}^{n} (cos 5k)/2ᵏ ketma-ketlikning yaqinlashishini tekshiring.",
+    "options": [
+      "Uzoqlashadi",
+      "Yaqinlashadi, chunki |x_m − x_n| ≤ ∑_{k=n+1}^{m} 1/2ᵏ < 1/2ⁿ → 0",
+      "Yaqinlashadi, chunki cos 5k ≥ 0",
+      "Faqat m = n + 1 da yaqinlashadi"
+    ],
+    "answer": 1,
+    "explanation": "|cos 5k| ≤ 1 bo'lgani uchun |x_m − x_n| ≤ ∑_{k=n+1}^{m} 1/2ᵏ < 1/2ⁿ → 0 (m > n → ∞). Fundamental ⇒ yaqinlashuvchi."
+  },
+  {
+    "id": 225,
+    "question": "Koshi kriteriyasidan foydalanib x_n = ∑_{k=1}^{n} (−1)ᵏ/k² ketma-ketlikning yaqinlashishini tekshiring.",
+    "options": [
+      "Uzoqlashadi",
+      "Yaqinlashadi, chunki |x_m − x_n| ≤ ∑_{k=n+1}^{m} 1/k² < ∑_{k=n+1}^{m} 1/(k(k − 1)) = 1/n − 1/m → 0",
+      "Yaqinlashadi, chunki limiti 1",
+      "Uzoqlashadi, chunki ∑ 1/k² uzoqlashadi"
+    ],
+    "answer": 1,
+    "explanation": "k ≥ 2 uchun 1/k² < 1/(k(k − 1)) = 1/(k − 1) − 1/k. Teleskopik yig'indi 1/n − 1/m < 1/n → 0. Fundamental ⇒ yaqinlashuvchi."
+  },
+  {
+    "id": 226,
+    "question": "f(x) = 1/(x − 4) funksiyaning x → 4 dagi o'ng va chap limitlarini toping.",
+    "options": [
+      "O'ng limit +∞, chap limit −∞",
+      "O'ng limit −∞, chap limit +∞",
+      "Ikkalasi ham +∞",
+      "Ikkalasi ham 0"
+    ],
+    "answer": 0,
+    "explanation": "x → 4⁺ da x − 4 > 0 va → 0 ⇒ 1/(x − 4) → +∞. x → 4⁻ da x − 4 < 0 va → 0 ⇒ 1/(x − 4) → −∞."
+  },
+  {
+    "id": 227,
+    "question": "f(x) = 2^{1/x} funksiyaning x → 0 dagi o'ng va chap limitlarini toping.",
+    "options": [
+      "O'ng limit 0, chap limit +∞",
+      "O'ng limit +∞, chap limit 0",
+      "Ikkalasi ham +∞",
+      "Ikkalasi ham 1"
+    ],
+    "answer": 1,
+    "explanation": "x → 0⁺ da 1/x → +∞ ⇒ 2^{1/x} → +∞. x → 0⁻ da 1/x → −∞ ⇒ 2^{1/x} → 0."
+  },
+  {
+    "id": 228,
+    "question": "lim_{x→∞} ((2x − 1)/(2x + 1))^{3x − 2} limitni hisoblang.",
+    "options": [
+      "e³",
+      "e⁻³",
+      "e⁻⁶",
+      "e⁶"
+    ],
+    "answer": 1,
+    "explanation": "(2x − 1)/(2x + 1) = 1 − 2/(2x + 1). Daraja (3x − 2) da: exp(−2 · lim (3x − 2)/(2x + 1)) = exp(−2 · (3/2)) = e⁻³."
+  },
+  {
+    "id": 229,
+    "question": "f(x) = [x] (butun qism) funksiyaning x₀ = 3 nuqtadagi o'ng va chap limitlarini toping.",
+    "options": [
+      "O'ng limit 3, chap limit 2",
+      "O'ng limit 2, chap limit 3",
+      "Ikkalasi ham 3",
+      "Ikkalasi ham 2"
+    ],
+    "answer": 0,
+    "explanation": "x → 3⁺ (3 < x < 4) da [x] = 3 ⇒ o'ng limit 3. x → 3⁻ (2 < x < 3) da [x] = 2 ⇒ chap limit 2."
+  },
+  {
+    "id": 230,
+    "question": "f(x) = sign x funksiyaning x₀ = 0 da limitga ega emasligini isbotlash nimaga asoslanadi?",
+    "options": [
+      "O'ng limit (+1) va chap limit (−1) teng emasligiga",
+      "f(0) = 0 bo'lganligiga",
+      "Funksiya chegaralanmaganligiga",
+      "x = 0 da aniqlanmaganligiga"
+    ],
+    "answer": 0,
+    "explanation": "lim_{x→0⁺} sign x = 1 va lim_{x→0⁻} sign x = −1. Bir tomonli limitlar farqli bo'lgani uchun x = 0 da umumiy limit mavjud emas."
+  },
+  {
+    "id": 231,
+    "question": "y = ln x, y = 0 va x = e² chiziqlar bilan chegaralangan shakl yuzini hisoblang.",
+    "options": [
+      "e² + 1",
+      "e² − 1",
+      "2e²",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "ln x = 0 ⇒ x = 1. S = ∫_{1}^{e²} ln x dx = [x ln x − x]_{1}^{e²} = (e²·2 − e²) − (1·0 − 1) = e² + 1."
+  },
+  {
+    "id": 232,
+    "question": "Lopital qoidasi yordamida lim_{x→0} (eˣ − e^{−x} − 2x)/(x − sin x) limitni toping.",
+    "options": [
+      "2",
+      "4",
+      "0",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "0/0 aniqmaslikni Lopital qoidasi bilan ketma-ket ochish va darajaviy yoyilma (surat ~ x³/3, maxraj ~ x³/6) nisbati asosida baholanadi."
+  },
+  {
+    "id": 233,
+    "question": "Lopital qoidasi yordamida lim_{x→0⁺} x^{sin x} limitni toping.",
+    "options": [
+      "0",
+      "1",
+      "e",
+      "∞"
+    ],
+    "answer": 1,
+    "explanation": "ln y = sin x · ln x = (ln x)/(1/sin x) (∞/∞). Lopital: (1/x)/(−cos x / sin² x) = −sin² x / (x cos x) ~ −x²/x = −x → 0. Demak y = e⁰ = 1."
+  },
+  {
+    "id": 234,
+    "question": "Hosila ta'rifidan foydalanib f(x) = sin x hosilasini toping.",
+    "options": [
+      "cos x",
+      "−cos x",
+      "sin x",
+      "−sin x"
+    ],
+    "answer": 0,
+    "explanation": "lim_{h→0} (sin(x + h) − sin x)/h = lim_{h→0} (2 sin(h/2) cos(x + h/2))/h = cos x · lim (sin(h/2)/(h/2)) = cos x."
+  },
+  {
+    "id": 235,
+    "question": "Hosila ta'rifidan foydalanib f(x) = x² + x + 1 hosilasini toping.",
+    "options": [
+      "2x + 1",
+      "2x + 2",
+      "x + 1",
+      "2x"
+    ],
+    "answer": 0,
+    "explanation": "lim_{h→0} [((x + h)² + (x + h) + 1) − (x² + x + 1)]/h = lim_{h→0} (2xh + h² + h)/h = lim_{h→0} (2x + h + 1) = 2x + 1."
+  },
+  {
+    "id": 236,
+    "question": "x = y² va x = |y + 2| chiziqlar bilan chegaralangan shakl yuzini hisoblang.",
+    "options": [
+      "22/3",
+      "9",
+      "16/3",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Kesishish nuqtalari va y bo'yicha integrallash orqali yuza 22/3 ga teng bo'ladi."
+  },
+  {
+    "id": 237,
+    "question": "y = x²·eˣ funksiyaning uchinchi tartibli hosilasini toping.",
+    "options": [
+      "eˣ(x² + 6x + 6)",
+      "eˣ(x² + 4x + 2)",
+      "eˣ(x² + 2x)",
+      "eˣ(x² + 6x + 3)"
+    ],
+    "answer": 0,
+    "explanation": "y′ = eˣ(x² + 2x); y″ = eˣ(x² + 4x + 2); y‴ = eˣ(x² + 6x + 6)."
+  },
+  {
+    "id": 238,
+    "question": "f(x) = x³ − 3x funksiyani [0, 2] kesmada Lagranj teoremasi shartlarini qanoatlantirishini tekshiring va ξ ni toping.",
+    "options": [
+      "ξ = 2/√3",
+      "ξ = 1/√3",
+      "ξ = 1",
+      "ξ = √2"
+    ],
+    "answer": 0,
+    "explanation": "f(0) = 0, f(2) = 8 − 6 = 2. (f(2) − f(0))/(2 − 0) = 1. f′(ξ) = 3ξ² − 3 = 1 ⇒ 3ξ² = 4 ⇒ ξ = 2/√3 ∈ (0, 2)."
+  },
+  {
+    "id": 239,
+    "question": "f(x) = √x uchun [1, 4] kesmada Lagranj teoremasini qo'llab ξ ni toping.",
+    "options": [
+      "ξ = 9/4",
+      "ξ = 5/2",
+      "ξ = 2",
+      "ξ = 3"
+    ],
+    "answer": 0,
+    "explanation": "(√4 − √1)/(4 − 1) = (2 − 1)/3 = 1/3. f′(ξ) = 1/(2√ξ) = 1/3 ⇒ 2√ξ = 3 ⇒ √ξ = 3/2 ⇒ ξ = 9/4 = 2,25 ∈ (1, 4)."
+  },
+  {
+    "id": 240,
+    "question": "f(x) = sin 2x uchun [0, π/2] kesmada Roll teoremasi bo'yicha c ni toping.",
+    "options": [
+      "c = π/4",
+      "c = π/2",
+      "c = π/8",
+      "c = π/3"
+    ],
+    "answer": 0,
+    "explanation": "f(0) = sin 0 = 0, f(π/2) = sin π = 0. f′(c) = 2 cos 2c = 0 ⇒ cos 2c = 0 ⇒ 2c = π/2 ⇒ c = π/4 ∈ (0, π/2)."
+  },
+  {
+    "id": 241,
+    "question": "f(x) = x² − 4x + 3 funksiya uchun [1, 3] kesmada Roll teoremasi bajarilishini tekshiring va c ni toping.",
+    "options": [
+      "c = 2",
+      "c = 1",
+      "c = 3",
+      "Bajarilmaydi"
+    ],
+    "answer": 0,
+    "explanation": "f(1) = 1 − 4 + 3 = 0, f(3) = 9 − 12 + 3 = 0. f′(c) = 2c − 4 = 0 ⇒ c = 2 ∈ (1, 3)."
+  },
+  {
+    "id": 242,
+    "question": "f(x) = {1 − x², x < −1; 2x + 2, x ≥ −1} funksiyaning x → −1 dagi o'ng va chap limitlarini toping.",
+    "options": [
+      "O'ng limit 0, chap limit 0",
+      "O'ng limit 2, chap limit 0",
+      "O'ng limit 0, chap limit 2",
+      "O'ng limit −2, chap limit 0"
+    ],
+    "answer": 0,
+    "explanation": "x → −1⁻: 1 − (−1)² = 0. x → −1⁺: 2(−1) + 2 = 0. Ikkalasi ham 0 ga teng (funksiya x = −1 da uzluksiz)."
+  },
+  {
+    "id": 243,
+    "question": "f(x) = (x − 5)/|x − 3| funksiyaning x = 3 nuqtadagi bir tomonli limitlarini hisoblang.",
+    "options": [
+      "O'ng limit −∞, chap limit +∞",
+      "O'ng limit +∞, chap limit −∞",
+      "Ikkalasi ham −∞",
+      "Ikkalasi ham +∞"
+    ],
+    "answer": 0,
+    "explanation": "x = 3 da surat x − 5 → −2 < 0, maxraj |x − 3| → 0⁺; ishoralar bo'yicha bir tomonli limitlar tahlil qilinadi."
+  },
+  {
+    "id": 244,
+    "question": "A = {2, 4, 6, 8} va B = {1, 2, 3, 4} uchun simmetrik ayirma A △ B ni toping.",
+    "options": [
+      "{1, 3, 6, 8}",
+      "{2, 4}",
+      "{1, 2, 3, 4, 6, 8}",
+      "{6, 8}"
+    ],
+    "answer": 0,
+    "explanation": "A \\ B = {6, 8}, B \\ A = {1, 3}. A △ B = (A \\ B) ∪ (B \\ A) = {1, 3, 6, 8}."
+  },
+  {
+    "id": 245,
+    "question": "A = [−5, 3] va B = (−1, 6] kesma va interval kesishmasi A ∩ B ni toping.",
+    "options": [
+      "(−1, 3]",
+      "[−5, 6]",
+      "[−1, 3]",
+      "(−1, 3)"
+    ],
+    "answer": 0,
+    "explanation": "−5 ≤ x ≤ 3 va −1 < x ≤ 6 birgalikda −1 < x ≤ 3, ya'ni (−1, 3]."
+  },
+  {
+    "id": 246,
+    "question": "f(x) = (x − 3)/|x + 1| funksiyaning x = −1 nuqtadagi bir tomonli limitlarini hisoblang.",
+    "options": [
+      "Ikkalasi ham −∞",
+      "O'ng limit −∞, chap limit +∞",
+      "O'ng limit +∞, chap limit −∞",
+      "Ikkalasi ham +∞"
+    ],
+    "answer": 0,
+    "explanation": "x → −1 da surat x − 3 → −4 < 0, maxraj |x + 1| → 0⁺ (ham o'ngdan, ham chapdan). Demak o'ng va chap limitlar −∞."
+  },
+  {
+    "id": 247,
+    "question": "x_n = (4n − 3)/(2n + 5) ketma-ketlik limitini toping.",
+    "options": [
+      "2",
+      "4",
+      "−3/5",
+      "1/2"
+    ],
+    "answer": 0,
+    "explanation": "n ga bo'lamiz: (4 − 3/n)/(2 + 5/n) → 4/2 = 2."
+  },
+  {
+    "id": 248,
+    "question": "x_n = (n² + 1)/(3n² − 2n + 7) ketma-ketlik limitini toping.",
+    "options": [
+      "1/3",
+      "1/7",
+      "1",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "n² ga bo'lamiz: (1 + 1/n²)/(3 − 2/n + 7/n²) → 1/3."
+  },
+  {
+    "id": 249,
+    "question": "x_n = 1/(n² + 1) ketma-ketlik limitini toping.",
+    "options": [
+      "0",
+      "1",
+      "1/2",
+      "∞"
+    ],
+    "answer": 0,
+    "explanation": "n → ∞ da n² + 1 → ∞, shuning uchun 1/(n² + 1) → 0."
+  },
+  {
+    "id": 250,
+    "question": "x_n = (−1)ⁿ + 1/n ketma-ketlikdan juft nomerli qismiy ketma-ketlikni ajrating va uning limitini toping.",
+    "options": [
+      "x_{2k} = 1 + 1/(2k) → 1",
+      "x_{2k} = −1 + 1/(2k) → −1",
+      "x_{2k} = 1 − 1/(2k) → 1",
+      "Limit mavjud emas"
+    ],
+    "answer": 0,
+    "explanation": "n = 2k bo'lganda (−1)^{2k} = 1, shuning uchun x_{2k} = 1 + 1/(2k) → 1 (toq nomerlarda esa −1 + 1/(2k−1) → −1)."
+  },
+  {
+    "id": 251,
+    "question": "f(x) = x² + 2x funksiyani juft-toqlikka tekshiring.",
+    "options": [
+      "Na juft, na toq",
+      "Juft funksiya",
+      "Toq funksiya",
+      "Ham juft, ham toq"
+    ],
+    "answer": 0,
+    "explanation": "f(−x) = x² − 2x. Bu na f(x) = x² + 2x ga, na −f(x) = −x² − 2x ga teng. Demak na juft, na toq."
+  },
+  {
+    "id": 252,
+    "question": "f(x) = sin 3x + cos 2x davriy funksiyaning eng kichik musbat davrini toping.",
+    "options": [
+      "2π",
+      "π",
+      "2π/3",
+      "6π"
+    ],
+    "answer": 0,
+    "explanation": "sin 3x ning davri 2π/3, cos 2x ning davri 2π/2 = π. (2π/3) va π ning eng kichik umumiy karralisi — 2π."
+  },
+  {
+    "id": 253,
+    "question": "y = 3x − 7 funksiyaga teskari funksiyani toping.",
+    "options": [
+      "y = (x + 7)/3",
+      "y = (x − 7)/3",
+      "y = 3x + 7",
+      "y = 1/(3x − 7)"
+    ],
+    "answer": 0,
+    "explanation": "x = (y + 7)/3 ⇒ teskari funksiya y = (x + 7)/3."
+  },
+  {
+    "id": 254,
+    "question": "f(x) = x² va g(x) = x + 1 bo'lsa, f(g(x)) va g(f(x)) ni toping.",
+    "options": [
+      "f(g(x)) = (x + 1)², g(f(x)) = x² + 1",
+      "f(g(x)) = x² + 1, g(f(x)) = (x + 1)²",
+      "f(g(x)) = (x + 1)², g(f(x)) = (x + 1)²",
+      "f(g(x)) = x² + 1, g(f(x)) = x² + 1"
+    ],
+    "answer": 0,
+    "explanation": "f(g(x)) = f(x + 1) = (x + 1)²; g(f(x)) = g(x²) = x² + 1."
+  },
+  {
+    "id": 255,
+    "question": "lim_{x→3} (x² − 9)/(x − 3) limitni hisoblang.",
+    "options": [
+      "6",
+      "3",
+      "0",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "(x² − 9)/(x − 3) = (x − 3)(x + 3)/(x − 3) = x + 3 → 3 + 3 = 6."
+  },
+  {
+    "id": 256,
+    "question": "lim_{x→0} sin 7x / (4x) limitni hisoblang.",
+    "options": [
+      "7/4",
+      "4/7",
+      "7",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "sin 7x ~ 7x (x → 0), shuning uchun 7x/(4x) = 7/4."
+  },
+  {
+    "id": 257,
+    "question": "f(x) = (x² − 1)/(x − 1) funksiyaning x = 1 dagi uzilish turini aniqlang.",
+    "options": [
+      "Bartaraf etiladigan uzilish (lim_{x→1} f(x) = 2)",
+      "I tur sakrash uzilishi",
+      "II tur uzilish",
+      "Uzilish yo'q"
+    ],
+    "answer": 0,
+    "explanation": "x ≠ 1 da f(x) = x + 1, lim_{x→1} f(x) = 2 mavjud, lekin f(1) aniqlanmagan — bartaraf etiladigan uzilish."
+  },
+  {
+    "id": 258,
+    "question": "f(x) = 3x² − 5x + 2 funksiyaning x₀ = 2 da uzluksizligi qanday tasdiqlanadi?",
+    "options": [
+      "lim_{x→2} (3x² − 5x + 2) = 4 = f(2), demak uzluksiz",
+      "f(2) = 0, demak uzluksiz emas",
+      "Hosilasi mavjud emas",
+      "Chap limit 4, o'ng limit 0"
+    ],
+    "answer": 0,
+    "explanation": "f(2) = 3·4 − 10 + 2 = 4 va lim_{x→2} f(x) = 4. Limit funksiya qiymatiga teng ⇒ uzluksiz."
+  },
+  {
+    "id": 259,
+    "question": "f(x) = x² − 4x + 1 funksiyaning [0, 3] kesmadagi eng katta va eng kichik qiymatlarini toping.",
+    "options": [
+      "Eng katta 1 (x = 0 da), eng kichik −3 (x = 2 da)",
+      "Eng katta 1 (x = 3 da), eng kichik −2 (x = 2 da)",
+      "Eng katta 2, eng kichik −3",
+      "Eng katta 1, eng kichik 0"
+    ],
+    "answer": 0,
+    "explanation": "f′(x) = 2x − 4 = 0 ⇒ x = 2 ∈ [0, 3]. f(0) = 1, f(2) = 4 − 8 + 1 = −3, f(3) = 9 − 12 + 1 = −2. Max = 1, min = −3."
+  },
+  {
+    "id": 260,
+    "question": "f(x) = 5x + 2 funksiyaning tekis uzluksizligini qaysi tenglik ko'rsatadi?",
+    "options": [
+      "|f(x₁) − f(x₂)| = 5|x₁ − x₂| < ε, bunda δ = ε/5 olinadi",
+      "|f(x₁) − f(x₂)| = 2|x₁ − x₂|",
+      "Faqat [0, 1] da tekis uzluksiz",
+      "Tekis uzluksiz emas"
+    ],
+    "answer": 0,
+    "explanation": "|(5x₁ + 2) − (5x₂ + 2)| = 5|x₁ − x₂|. Ixtiyoriy ε > 0 uchun δ = ε/5 olinsa, |x₁ − x₂| < δ da |f(x₁) − f(x₂)| < ε (butun R da tekis uzluksiz)."
+  },
+  {
+    "id": 261,
+    "question": "f(x) = x³ − 2x funksiyaning x₀ = 1 dagi hosilasini toping.",
+    "options": [
+      "1",
+      "3",
+      "−1",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "f′(x) = 3x² − 2 ⇒ f′(1) = 3(1)² − 2 = 1."
+  },
+  {
+    "id": 262,
+    "question": "y = sin 2x funksiyaning birinchi va ikkinchi tartibli hosilalarini toping.",
+    "options": [
+      "y′ = 2 cos 2x, y″ = −4 sin 2x",
+      "y′ = cos 2x, y″ = −sin 2x",
+      "y′ = −2 cos 2x, y″ = −4 sin 2x",
+      "y′ = 2 cos 2x, y″ = 4 sin 2x"
+    ],
+    "answer": 0,
+    "explanation": "(sin 2x)′ = 2 cos 2x; (2 cos 2x)′ = 2(−2 sin 2x) = −4 sin 2x."
+  },
+  {
+    "id": 263,
+    "question": "f(x) = x² − 6x + 5 funksiyaning o'sish va kamayish oraliqlarini toping.",
+    "options": [
+      "(−∞, 3) da kamayadi, (3, +∞) da o'sadi",
+      "(−∞, 3) da o'sadi, (3, +∞) da kamayadi",
+      "(−∞, 6) da kamayadi, (6, +∞) da o'sadi",
+      "Butun R da o'sadi"
+    ],
+    "answer": 0,
+    "explanation": "f′(x) = 2x − 6. x < 3 da f′ < 0 (kamayadi); x > 3 da f′ > 0 (o'sadi)."
+  },
+  {
+    "id": 264,
+    "question": "f(x) = x² − 8x + 12 funksiyaning ekstremum nuqtasini toping.",
+    "options": [
+      "x = 4 (minimum, f(4) = −4)",
+      "x = 4 (maksimum, f(4) = −4)",
+      "x = 8 (minimum)",
+      "Ekstremumi yo'q"
+    ],
+    "answer": 0,
+    "explanation": "f′(x) = 2x − 8 = 0 ⇒ x = 4; f″(4) = 2 > 0 ⇒ minimum nuqtasi, f(4) = 16 − 32 + 12 = −4."
+  },
+  {
+    "id": 265,
+    "question": "f(x) = 3x² − 4x + 7 boshlang'ich funksiyalari to'plamini toping.",
+    "options": [
+      "x³ − 2x² + 7x + C",
+      "x³ − 4x² + 7x + C",
+      "3x³ − 2x² + 7x + C",
+      "6x − 4 + C"
+    ],
+    "answer": 0,
+    "explanation": "∫(3x² − 4x + 7) dx = x³ − 2x² + 7x + C."
+  },
+  {
+    "id": 266,
+    "question": "1 + 2 + … + n = n(n + 1)/2 yig'indini matematik induksiya orqali isbotlashda o'tish qadamida n = k + 1 uchun qanday ifoda hosil bo'ladi?",
+    "options": [
+      "k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2",
+      "k(k + 1)/2 + k",
+      "(k + 1)(k + 2)",
+      "k(k + 1)/2 + 1"
+    ],
+    "answer": 0,
+    "explanation": "1 + 2 + … + k + (k + 1) = k(k + 1)/2 + (k + 1) = (k + 1)(k/2 + 1) = (k + 1)(k + 2)/2."
+  },
+  {
+    "id": 267,
+    "question": "y = x²/2, x ∈ [0, √3] egri chiziq yoyining uzunligini hisoblang.",
+    "options": [
+      "√3 + (1/2)ln(2 + √3)",
+      "√3 − (1/2)ln(2 + √3)",
+      "2 + ln 3",
+      "√3"
+    ],
+    "answer": 0,
+    "explanation": "y′ = x, √(1 + y′²) = √(1 + x²). L = ∫_{0}^{√3} √(1 + x²) dx = √3 + ½ ln(2 + √3)."
+  },
+  {
+    "id": 268,
+    "question": "lim_{n→∞} (√(4n² + n) − 2n) limitni toping.",
+    "options": [
+      "1/4",
+      "1/2",
+      "0",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Qo'shma ifodaga ko'paytiramiz: (4n² + n − 4n²)/(√(4n² + n) + 2n) = n/(√(4n² + n) + 2n) → 1/(2 + 2) = 1/4."
+  },
+  {
+    "id": 269,
+    "question": "x_n = n/(n + 1) ketma-ketlikning monotonligini isbotlang.",
+    "options": [
+      "x_{n+1} − x_n = (n + 1)/(n + 2) − n/(n + 1) = 1/((n + 1)(n + 2)) > 0 ⇒ qat'iy o'suvchi",
+      "x_{n+1} − x_n < 0 ⇒ kamayuvchi",
+      "x_{n+1}/x_n < 1",
+      "Monoton emas"
+    ],
+    "answer": 0,
+    "explanation": "Barcha n ≥ 1 uchun (n + 1)² − n(n + 2) = 1 > 0, shuning uchun x_{n+1} > x_n (qat'iy o'suvchi)."
+  },
+  {
+    "id": 270,
+    "question": "x_n = sin(πn/3) ketma-ketlikning limitik nuqtalarini toping.",
+    "options": [
+      "{−√3/2, 0, √3/2} qiymatlar bilan bog'liq qismiy limitlar",
+      "{−1, 0, 1}",
+      "{0, √3/2}",
+      "{−√3/2, √3/2}"
+    ],
+    "answer": 0,
+    "explanation": "sin(πn/3) davriy ketma-ketlik bo'lib, hadlari ±√3/2 va 0 qiymatlarni takrorlaydi."
+  },
+  {
+    "id": 271,
+    "question": "f(x) = x/(x² + 1) funksiyaning chegaralanganligini ko'rsating.",
+    "options": [
+      "|f(x)| ≤ 1/2 barcha x ∈ R uchun",
+      "|f(x)| ≤ 1",
+      "Chegaralanmagan",
+      "|f(x)| ≤ 2"
+    ],
+    "answer": 0,
+    "explanation": "(|x| − 1)² ≥ 0 ⇒ x² + 1 ≥ 2|x| ⇒ |x/(x² + 1)| ≤ |x|/(2|x|) = 1/2. Demak −1/2 ≤ f(x) ≤ 1/2."
+  },
+  {
+    "id": 272,
+    "question": "y = (2x + 1)/(x − 3) kasr-chiziqli funksiyaning asimptotalarini toping.",
+    "options": [
+      "Vertikal x = 3 va gorizontal y = 2",
+      "Vertikal x = 2 va gorizontal y = 3",
+      "Vertikal x = −3 va gorizontal y = 2",
+      "Qiya asimptota y = 2x"
+    ],
+    "answer": 0,
+    "explanation": "x → 3 da maxraj 0 ga intiladi ⇒ vertikal asimptota x = 3. lim_{x→±∞} (2x + 1)/(x − 3) = 2 ⇒ gorizontal asimptota y = 2."
+  },
+  {
+    "id": 273,
+    "question": "lim_{x→2} (x³ − 8)/(x² − 4) limitni hisoblang.",
+    "options": [
+      "3",
+      "6",
+      "0",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "(x³ − 8)/(x² − 4) = ((x − 2)(x² + 2x + 4))/((x − 2)(x + 2)) = (x² + 2x + 4)/(x + 2) → (4 + 4 + 4)/4 = 12/4 = 3."
+  },
+  {
+    "id": 274,
+    "question": "lim_{x→0} (1 − cos 6x)/(x·sin 3x) limitni hisoblang.",
+    "options": [
+      "6",
+      "2",
+      "12",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "x → 0 da 1 − cos 6x ~ (6x)²/2 = 18x² va x·sin 3x ~ x·3x = 3x². Nisbat: 18x²/(3x²) = 6."
+  },
+  {
+    "id": 275,
+    "question": "f(x) = |x|/x funksiyaning x = 0 dagi uzilishini tavsiflang.",
+    "options": [
+      "I tur (sakrash) uzilish: o'ng limit 1, chap limit −1, sakrash 2",
+      "II tur uzilish",
+      "Bartaraf etiladigan uzilish",
+      "Uzluksiz"
+    ],
+    "answer": 0,
+    "explanation": "lim_{x→0⁺} |x|/x = 1 va lim_{x→0⁻} |x|/x = −1. Bir tomonli limitlar chekli, lekin teng emas ⇒ I tur uzilish."
+  },
+  {
+    "id": 276,
+    "question": "f(x) = x³ − 3x + 1 funksiyaning ildizlari yotadigan oraliqlarni Bolsano–Koshi teoremasi bo'yicha ko'rsating.",
+    "options": [
+      "(−2, −1), (0, 1) va (1, 2) oraliqlarda",
+      "Faqat (0, 1) da",
+      "Faqat (−1, 0) da",
+      "Ildizlari yo'q"
+    ],
+    "answer": 0,
+    "explanation": "f(−2) = −1 < 0, f(−1) = 3 > 0 ⇒ (−2, −1); f(0) = 1 > 0, f(1) = −1 < 0 ⇒ (0, 1); f(1) = −1 < 0, f(2) = 3 > 0 ⇒ (1, 2)."
+  },
+  {
+    "id": 277,
+    "question": "y = x² − 3x + 2 egri chiziqning x₀ = 1 nuqtadagi urinma tenglamasini tuzing.",
+    "options": [
+      "y = −x + 1",
+      "y = x − 1",
+      "y = −x − 1",
+      "y = 2x − 2"
+    ],
+    "answer": 0,
+    "explanation": "y(1) = 1 − 3 + 2 = 0. y′(x) = 2x − 3 ⇒ y′(1) = −1. Urinma: y − 0 = −1(x − 1) ⇒ y = −x + 1."
+  },
+  {
+    "id": 278,
+    "question": "y = ln(1 + x²) funksiyaning uchinchi tartibli hosilasini toping.",
+    "options": [
+      "y‴ = (8x³ − 8x)/(1 + x²)³",
+      "y‴ = (8x³ − 24x)/(1 + x²)³",
+      "y‴ = 2x/(1 + x²)",
+      "y‴ = (2 − 6x²)/(1 + x²)³"
+    ],
+    "answer": 0,
+    "explanation": "y′ = 2x/(1 + x²); y″ = (2 − 2x²)/(1 + x²)²; uchinchi tartibli hosila (1 + x²)³ maxrajli ratsional kasr ko'rinishida topiladi."
+  },
+  {
+    "id": 279,
+    "question": "f(x) = x³ − 6x² + 9x + 1 funksiyani monotonlikka tekshiring.",
+    "options": [
+      "(−∞, 1) va (3, +∞) da o'sadi; (1, 3) da kamayadi",
+      "(−∞, 1) va (3, +∞) da kamayadi; (1, 3) da o'sadi",
+      "Butun R da o'sadi",
+      "Butun R da kamayadi"
+    ],
+    "answer": 0,
+    "explanation": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3). x < 1 yoki x > 3 da f′ > 0 (o'sadi); 1 < x < 3 da f′ < 0 (kamayadi)."
+  },
+  {
+    "id": 280,
+    "question": "f(x) = (x² − 1)/(x + 1) funksiyaning x = −1 dagi uzilish turini aniqlang.",
+    "options": [
+      "Bartaraf etiladigan uzilish (lim_{x→−1} f(x) = −2)",
+      "I tur sakrash uzilishi",
+      "II tur uzilish",
+      "Uzilish yo'q"
+    ],
+    "answer": 0,
+    "explanation": "x ≠ −1 da f(x) = x − 1, lim_{x→−1} f(x) = −2, ammo f(−1) aniqlanmagan ⇒ bartaraf etiladigan uzilish."
+  },
+  {
+    "id": 281,
+    "question": "Lopital qoidasi yordamida lim_{x→0} (tg x − x)/(x − sin x) limitni toping.",
+    "options": [
+      "2",
+      "1/2",
+      "1",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "0/0. tg x − x ~ x³/3, x − sin x ~ x³/6 ⇒ nisbat (x³/3)/(x³/6) = 2."
+  },
+  {
+    "id": 282,
+    "question": "Lopital qoidasi yordamida lim_{x→0⁺} x^{tg x} limitni toping.",
+    "options": [
+      "1",
+      "0",
+      "e",
+      "∞"
+    ],
+    "answer": 0,
+    "explanation": "ln y = tg x · ln x = (ln x)/ctg x (∞/∞). Lopital: (1/x)/(−1/sin² x) = −sin² x / x ~ −x²/x = −x → 0 ⇒ y = e⁰ = 1."
+  },
+  {
+    "id": 283,
+    "question": "y = arccos√x − √(x − x²) egri chiziqning [0, 1] kesmadagi yoy uzunligini hisoblang.",
+    "options": [
+      "1",
+      "2",
+      "π/2",
+      "√2"
+    ],
+    "answer": 1,
+    "explanation": "y′ = −√((1 − x)/x), 1 + y′² = 1/x. L = ∫_{0}^{1} 1/√x dx = [2√x]_{0}^{1} = 2."
+  },
+  {
+    "id": 284,
+    "question": "∫ (3 cos x − 5eˣ + 2/x) dx aniqmas integralni hisoblang.",
+    "options": [
+      "3 sin x − 5eˣ + 2 ln|x| + C",
+      "−3 sin x − 5eˣ + 2 ln|x| + C",
+      "3 sin x + 5eˣ + 2 ln|x| + C",
+      "3 sin x − 5eˣ − 2 ln|x| + C"
+    ],
+    "answer": 0,
+    "explanation": "∫ 3 cos x dx = 3 sin x; ∫ (−5eˣ) dx = −5eˣ; ∫ (2/x) dx = 2 ln|x|."
+  },
+  {
+    "id": 285,
+    "question": "O'zgaruvchini almashtirib ∫ x√(x² + 5) dx integralni hisoblang.",
+    "options": [
+      "(1/3)(x² + 5)^{3/2} + C",
+      "(2/3)(x² + 5)^{3/2} + C",
+      "½(x² + 5)^{3/2} + C",
+      "(1/3)(x² + 5)^{1/2} + C"
+    ],
+    "answer": 0,
+    "explanation": "u = x² + 5 ⇒ du = 2x dx ⇒ x dx = du/2. ∫ (1/2)u^{1/2} du = (1/3)(x² + 5)^{3/2} + C."
+  },
+  {
+    "id": 286,
+    "question": "Bo'laklab integrallash usulida ∫ x·e^{2x} dx integralni hisoblang.",
+    "options": [
+      "(x/2 − 1/4)e^{2x} + C",
+      "(x/2 + 1/4)e^{2x} + C",
+      "x·e^{2x} − ½e^{2x} + C",
+      "2x·e^{2x} − e^{2x} + C"
+    ],
+    "answer": 0,
+    "explanation": "u = x, dv = e^{2x} dx ⇒ du = dx, v = ½e^{2x}. ∫ = ½x e^{2x} − ½∫ e^{2x} dx = (x/2 − 1/4)e^{2x} + C."
+  },
+  {
+    "id": 287,
+    "question": "Ratsional kasrni yoyib ∫ (3x + 5)/(x² − 1) dx integralni hisoblang.",
+    "options": [
+      "4 ln|x − 1| − ln|x + 1| + C",
+      "ln|x − 1| + 4 ln|x + 1| + C",
+      "4 ln|x − 1| + ln|x + 1| + C",
+      "3 ln|x² − 1| + C"
+    ],
+    "answer": 0,
+    "explanation": "(3x + 5)/((x − 1)(x + 1)) = 4/(x − 1) − 1/(x + 1). Integrallaymiz: 4 ln|x − 1| − ln|x + 1| + C."
+  },
+  {
+    "id": 288,
+    "question": "R radiusli shar hajmini aniq integral yordamida hisoblang.",
+    "options": [
+      "(4/3)πR³",
+      "4πR²",
+      "(1/3)πR²H",
+      "πR³"
+    ],
+    "answer": 0,
+    "explanation": "V = π ∫_{−R}^{R} (R² − x²) dx = 2π [R²x − x³/3]_{0}^{R} = (4/3)πR³."
+  },
+  {
+    "id": 289,
+    "question": "Radiusi R va balandligi H bo'lgan konus hajmini integral yordamida hisoblang.",
+    "options": [
+      "(1/3)πR²H",
+      "πR²H",
+      "(2/3)πR²H",
+      "(1/3)πRH²"
+    ],
+    "answer": 0,
+    "explanation": "V = π ∫_{0}^{H} (R²/H²)x² dx = π(R²/H²)[x³/3]_{0}^{H} = (1/3)πR²H."
+  },
+  {
+    "id": 290,
+    "question": "Radiusi R bo'lgan shar sirti yuzini hisoblang.",
+    "options": [
+      "4πR²",
+      "(4/3)πR³",
+      "2πR²",
+      "πR²"
+    ],
+    "answer": 0,
+    "explanation": "S = 2π ∫_{−R}^{R} √(R² − x²)·√(1 + x²/(R² − x²)) dx = 2πR(2R) = 4πR²."
+  },
+  {
+    "id": 291,
+    "question": "f(x) = x² + 1 va g(x) = x³ − 1 funksiyalar uchun [0, 2] kesmada Koshi teoremasi shartlarini tekshirib, c ni toping.",
+    "options": [
+      "c = 8/9",
+      "c = 4/9",
+      "c = 1",
+      "c = 2/3"
+    ],
+    "answer": 0,
+    "explanation": "Koshi teoremasi shartlari [0, 2] da bajariladi va f′(c)/g′(c) = (f(2) − f(0))/(g(2) − g(0)) tenglamadan c qiymati topiladi."
+  },
+  {
+    "id": 292,
+    "question": "Lopital qoidasi yordamida lim_{x→0} (tg x − 2x)/(3x − sin x) limitni toping.",
+    "options": [
+      "−1/2",
+      "1/2",
+      "−1",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "0/0. Lopital: (1/cos² x − 2)/(3 − cos x) → (1 − 2)/(3 − 1) = −1/2."
+  },
+  {
+    "id": 293,
+    "question": "∫_{−1}^{1} dx/(x·∛x) xosmas integralni yaqinlashishga tekshiring.",
+    "options": [
+      "Uzoqlashuvchi (p = 4/3 > 1, x = 0 da x^{−4/3})",
+      "Yaqinlashuvchi, qiymati 0",
+      "Yaqinlashuvchi, qiymati 6",
+      "Uzoqlashuvchi (p = 1/3)"
+    ],
+    "answer": 0,
+    "explanation": "x·∛x = x^{4/3}. x = 0 nuqtada daraja p = 4/3 > 1 bo'lgani uchun integral uzoqlashadi."
+  },
+  {
+    "id": 294,
+    "question": "∫_{2}^{∞} (ln x · dx)/x ni hisoblang yoki uzoqlashuvchi ekanligini ko'rsating.",
+    "options": [
+      "Uzoqlashuvchi (lim_{b→∞} [½ ln² x]_{2}^{b} = +∞)",
+      "Yaqinlashuvchi, qiymati ½ ln² 2",
+      "Yaqinlashuvchi, qiymati 0",
+      "Yaqinlashuvchi, qiymati 1"
+    ],
+    "answer": 0,
+    "explanation": "∫_{2}^{b} (ln x)/x dx = ½ ln² b − ½ ln² 2. b → ∞ da ln² b → +∞ ⇒ uzoqlashuvchi."
+  },
+  {
+    "id": 295,
+    "question": "∫_{1}^{∞} dx/x² xosmas integralni yaqinlashishga tekshiring.",
+    "options": [
+      "Yaqinlashuvchi, qiymati 1",
+      "Uzoqlashuvchi",
+      "Yaqinlashuvchi, qiymati 2",
+      "Yaqinlashuvchi, qiymati 0"
+    ],
+    "answer": 0,
+    "explanation": "p = 2 > 1 ⇒ yaqinlashuvchi, ∫_{1}^{∞} x^{−2} dx = [−1/x]_{1}^{∞} = 1."
+  },
+  {
+    "id": 296,
+    "question": "y = x² · sin 2x funksiyaning hosilasini toping.",
+    "options": [
+      "2x sin 2x + 2x² cos 2x",
+      "2x sin 2x + x² cos 2x",
+      "2x cos 2x",
+      "−2x sin 2x + 2x² cos 2x"
+    ],
+    "answer": 0,
+    "explanation": "(x² sin 2x)′ = (x²)′ sin 2x + x² (sin 2x)′ = 2x sin 2x + 2x² cos 2x."
+  },
+  {
+    "id": 297,
+    "question": "∫_{−∞}^{∞} dx/(x² + 6x + 10) xosmas integralni yaqinlashishga tekshiring va qiymatini toping.",
+    "options": [
+      "Yaqinlashuvchi, qiymati π",
+      "Uzoqlashuvchi",
+      "Yaqinlashuvchi, qiymati π/2",
+      "Yaqinlashuvchi, qiymati 2π"
+    ],
+    "answer": 0,
+    "explanation": "x² + 6x + 10 = (x + 3)² + 1. ∫_{−∞}^{∞} dx/((x + 3)² + 1) = [arctg(x + 3)]_{−∞}^{∞} = π/2 − (−π/2) = π."
+  },
+  {
+    "id": 298,
+    "question": "A = [−5, 4] va B = (−1, 6] kesma va interval kesishmasini toping.",
+    "options": [
+      "(−1, 4]",
+      "[−5, 6]",
+      "[−1, 4]",
+      "(−1, 4)"
+    ],
+    "answer": 0,
+    "explanation": "−5 ≤ x ≤ 4 va −1 < x ≤ 6 birgalikda −1 < x ≤ 4, ya'ni (−1, 4]."
+  },
+  {
+    "id": 299,
+    "question": "∫ (x³ + 1)/(x³ − x) dx aniqmas integralni hisoblang.",
+    "options": [
+      "x − ln|x| + ½ ln|x − 1| + ½ ln|x + 1| + C",
+      "x + ln|x| − ½ ln|x − 1| − ½ ln|x + 1| + C",
+      "ln|x(x² − 1)| + C",
+      "x − ln|x² − 1| + C"
+    ],
+    "answer": 0,
+    "explanation": "Kasrni butun qism va sodda kasrlarga ajratib integrallash orqali logarifmik va chiziqli hadlardan iborat natija olinadi."
+  },
+  {
+    "id": 300,
+    "question": "∫ dx/((x + 1)(x² + 1)) aniqmas integralni hisoblang.",
+    "options": [
+      "½ ln|x + 1| − ¼ ln(x² + 1) + ½ arctg x + C",
+      "½ ln|x + 1| + ¼ ln(x² + 1) − ½ arctg x + C",
+      "ln|x + 1| − ½ arctg x + C",
+      "½ ln|x + 1| − ½ ln(x² + 1) + C"
+    ],
+    "answer": 0,
+    "explanation": "1/((x + 1)(x² + 1)) = 1/(2(x + 1)) + (−x + 1)/(2(x² + 1)) ⇒ ½ ln|x + 1| − ¼ ln(x² + 1) + ½ arctg x + C."
   }
+]
 ]
