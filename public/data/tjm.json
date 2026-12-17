@@ -1,12 +1,166 @@
 [
   {
     "id": 1,
-    "question": "Ma’lumot (data) va axborot (information) tushunchalarining asosiy farqi nimada?",
+    "question": "Madaniyatning jamiyat iqtisodiy taraqqiyotiga asoslanishi deganda nima tushuniladi?",
     "options": [
-      "Ma’lumot — xom faktlar, axborot — qayta ishlangan va ma’noga ega xabar",
-      "Ma’lumot faqat raqamlardan, axborot esa faqat matndan iborat",
-      "Ikkalasi ham bir xil tushuncha bo‘lib, farqi yo‘q",
-      "Axborot kompyuter xotirasida saqlanmaydi, ma’lumot esa saqlanadi"
+      "Jamiyatning moddiy-iqtisodiy rivoji madaniy imkoniyatlar va sharoitlarga bevosita ta'sir ko'rsatishi",
+      "Iqtisodiyot madaniyatga umuman bog'liq emasligi",
+      "Madaniyat faqat san'at asarlaridan iboratligi",
+      "Iqtisodiy o'sish faqat tashqi yordamga bog'liqligi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 2,
+    "question": "Madaniyat rivojlanishining vorislik qonuni nimani ifodalaydi?",
+    "options": [
+      "Har bir yangi davr avvalgi avlodlar yaratgan madaniy merosni o'zlashtirib, boyitib davom ettirishini",
+      "Eski madaniy qadriyatlarning butunlay yo'q qilinishini",
+      "Faqat bitta xalq madaniyatining ustunligini",
+      "Madaniyatda tarixiy bog'liqlik yo'qligini"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 3,
+    "question": "\"Ajdodlarimiz merosi — ta'lim-tarbiya asosi\" iborasining mazmuni nimada?",
+    "options": [
+      "Tarixiy-ma'naviy meros va allomalar o'gitlari yosh avlodni barkamol tarbiyalashning muhim tayanchi ekanligida",
+      "Faqat zamonaviy axborot vositalari tarbiya berishida",
+      "Tarixiy merosni o'rganish shart emasligida",
+      "Tarbiya faqat maktabgacha yoshda cheklanishida"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 4,
+    "question": "\"Ma'naviy jasorat\" tushunchasi qanday mazmunga ega?",
+    "options": [
+      "Haqiqat, adolat, el-yurt manfaati va e'tiqod yo'lida qiyinchilik hamda sinovlardan qo'rqmay turish fazilati",
+      "Jismoniy kuch namoyish etish",
+      "Barcha qarorlarga ko'r-ko'rona qo'shilish",
+      "Faqat moddiy boylik orttirish"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 5,
+    "question": "\"Ma'naviy qadriyat\" tushunchasining mohiyati nimadan iborat?",
+    "options": [
+      "Inson va jamiyat hayotida yuksak ahamiyatga ega bo'lgan axloqiy, madaniy, tarixiy va ruhiy mezonlar majmui",
+      "Faqat ko'chmas mulk va valyuta zaxiralari",
+      "Vaqting-vaqti bilan o'zgarib turadigan moda",
+      "Faqat rasmiy hujjatlar ro'yxati"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 6,
+    "question": "\"Mahalla — ma'naviy tarbiya o'chog'i\" iborasi nimani anglatadi?",
+    "options": [
+      "Mahallaning ahillik, o'zaro yordam, an'ana va ijtimoiy tarbiya muhitini shakllantirishdagi o'rni",
+      "Mahallaning faqat kommunal to'lov yig'ish vazifasi",
+      "Mahallada faqat sport musobaqalari o'tkazilishi",
+      "Oilaning tarbiyaviy rolini bekor qilish"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 7,
+    "question": "\"Ommaviy madaniyat\" ning salbiy jihatlari nimada ko'rinadi?",
+    "options": [
+      "Milliy qadriyatlarga zid, yuzaki, zo'ravonlik yoki axloqsizlikni targ'ib qiluvchi namunalarning kirib kelishida",
+      "Kitobxonlik va ilm-fanni rivojlantirishda",
+      "Milliy hunarmandchilikni qo'llab-quvvatlashda",
+      "Oila mustahkamligini kuchaytirishda"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 8,
+    "question": "Komil inson g'oyasining milliy-ma'naviy yuksalishdagi o'rni qanday?",
+    "options": [
+      "Aql, axloq, ma'rifat va vatanparvarlik uyg'unlashgan yetuk shaxsni tarbiyalash orqali jamiyatni yuksaltiradi",
+      "Faqat bitta kasb egasini tayyorlash bilan cheklanadi",
+      "Milliy an'analardan voz kechishni talab qiladi",
+      "Faqat nazariy bahs sifatida qoladi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 9,
+    "question": "\"Ta'lim\", \"tarbiya\" va \"ma'naviyat\" tushunchalarining uzviyligi nimada namoyon bo'ladi?",
+    "options": [
+      "Bilim (ta'lim) va axloqiy-ma'naviy fazilat (tarbiya) birgalikda komil shaxsni shakllantirishida",
+      "Ular bir-biridan butunlay mustaqil va aloqasiz ishlashida",
+      "Tarbiya faqat kattalarga, ta'lim faqat bolalarga tegishli bo'lishida",
+      "Ma'naviyat faqat darsliklarda yozilishida"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 10,
+    "question": "\"Yangi O'zbekiston — ma'rifatli jamiyat\" tamoyili nimaga tayangan?",
+    "options": [
+      "Bilim, ilm-fan, yuksak ma'naviyat va zamonaviy tafakkurni taraqqiyotning asosiy omili deb bilishga",
+      "Ilm-fanni ikkinchi darajaga surishga",
+      "Yopiq axborot muhitini yaratishga",
+      "Faqat xomashyo eksportiga"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 11,
+    "question": "Globallashuv sharoitida milliy an'analar va qadriyatlarni asrash nimani anglatadi?",
+    "options": [
+      "Zamonaviy taraqqiyotga ochiq bo'lgan holda milliy o'zlik, til, urf-odat va ma'naviy merosni saqlab boyitishni",
+      "Barcha yangiliklardan to'liq yopilishni",
+      "Milliy urf-odatlarni butunlay unutishni",
+      "Faqat bitta davlat madaniyatini nusxalashni"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 12,
+    "question": "Alisher Navoiy merosining ma'naviy tarbiyadagi ahamiyati nimada?",
+    "options": [
+      "Insonparvarlik, adolat, ilm-ma'rifat, kamtarlik va halollik kabi yuksak fazilatlarni ulug'lashida",
+      "Faqat harbiy yurishlarni targ'ib etishida",
+      "Ma'rifatsizlikni oqlashida",
+      "Faqat iqtisodiy soliq qoidalarini bayon etishida"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 13,
+    "question": "Abu Nasr Forobiy qarashlarida \"fozil jamoa\" (komil jamiyat) qanday tamoyilga asoslanadi?",
+    "options": [
+      "Ilm, axloq, o'zaro hamkorlik va adolatga tayangan ma'rifiy boshqaruvga",
+      "Faqat kuch va zo'ravonlikka",
+      "Ilmsizlik va tarqoqlikka",
+      "Faqat moddiy boylikka"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 14,
+    "question": "Abdulla Avloniyning \"Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat...\" fikri nimani ko'rsatadi?",
+    "options": [
+      "Tarbiyaning millat va davlat kelajagi uchun hal qiluvchi strategik ahamiyatga ega ekanligini",
+      "Tarbiya faqat ixtiyoriy mashg'ulot ekanligini",
+      "Ta'limni tarbiyadan ajratish kerakligini",
+      "Tarbiya faqat keksalarga tegishli ekanligini"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 15,
+    "question": "Huquqiy madaniyat tushunchasi nimani anglatadi?",
+    "options": [
+      "Qonunlarni bilish, ularga hurmat va kundalik hayotda ongli rioya qilish darajasi",
+      "Faqat yuristlarning kasbiy kiyimi",
+      "Qonun talablarini e'tiborsiz qoldirish",
+      "Faqat og'zaki maslahatlar"
     ],
     "answer": 0
   }
